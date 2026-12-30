@@ -1,0 +1,7 @@
+*.exe
+*.exe.bak
+*.xlsx
+*.dat
+__pycache__/
+.verify/
+.venv/

@@ -1,0 +1,815 @@
+Sheet,Row,ID,Name,Column,Old,New
+Data_Abilities,15,13,Zen CounterPunch,MagicalDamage,80,88.8
+Data_Abilities,88,41,,HealthPercentageToAdd,6,7
+Data_Abilities,194,145,Wolf's Bite,PiercingDamage,80,88.8
+Data_Abilities,231,230,,MaxCreatedUnits,3,999
+Data_BattleGear,92,71,25,Time,5,4.5
+Data_BattleGear,93,72,25,Time,5,4.5
+Data_BattleGear,94,73,25,Time,5,4.5
+Data_BattleGear,95,74,100,Time,5,4.5
+Data_BattleGear,96,75,25,Time,5,4.5
+Data_BattleGear,97,76,25,Time,5,4.5
+Data_BattleGear,98,77,25,Time,5,4.5
+Data_BattleGear,99,78,25,Time,5,4.5
+Data_BattleGear,100,79,30,Time,10,9
+Data_BattleGear,101,80,25,Time,5,4.5
+Data_BattleGear,102,81,25,Time,5,4.5
+Data_BattleGear,111,109,0,Time,5,4.5
+Data_BattleGear,132,130,25,Time,5,4.5
+Data_BattleGear,133,131,25,Time,5,4.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,LOS,25,27.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,RiceCost,75,68
+Data_Buildings,72,55,Serpent Ballistics Grounds,WaterCost,125,112
+Data_Buildings,72,55,Serpent Ballistics Grounds,RiceTrainCost,30,27
+Data_Buildings,72,55,Serpent Ballistics Grounds,WaterTrainCost,15,14
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime1,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime2,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime3,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime4,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,BuildTime,40,36
+Data_Buildings,73,56,Wolf Cairn,LOS,25,27.5
+Data_Buildings,73,56,Wolf Cairn,RiceCost,100,90
+Data_Buildings,73,56,Wolf Cairn,WaterCost,200,180
+Data_Buildings,73,56,Wolf Cairn,RiceTrainCost,30,27
+Data_Buildings,73,56,Wolf Cairn,WaterTrainCost,15,14
+Data_Buildings,73,56,Wolf Cairn,BuildTime,60,54
+Data_Buildings,74,57,Wolf Combat Pit,LOS,25,27.5
+Data_Buildings,74,57,Wolf Combat Pit,RiceCost,125,112
+Data_Buildings,74,57,Wolf Combat Pit,WaterCost,50,45
+Data_Buildings,74,57,Wolf Combat Pit,RiceTrainCost,30,27
+Data_Buildings,74,57,Wolf Combat Pit,WaterTrainCost,15,14
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime1,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime2,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime3,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime4,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,BuildTime,40,36
+Data_Buildings,75,58,Wolf Keep,LOS,25,27.5
+Data_Buildings,75,58,Wolf Keep,RiceCost,650,585
+Data_Buildings,75,58,Wolf Keep,WaterCost,450,405
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime1,60,54
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime2,30,27
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime3,45,40.5
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime4,45,40.5
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,75,58,Wolf Keep,BuildTime,90,81
+Data_Buildings,76,59,Wolf Peasant Hut,LOS,10,11
+Data_Buildings,76,59,Wolf Peasant Hut,RiceCost,50,45
+Data_Buildings,76,59,Wolf Peasant Hut,BuildTime,30,27
+Data_Buildings,77,60,Wolf Peasant Hut (Burning),LOS,10,11
+Data_Buildings,77,60,Wolf Peasant Hut (Burning),RiceCost,50,45
+Data_Buildings,77,60,Wolf Peasant Hut (Burning),BuildTime,30,27
+Data_Buildings,78,61,Wolf Quarry,LOS,25,27.5
+Data_Buildings,78,61,Wolf Quarry,RiceCost,150,135
+Data_Buildings,78,61,Wolf Quarry,WaterCost,25,22
+Data_Buildings,78,61,Wolf Quarry,RiceTrainCost,30,27
+Data_Buildings,78,61,Wolf Quarry,WaterTrainCost,15,14
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime1,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime2,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime3,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime4,25,22.5
+Data_Buildings,78,61,Wolf Quarry,BuildTime,40,36
+Data_Buildings,79,62,Wolf Rice Field,LOS,25,27.5
+Data_Buildings,79,62,Wolf Rice Field,RiceCost,10,9
+Data_Buildings,79,62,Wolf Rice Field,WaterCost,10,9
+Data_Buildings,79,62,Wolf Rice Field,BuildTime,60,54
+Data_Buildings,80,63,Wolf Shalery,LOS,25,27.5
+Data_Buildings,80,63,Wolf Shalery,RiceCost,250,225
+Data_Buildings,80,63,Wolf Shalery,WaterCost,100,90
+Data_Buildings,80,63,Wolf Shalery,RiceTrainCost,30,27
+Data_Buildings,80,63,Wolf Shalery,WaterTrainCost,15,14
+Data_Buildings,80,63,Wolf Shalery,BuildTime,90,81
+Data_Buildings,81,64,Wolf Town Square,LOS,25,27.5
+Data_Buildings,81,64,Wolf Town Square,RiceCost,150,135
+Data_Buildings,81,64,Wolf Town Square,WaterCost,300,270
+Data_Buildings,81,64,Wolf Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,81,64,Wolf Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,81,64,Wolf Town Square,BuildTime,60,54
+Data_Buildings,81,64,Wolf Town Square,NumOfBuildingsUnlocked,2,999
+Data_Buildings,82,65,Wolf Vitality Garden,LOS,25,27.5
+Data_Buildings,82,65,Wolf Vitality Garden,RiceCost,50,45
+Data_Buildings,82,65,Wolf Vitality Garden,WaterCost,150,135
+Data_Buildings,82,65,Wolf Vitality Garden,RiceTrainCost,30,27
+Data_Buildings,82,65,Wolf Vitality Garden,WaterTrainCost,15,14
+Data_Buildings,82,65,Wolf Vitality Garden,UnitTrainingTime1,25,22.5
+Data_Buildings,82,65,Wolf Vitality Garden,BuildTime,60,54
+Data_Buildings,83,66,Wolf Watchtower,LOS,40,60
+Data_Buildings,83,66,Wolf Watchtower,RiceCost,150,135
+Data_Buildings,83,66,Wolf Watchtower,BuildTime,90,81
+Data_Buildings,84,67,Wolf Well,LOS,10,11
+Data_Buildings,84,67,Wolf Well,RiceCost,125,112
+Data_Buildings,84,67,Wolf Well,RiceTrainCost,30,27
+Data_Buildings,84,67,Wolf Well,WaterTrainCost,15,14
+Data_Buildings,84,67,Wolf Well,BuildTime,60,54
+Data_Buildings,85,68,Wolf Wolves' Den,LOS,25,27.5
+Data_Buildings,85,68,Wolf Wolves' Den,RiceCost,100,90
+Data_Buildings,85,68,Wolf Wolves' Den,WaterCost,200,180
+Data_Buildings,85,68,Wolf Wolves' Den,RiceTrainCost,30,27
+Data_Buildings,85,68,Wolf Wolves' Den,WaterTrainCost,15,14
+Data_Buildings,85,68,Wolf Wolves' Den,UnitTrainingTime1,25,22.5
+Data_Buildings,85,68,Wolf Wolves' Den,BuildTime,90,81
+Data_Buildings,112,87,Wolf Forest Temple,LOS,25,27.5
+Data_Buildings,112,87,Wolf Forest Temple,RiceCost,150,135
+Data_Buildings,112,87,Wolf Forest Temple,WaterCost,150,135
+Data_Buildings,112,87,Wolf Forest Temple,RiceTrainCost,30,27
+Data_Buildings,112,87,Wolf Forest Temple,WaterTrainCost,30,27
+Data_Buildings,112,87,Wolf Forest Temple,UnitTrainingTime1,25,22.5
+Data_Buildings,112,87,Wolf Forest Temple,UnitTrainingTime2,25,22.5
+Data_Buildings,112,87,Wolf Forest Temple,BuildTime,20,18
+Data_Clans,7,5,220,Millirice,200,220
+Data_Clans,7,5,220,Milliwater,200,220
+Data_Clans,7,5,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,7,5,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,7,5,220,MaxRiceEver,2500,99999
+Data_Clans,7,5,220,MaxRiceDefault,2500,99999
+Data_Clans,7,5,220,MaxWaterEver,1000,99999
+Data_Clans,7,5,220,MaxWaterDefault,1000,99999
+Data_Clans,7,5,220,PeasantCatchHorsePercentage,50,55
+Data_Clans,7,5,220,MinTimeToCreatePeasant,8,1
+Data_Clans,7,5,220,MaxTimeToCreatePeasant,150,132
+Data_Clans,7,5,220,LowUnitCap,20,999
+Data_Clans,7,5,220,NormalUnitCap,30,999
+Data_Clans,7,5,220,HighUnitCap,40,999
+Data_Clans,7,5,220,FastUnitPercent,0.150000005960464,0.007508
+Data_Clans,7,5,220,BaseMaxMonkNinja,4,999
+Data_Clans,7,5,220,PotentialMaxMonkNinja,6,999
+Data_Clans,7,5,220,WatchtowerRange,15,18
+Data_Clans,7,5,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,7,5,220,TownSquareRiceCapacity,250,1000
+Data_Clans,7,5,220,TownSquareWaterCapacity,150,700
+Data_Clans,7,5,220,WatchtowerUnitRangeBonus,5,6.15
+Data_Clans,7,5,220,WatchtowerHeight,5,6
+Data_Techniques,4,55,1,Time,30,27
+Data_Techniques,4,55,1,FloatParam1,0.75,0.625
+Data_Techniques,12,56,1,Time,30,27
+Data_Techniques,17,57,1,Time,30,27
+Data_Techniques,17,57,1,FloatParam1,1.29999995231628,1.45
+Data_Techniques,18,58,1,Time,30,27
+Data_Techniques,18,58,1,FloatParam1,1.29999995231628,1.45
+Data_Techniques,20,59,1,Time,30,27
+Data_Techniques,20,59,1,FloatParam1,1.29999995231628,1.45
+Data_Techniques,21,60,1,Time,30,27
+Data_Techniques,24,61,1,Time,30,27
+Data_Techniques,24,61,1,FloatParam1,1.29999995231628,1.45
+Data_Techniques,27,62,1,Time,30,27
+Data_Techniques,27,62,1,FloatParam1,0.699999988079071,0.55
+Data_Techniques,27,62,1,FloatParam2,0.699999988079071,0.55
+Data_Techniques,28,63,1,Time,30,27
+Data_Techniques,28,63,1,FloatParam1,1.20000004768372,1.3
+Data_Techniques,32,64,1,Time,30,27
+Data_Techniques,32,64,1,FloatParam1,1.20000004768372,1.3
+Data_Techniques,38,65,1,Time,30,27
+Data_Techniques,38,65,1,FloatParam1,1.29999995231628,1.45
+Data_Techniques,39,66,1,Time,30,27
+Data_Techniques,39,66,1,FloatParam1,1.5,1.75
+Data_Techniques,40,67,1,Time,30,27
+Data_Techniques,40,67,1,FloatParam1,1.20000004768372,1.3
+Data_Techniques,69,68,1,Time,30,27
+Data_Techniques,69,68,1,FloatParam1,0.600000023841858,0.4
+Data_Techniques,70,69,1,Time,30,27
+Data_Techniques,70,69,1,FloatParam1,1.29999995231628,1.45
+Data_Techniques,72,79,1,Time,30,27
+Data_Techniques,72,79,1,FloatParam1,1.39999997615814,1.6
+Data_Techniques,81,80,1,Time,30,27
+Data_Techniques,81,80,1,FloatParam1,0.699999988079071,0.55
+Data_Techniques,83,81,1,Time,30,27
+Data_Units,13,87,Hero Gaihla,RiceTrainCost,150,135
+Data_Units,13,87,Hero Gaihla,WaterTrainCost,350,315
+Data_Units,13,87,Hero Gaihla,MaxHealth,675,757
+Data_Units,13,87,Hero Gaihla,HealthRecoveryRate,2,2.24
+Data_Units,13,87,Hero Gaihla,MaxFatigue,100,112
+Data_Units,13,87,Hero Gaihla,FatigueRecovery,2.5,2.8
+Data_Units,13,87,Hero Gaihla,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,13,87,Hero Gaihla,AMCutting,1.5,1.335
+Data_Units,13,87,Hero Gaihla,AMPiercing,0.875,0.77875
+Data_Units,13,87,Hero Gaihla,AMBlunt,0.25,0.2225
+Data_Units,13,87,Hero Gaihla,AMFire,1,0.89
+Data_Units,13,87,Hero Gaihla,AMExplosive,1.25,1.1125
+Data_Units,13,87,Hero Gaihla,AMMagical,0.25,0.2225
+Data_Units,13,87,Hero Gaihla,LOS,16,17.6
+Data_Units,13,87,Hero Gaihla,StaminaWhenRunning,1.75,1.575
+Data_Units,13,87,Hero Gaihla,DirtSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,ForestSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,GrassSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,MudSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,RiceSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,RockSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,SnowSpeedMultiplier,1,1.05
+Data_Units,13,87,Hero Gaihla,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,15,89,Hero Grayback,RiceTrainCost,600,540
+Data_Units,15,89,Hero Grayback,WaterTrainCost,200,180
+Data_Units,15,89,Hero Grayback,MaxHealth,1012,1133
+Data_Units,15,89,Hero Grayback,HealthRecoveryRate,2,2.24
+Data_Units,15,89,Hero Grayback,MaxFatigue,100,112
+Data_Units,15,89,Hero Grayback,FatigueRecovery,2.5,2.8
+Data_Units,15,89,Hero Grayback,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,15,89,Hero Grayback,AMCutting,0.5,0.445
+Data_Units,15,89,Hero Grayback,AMPiercing,0.875,0.77875
+Data_Units,15,89,Hero Grayback,AMBlunt,0.5,0.445
+Data_Units,15,89,Hero Grayback,AMFire,1,0.89
+Data_Units,15,89,Hero Grayback,AMExplosive,1.5,1.335
+Data_Units,15,89,Hero Grayback,AMMagical,1.5,1.335
+Data_Units,15,89,Hero Grayback,LOS,16,17.6
+Data_Units,15,89,Hero Grayback,StaminaWhenRunning,1.75,1.575
+Data_Units,15,89,Hero Grayback,DirtSpeedMultiplier,1,1.05
+Data_Units,15,89,Hero Grayback,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,15,89,Hero Grayback,GrassSpeedMultiplier,1,1.05
+Data_Units,15,89,Hero Grayback,MudSpeedMultiplier,1,1.05
+Data_Units,15,89,Hero Grayback,RiceSpeedMultiplier,1,1.05
+Data_Units,15,89,Hero Grayback,RockSpeedMultiplier,1,1.05
+Data_Units,15,89,Hero Grayback,SnowSpeedMultiplier,1,1.05
+Data_Units,15,89,Hero Grayback,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,29,103,Hero Longtooth,RiceTrainCost,250,225
+Data_Units,29,103,Hero Longtooth,WaterTrainCost,250,225
+Data_Units,29,103,Hero Longtooth,MaxHealth,450,504
+Data_Units,29,103,Hero Longtooth,HealthRecoveryRate,2,2.24
+Data_Units,29,103,Hero Longtooth,MaxFatigue,100,112
+Data_Units,29,103,Hero Longtooth,FatigueRecovery,2.5,2.8
+Data_Units,29,103,Hero Longtooth,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,29,103,Hero Longtooth,AMCutting,0.5,0.445
+Data_Units,29,103,Hero Longtooth,AMPiercing,1,0.89
+Data_Units,29,103,Hero Longtooth,AMBlunt,1.5,1.335
+Data_Units,29,103,Hero Longtooth,AMFire,1,0.89
+Data_Units,29,103,Hero Longtooth,AMExplosive,0.5,0.445
+Data_Units,29,103,Hero Longtooth,AMMagical,1.5,1.335
+Data_Units,29,103,Hero Longtooth,LOS,22,24.2
+Data_Units,29,103,Hero Longtooth,StaminaWhenRunning,2.5,2.25
+Data_Units,29,103,Hero Longtooth,DirtSpeedMultiplier,1,1.05
+Data_Units,29,103,Hero Longtooth,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,29,103,Hero Longtooth,GrassSpeedMultiplier,1,1.05
+Data_Units,29,103,Hero Longtooth,MudSpeedMultiplier,1,1.05
+Data_Units,29,103,Hero Longtooth,RiceSpeedMultiplier,1,1.05
+Data_Units,29,103,Hero Longtooth,RockSpeedMultiplier,1,1.05
+Data_Units,29,103,Hero Longtooth,SnowSpeedMultiplier,1,1.05
+Data_Units,29,103,Hero Longtooth,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,37,111,Hero The Shale Lord,RiceTrainCost,500,450
+Data_Units,37,111,Hero The Shale Lord,WaterTrainCost,150,135
+Data_Units,37,111,Hero The Shale Lord,MaxHealth,750,840
+Data_Units,37,111,Hero The Shale Lord,HealthRecoveryRate,0.5,0.56
+Data_Units,37,111,Hero The Shale Lord,MaxFatigue,100,112
+Data_Units,37,111,Hero The Shale Lord,FatigueRecovery,2.5,2.8
+Data_Units,37,111,Hero The Shale Lord,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,37,111,Hero The Shale Lord,AMCutting,0.25,0.2225
+Data_Units,37,111,Hero The Shale Lord,AMPiercing,1,0.89
+Data_Units,37,111,Hero The Shale Lord,AMBlunt,0.25,0.2225
+Data_Units,37,111,Hero The Shale Lord,AMFire,1,0.89
+Data_Units,37,111,Hero The Shale Lord,AMExplosive,1.75,1.5575
+Data_Units,37,111,Hero The Shale Lord,AMMagical,1.5,1.335
+Data_Units,37,111,Hero The Shale Lord,LOS,16,17.6
+Data_Units,37,111,Hero The Shale Lord,StaminaWhenRunning,1.75,1.575
+Data_Units,37,111,Hero The Shale Lord,DirtSpeedMultiplier,1,1.05
+Data_Units,37,111,Hero The Shale Lord,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,37,111,Hero The Shale Lord,GrassSpeedMultiplier,1,1.05
+Data_Units,37,111,Hero The Shale Lord,MudSpeedMultiplier,1,1.05
+Data_Units,37,111,Hero The Shale Lord,RiceSpeedMultiplier,1,1.05
+Data_Units,37,111,Hero The Shale Lord,RockSpeedMultiplier,1,1.05
+Data_Units,37,111,Hero The Shale Lord,SnowSpeedMultiplier,1,1.05
+Data_Units,37,111,Hero The Shale Lord,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,104,82,Wolf,MaxHealth,160,179
+Data_Units,104,82,Wolf,HealthRecoveryRate,2,2.24
+Data_Units,104,82,Wolf,MaxFatigue,100,112
+Data_Units,104,82,Wolf,FatigueRecovery,3.75,4.2
+Data_Units,104,82,Wolf,AMCutting,1,0.89
+Data_Units,104,82,Wolf,AMPiercing,1,0.89
+Data_Units,104,82,Wolf,AMBlunt,1,0.89
+Data_Units,104,82,Wolf,AMFire,1,0.89
+Data_Units,104,82,Wolf,AMExplosive,1,0.89
+Data_Units,104,82,Wolf,AMMagical,1,0.89
+Data_Units,104,82,Wolf,LOS,16,17.6
+Data_Units,104,82,Wolf,StaminaWhenRunning,1.75,1.575
+Data_Units,104,82,Wolf,DirtSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,ForestSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,GrassSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,MudSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,RiceSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,RockSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,SnowSpeedMultiplier,1,1.05
+Data_Units,104,82,Wolf,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,107,44,Wolf Ballistaman,RiceTrainCost,30,27
+Data_Units,107,44,Wolf Ballistaman,WaterTrainCost,50,45
+Data_Units,107,44,Wolf Ballistaman,MaxHealth,280,314
+Data_Units,107,44,Wolf Ballistaman,HealthRecoveryRate,1.5,1.68
+Data_Units,107,44,Wolf Ballistaman,MaxFatigue,100,112
+Data_Units,107,44,Wolf Ballistaman,FatigueRecovery,1.5,1.68
+Data_Units,107,44,Wolf Ballistaman,AMCutting,1.25,1.1125
+Data_Units,107,44,Wolf Ballistaman,AMPiercing,0.875,0.77875
+Data_Units,107,44,Wolf Ballistaman,AMBlunt,0.25,0.2225
+Data_Units,107,44,Wolf Ballistaman,AMFire,1,0.89
+Data_Units,107,44,Wolf Ballistaman,AMExplosive,1.5,1.335
+Data_Units,107,44,Wolf Ballistaman,AMMagical,0.5,0.445
+Data_Units,107,44,Wolf Ballistaman,LOS,18,19.8
+Data_Units,107,44,Wolf Ballistaman,StaminaWhenRunning,2.5,2.25
+Data_Units,107,44,Wolf Ballistaman,DirtSpeedMultiplier,1.15,1.2075
+Data_Units,107,44,Wolf Ballistaman,ForestSpeedMultiplier,0.85,0.8925
+Data_Units,107,44,Wolf Ballistaman,GrassSpeedMultiplier,1.15,1.2075
+Data_Units,107,44,Wolf Ballistaman,MudSpeedMultiplier,1.15,1.2075
+Data_Units,107,44,Wolf Ballistaman,RiceSpeedMultiplier,1.15,1.2075
+Data_Units,107,44,Wolf Ballistaman,RockSpeedMultiplier,1.15,1.2075
+Data_Units,107,44,Wolf Ballistaman,SnowSpeedMultiplier,1.15,1.2075
+Data_Units,107,44,Wolf Ballistaman,WaterSpeedMultiplier,0.85,0.8925
+Data_Units,108,45,Wolf Berserker,RiceTrainCost,30,27
+Data_Units,108,45,Wolf Berserker,WaterTrainCost,60,54
+Data_Units,108,45,Wolf Berserker,MaxHealth,420,470
+Data_Units,108,45,Wolf Berserker,HealthRecoveryRate,1.5,1.68
+Data_Units,108,45,Wolf Berserker,MaxFatigue,100,112
+Data_Units,108,45,Wolf Berserker,FatigueRecovery,3.75,4.2
+Data_Units,108,45,Wolf Berserker,AMCutting,0.25,0.2225
+Data_Units,108,45,Wolf Berserker,AMPiercing,0.875,0.77875
+Data_Units,108,45,Wolf Berserker,AMBlunt,1.5,1.335
+Data_Units,108,45,Wolf Berserker,AMFire,1,0.89
+Data_Units,108,45,Wolf Berserker,AMExplosive,0.25,0.2225
+Data_Units,108,45,Wolf Berserker,AMMagical,1.5,1.335
+Data_Units,108,45,Wolf Berserker,LOS,16,17.6
+Data_Units,108,45,Wolf Berserker,StaminaWhenRunning,1.75,1.575
+Data_Units,108,45,Wolf Berserker,DirtSpeedMultiplier,1,1.05
+Data_Units,108,45,Wolf Berserker,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,108,45,Wolf Berserker,GrassSpeedMultiplier,1,1.05
+Data_Units,108,45,Wolf Berserker,MudSpeedMultiplier,1,1.05
+Data_Units,108,45,Wolf Berserker,RiceSpeedMultiplier,1,1.05
+Data_Units,108,45,Wolf Berserker,RockSpeedMultiplier,1,1.05
+Data_Units,108,45,Wolf Berserker,SnowSpeedMultiplier,1,1.05
+Data_Units,108,45,Wolf Berserker,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,109,46,Wolf Brawler,RiceTrainCost,30,27
+Data_Units,109,46,Wolf Brawler,WaterTrainCost,40,36
+Data_Units,109,46,Wolf Brawler,MaxHealth,300,336
+Data_Units,109,46,Wolf Brawler,HealthRecoveryRate,1.5,1.68
+Data_Units,109,46,Wolf Brawler,MaxFatigue,100,112
+Data_Units,109,46,Wolf Brawler,FatigueRecovery,2.5,2.8
+Data_Units,109,46,Wolf Brawler,AMCutting,0.75,0.6675
+Data_Units,109,46,Wolf Brawler,AMPiercing,0.85,0.7565
+Data_Units,109,46,Wolf Brawler,AMBlunt,0.8,0.712
+Data_Units,109,46,Wolf Brawler,AMFire,1,0.89
+Data_Units,109,46,Wolf Brawler,AMExplosive,1.25,1.1125
+Data_Units,109,46,Wolf Brawler,AMMagical,1,0.89
+Data_Units,109,46,Wolf Brawler,LOS,16,17.6
+Data_Units,109,46,Wolf Brawler,StaminaWhenRunning,1.75,1.575
+Data_Units,109,46,Wolf Brawler,DirtSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,109,46,Wolf Brawler,ForestSpeedMultiplier,0.800000011920929,0.84
+Data_Units,109,46,Wolf Brawler,GrassSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,109,46,Wolf Brawler,MudSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,109,46,Wolf Brawler,RiceSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,109,46,Wolf Brawler,RockSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,109,46,Wolf Brawler,SnowSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,109,46,Wolf Brawler,WaterSpeedMultiplier,0.800000011920929,0.84
+Data_Units,110,47,Wolf Druidess,RiceTrainCost,30,27
+Data_Units,110,47,Wolf Druidess,WaterTrainCost,30,27
+Data_Units,110,47,Wolf Druidess,MaxHealth,240,269
+Data_Units,110,47,Wolf Druidess,HealthRecoveryRate,1.5,1.68
+Data_Units,110,47,Wolf Druidess,MaxFatigue,100,112
+Data_Units,110,47,Wolf Druidess,FatigueRecovery,2.5,2.8
+Data_Units,110,47,Wolf Druidess,AMCutting,1,0.89
+Data_Units,110,47,Wolf Druidess,AMPiercing,1,0.89
+Data_Units,110,47,Wolf Druidess,AMBlunt,1,0.89
+Data_Units,110,47,Wolf Druidess,AMFire,1,0.89
+Data_Units,110,47,Wolf Druidess,AMExplosive,1,0.89
+Data_Units,110,47,Wolf Druidess,AMMagical,1,0.89
+Data_Units,110,47,Wolf Druidess,LOS,16,17.6
+Data_Units,110,47,Wolf Druidess,StaminaWhenRunning,2.5,2.25
+Data_Units,110,47,Wolf Druidess,DirtSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,ForestSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,GrassSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,MudSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,RiceSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,RockSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,SnowSpeedMultiplier,1,1.05
+Data_Units,110,47,Wolf Druidess,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,111,48,Wolf Hurler,RiceTrainCost,30,27
+Data_Units,111,48,Wolf Hurler,WaterTrainCost,40,36
+Data_Units,111,48,Wolf Hurler,MaxHealth,280,314
+Data_Units,111,48,Wolf Hurler,HealthRecoveryRate,1.5,1.68
+Data_Units,111,48,Wolf Hurler,MaxFatigue,100,112
+Data_Units,111,48,Wolf Hurler,FatigueRecovery,2.5,2.8
+Data_Units,111,48,Wolf Hurler,AMCutting,1,0.89
+Data_Units,111,48,Wolf Hurler,AMPiercing,0.75,0.6675
+Data_Units,111,48,Wolf Hurler,AMBlunt,1,0.89
+Data_Units,111,48,Wolf Hurler,AMFire,1,0.89
+Data_Units,111,48,Wolf Hurler,AMExplosive,0.5,0.445
+Data_Units,111,48,Wolf Hurler,AMMagical,0.5,0.445
+Data_Units,111,48,Wolf Hurler,LOS,20,22
+Data_Units,111,48,Wolf Hurler,StaminaWhenRunning,2.5,2.25
+Data_Units,111,48,Wolf Hurler,DirtSpeedMultiplier,1,1.05
+Data_Units,111,48,Wolf Hurler,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,111,48,Wolf Hurler,GrassSpeedMultiplier,1,1.05
+Data_Units,111,48,Wolf Hurler,MudSpeedMultiplier,1,1.05
+Data_Units,111,48,Wolf Hurler,RiceSpeedMultiplier,1,1.05
+Data_Units,111,48,Wolf Hurler,RockSpeedMultiplier,1,1.05
+Data_Units,111,48,Wolf Hurler,SnowSpeedMultiplier,1,1.05
+Data_Units,111,48,Wolf Hurler,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,112,49,Wolf Mauler,RiceTrainCost,30,27
+Data_Units,112,49,Wolf Mauler,WaterTrainCost,40,36
+Data_Units,112,49,Wolf Mauler,MaxHealth,220,246
+Data_Units,112,49,Wolf Mauler,HealthRecoveryRate,1.7,1.904
+Data_Units,112,49,Wolf Mauler,MaxFatigue,100,112
+Data_Units,112,49,Wolf Mauler,FatigueRecovery,1.87000000476837,2.0944
+Data_Units,112,49,Wolf Mauler,AMCutting,1.25,1.1125
+Data_Units,112,49,Wolf Mauler,AMPiercing,1,0.89
+Data_Units,112,49,Wolf Mauler,AMBlunt,0.9,0.801
+Data_Units,112,49,Wolf Mauler,AMFire,1,0.89
+Data_Units,112,49,Wolf Mauler,AMExplosive,1.25,1.1125
+Data_Units,112,49,Wolf Mauler,AMMagical,0.75,0.6675
+Data_Units,112,49,Wolf Mauler,LOS,16,17.6
+Data_Units,112,49,Wolf Mauler,StaminaWhenRunning,1.75,1.575
+Data_Units,112,49,Wolf Mauler,DirtSpeedMultiplier,1.2,1.26
+Data_Units,112,49,Wolf Mauler,ForestSpeedMultiplier,0.85,0.8925
+Data_Units,112,49,Wolf Mauler,GrassSpeedMultiplier,1.2,1.26
+Data_Units,112,49,Wolf Mauler,MudSpeedMultiplier,1.2,1.26
+Data_Units,112,49,Wolf Mauler,RiceSpeedMultiplier,1.2,1.26
+Data_Units,112,49,Wolf Mauler,RockSpeedMultiplier,1.2,1.26
+Data_Units,112,49,Wolf Mauler,SnowSpeedMultiplier,1.2,1.26
+Data_Units,112,49,Wolf Mauler,WaterSpeedMultiplier,0.85,0.8925
+Data_Units,113,50,Wolf Pack Master,RiceTrainCost,30,27
+Data_Units,113,50,Wolf Pack Master,WaterTrainCost,30,27
+Data_Units,113,50,Wolf Pack Master,MaxHealth,300,336
+Data_Units,113,50,Wolf Pack Master,HealthRecoveryRate,1.5,1.68
+Data_Units,113,50,Wolf Pack Master,MaxFatigue,100,112
+Data_Units,113,50,Wolf Pack Master,FatigueRecovery,2.5,2.8
+Data_Units,113,50,Wolf Pack Master,AMCutting,0.75,0.6675
+Data_Units,113,50,Wolf Pack Master,AMPiercing,0.875,0.77875
+Data_Units,113,50,Wolf Pack Master,AMBlunt,0.25,0.2225
+Data_Units,113,50,Wolf Pack Master,AMFire,1,0.89
+Data_Units,113,50,Wolf Pack Master,AMExplosive,0.75,0.6675
+Data_Units,113,50,Wolf Pack Master,AMMagical,1.5,1.335
+Data_Units,113,50,Wolf Pack Master,LOS,16,17.6
+Data_Units,113,50,Wolf Pack Master,StaminaWhenRunning,1.75,1.575
+Data_Units,113,50,Wolf Pack Master,DirtSpeedMultiplier,1,1.05
+Data_Units,113,50,Wolf Pack Master,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,113,50,Wolf Pack Master,GrassSpeedMultiplier,1,1.05
+Data_Units,113,50,Wolf Pack Master,MudSpeedMultiplier,1,1.05
+Data_Units,113,50,Wolf Pack Master,RiceSpeedMultiplier,1,1.05
+Data_Units,113,50,Wolf Pack Master,RockSpeedMultiplier,1,1.05
+Data_Units,113,50,Wolf Pack Master,SnowSpeedMultiplier,1,1.05
+Data_Units,113,50,Wolf Pack Master,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,114,51,Wolf Peasant,MaxHealth,150,168
+Data_Units,114,51,Wolf Peasant,HealthRecoveryRate,1.5,1.68
+Data_Units,114,51,Wolf Peasant,MaxFatigue,100,112
+Data_Units,114,51,Wolf Peasant,FatigueRecovery,2.5,2.8
+Data_Units,114,51,Wolf Peasant,AMCutting,1,0.89
+Data_Units,114,51,Wolf Peasant,AMPiercing,1,0.89
+Data_Units,114,51,Wolf Peasant,AMBlunt,1,0.89
+Data_Units,114,51,Wolf Peasant,AMFire,1,0.89
+Data_Units,114,51,Wolf Peasant,AMExplosive,1,0.89
+Data_Units,114,51,Wolf Peasant,AMMagical,1,0.89
+Data_Units,114,51,Wolf Peasant,LOS,16,17.6
+Data_Units,114,51,Wolf Peasant,StaminaWhenRunning,1.75,1.575
+Data_Units,114,51,Wolf Peasant,DirtSpeedMultiplier,0.899999976158142,0.945
+Data_Units,114,51,Wolf Peasant,ForestSpeedMultiplier,0.649999976158142,0.6825
+Data_Units,114,51,Wolf Peasant,GrassSpeedMultiplier,0.899999976158142,0.945
+Data_Units,114,51,Wolf Peasant,MudSpeedMultiplier,0.899999976158142,0.945
+Data_Units,114,51,Wolf Peasant,RiceSpeedMultiplier,0.899999976158142,0.945
+Data_Units,114,51,Wolf Peasant,RockSpeedMultiplier,0.899999976158142,0.945
+Data_Units,114,51,Wolf Peasant,SnowSpeedMultiplier,0.899999976158142,0.945
+Data_Units,114,51,Wolf Peasant,WaterSpeedMultiplier,0.649999976158142,0.6825
+Data_Units,115,52,Wolf Pitch Slinger,RiceTrainCost,30,27
+Data_Units,115,52,Wolf Pitch Slinger,WaterTrainCost,50,45
+Data_Units,115,52,Wolf Pitch Slinger,MaxHealth,280,314
+Data_Units,115,52,Wolf Pitch Slinger,HealthRecoveryRate,1.5,1.68
+Data_Units,115,52,Wolf Pitch Slinger,MaxFatigue,100,112
+Data_Units,115,52,Wolf Pitch Slinger,FatigueRecovery,2.5,2.8
+Data_Units,115,52,Wolf Pitch Slinger,AMCutting,0.25,0.2225
+Data_Units,115,52,Wolf Pitch Slinger,AMPiercing,0.875,0.77875
+Data_Units,115,52,Wolf Pitch Slinger,AMBlunt,1,0.89
+Data_Units,115,52,Wolf Pitch Slinger,AMFire,1,0.89
+Data_Units,115,52,Wolf Pitch Slinger,AMExplosive,1,0.89
+Data_Units,115,52,Wolf Pitch Slinger,AMMagical,1.5,1.335
+Data_Units,115,52,Wolf Pitch Slinger,LOS,16,17.6
+Data_Units,115,52,Wolf Pitch Slinger,StaminaWhenRunning,2.5,2.25
+Data_Units,115,52,Wolf Pitch Slinger,DirtSpeedMultiplier,1,1.05
+Data_Units,115,52,Wolf Pitch Slinger,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,115,52,Wolf Pitch Slinger,GrassSpeedMultiplier,1,1.05
+Data_Units,115,52,Wolf Pitch Slinger,MudSpeedMultiplier,1,1.05
+Data_Units,115,52,Wolf Pitch Slinger,RiceSpeedMultiplier,1,1.05
+Data_Units,115,52,Wolf Pitch Slinger,RockSpeedMultiplier,1,1.05
+Data_Units,115,52,Wolf Pitch Slinger,SnowSpeedMultiplier,1,1.05
+Data_Units,115,52,Wolf Pitch Slinger,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,116,53,Wolf Sledger,RiceTrainCost,30,27
+Data_Units,116,53,Wolf Sledger,WaterTrainCost,50,45
+Data_Units,116,53,Wolf Sledger,MaxHealth,330,370
+Data_Units,116,53,Wolf Sledger,HealthRecoveryRate,1.5,1.68
+Data_Units,116,53,Wolf Sledger,MaxFatigue,100,112
+Data_Units,116,53,Wolf Sledger,FatigueRecovery,2.5,2.8
+Data_Units,116,53,Wolf Sledger,AMCutting,0.5,0.445
+Data_Units,116,53,Wolf Sledger,AMPiercing,0.875,0.77875
+Data_Units,116,53,Wolf Sledger,AMBlunt,1.25,1.1125
+Data_Units,116,53,Wolf Sledger,AMFire,1,0.89
+Data_Units,116,53,Wolf Sledger,AMExplosive,0.25,0.2225
+Data_Units,116,53,Wolf Sledger,AMMagical,1.5,1.335
+Data_Units,116,53,Wolf Sledger,LOS,16,17.6
+Data_Units,116,53,Wolf Sledger,StaminaWhenRunning,1.75,1.575
+Data_Units,116,53,Wolf Sledger,DirtSpeedMultiplier,1,1.05
+Data_Units,116,53,Wolf Sledger,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,116,53,Wolf Sledger,GrassSpeedMultiplier,1,1.05
+Data_Units,116,53,Wolf Sledger,MudSpeedMultiplier,1,1.05
+Data_Units,116,53,Wolf Sledger,RiceSpeedMultiplier,1,1.05
+Data_Units,116,53,Wolf Sledger,RockSpeedMultiplier,1,1.05
+Data_Units,116,53,Wolf Sledger,SnowSpeedMultiplier,1,1.05
+Data_Units,116,53,Wolf Sledger,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,117,54,Wolf Werewolf,RiceTrainCost,30,27
+Data_Units,117,54,Wolf Werewolf,WaterTrainCost,45,40
+Data_Units,117,54,Wolf Werewolf,MaxHealth,425,477
+Data_Units,117,54,Wolf Werewolf,HealthRecoveryRate,1.5,1.68
+Data_Units,117,54,Wolf Werewolf,MaxFatigue,100,112
+Data_Units,117,54,Wolf Werewolf,FatigueRecovery,5,5.6
+Data_Units,117,54,Wolf Werewolf,AMCutting,0.5,0.445
+Data_Units,117,54,Wolf Werewolf,AMPiercing,0.75,0.6675
+Data_Units,117,54,Wolf Werewolf,AMBlunt,0.25,0.2225
+Data_Units,117,54,Wolf Werewolf,AMFire,1,0.89
+Data_Units,117,54,Wolf Werewolf,AMExplosive,1.25,1.1125
+Data_Units,117,54,Wolf Werewolf,AMMagical,1,0.89
+Data_Units,117,54,Wolf Werewolf,LOS,16,17.6
+Data_Units,117,54,Wolf Werewolf,StaminaWhenRunning,1.75,1.575
+Data_Units,117,54,Wolf Werewolf,DirtSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,ForestSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,GrassSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,MudSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,RiceSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,RockSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,SnowSpeedMultiplier,1,1.05
+Data_Units,117,54,Wolf Werewolf,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,122,136,Hero Grayback (Endgame),RiceTrainCost,600,540
+Data_Units,122,136,Hero Grayback (Endgame),WaterTrainCost,200,180
+Data_Units,122,136,Hero Grayback (Endgame),MaxHealth,1050,1176
+Data_Units,122,136,Hero Grayback (Endgame),HealthRecoveryRate,5,5.6
+Data_Units,122,136,Hero Grayback (Endgame),MaxFatigue,200,224
+Data_Units,122,136,Hero Grayback (Endgame),FatigueRecovery,5,5.6
+Data_Units,122,136,Hero Grayback (Endgame),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,122,136,Hero Grayback (Endgame),AMCutting,0.5,0.445
+Data_Units,122,136,Hero Grayback (Endgame),AMPiercing,0.25,0.2225
+Data_Units,122,136,Hero Grayback (Endgame),AMBlunt,0.5,0.445
+Data_Units,122,136,Hero Grayback (Endgame),AMFire,1,0.89
+Data_Units,122,136,Hero Grayback (Endgame),AMExplosive,1.5,1.335
+Data_Units,122,136,Hero Grayback (Endgame),AMMagical,1.5,1.335
+Data_Units,122,136,Hero Grayback (Endgame),LOS,16,17.6
+Data_Units,122,136,Hero Grayback (Endgame),StaminaWhenRunning,1.75,1.575
+Data_Units,122,136,Hero Grayback (Endgame),DirtSpeedMultiplier,1,1.05
+Data_Units,122,136,Hero Grayback (Endgame),ForestSpeedMultiplier,0.75,0.7875
+Data_Units,122,136,Hero Grayback (Endgame),GrassSpeedMultiplier,1,1.05
+Data_Units,122,136,Hero Grayback (Endgame),MudSpeedMultiplier,1,1.05
+Data_Units,122,136,Hero Grayback (Endgame),RiceSpeedMultiplier,1,1.05
+Data_Units,122,136,Hero Grayback (Endgame),RockSpeedMultiplier,1,1.05
+Data_Units,122,136,Hero Grayback (Endgame),SnowSpeedMultiplier,1,1.05
+Data_Units,122,136,Hero Grayback (Endgame),WaterSpeedMultiplier,0.75,0.7875
+Data_Units,123,137,Hero Grayback (Middle),RiceTrainCost,600,540
+Data_Units,123,137,Hero Grayback (Middle),WaterTrainCost,200,180
+Data_Units,123,137,Hero Grayback (Middle),MaxHealth,750,840
+Data_Units,123,137,Hero Grayback (Middle),HealthRecoveryRate,2,2.24
+Data_Units,123,137,Hero Grayback (Middle),MaxFatigue,100,112
+Data_Units,123,137,Hero Grayback (Middle),FatigueRecovery,2.5,2.8
+Data_Units,123,137,Hero Grayback (Middle),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,123,137,Hero Grayback (Middle),AMCutting,0.5,0.445
+Data_Units,123,137,Hero Grayback (Middle),AMPiercing,0.25,0.2225
+Data_Units,123,137,Hero Grayback (Middle),AMBlunt,0.5,0.445
+Data_Units,123,137,Hero Grayback (Middle),AMFire,1,0.89
+Data_Units,123,137,Hero Grayback (Middle),AMExplosive,1.5,1.335
+Data_Units,123,137,Hero Grayback (Middle),AMMagical,1.5,1.335
+Data_Units,123,137,Hero Grayback (Middle),LOS,16,17.6
+Data_Units,123,137,Hero Grayback (Middle),StaminaWhenRunning,1.75,1.575
+Data_Units,123,137,Hero Grayback (Middle),DirtSpeedMultiplier,1,1.05
+Data_Units,123,137,Hero Grayback (Middle),ForestSpeedMultiplier,0.75,0.7875
+Data_Units,123,137,Hero Grayback (Middle),GrassSpeedMultiplier,1,1.05
+Data_Units,123,137,Hero Grayback (Middle),MudSpeedMultiplier,1,1.05
+Data_Units,123,137,Hero Grayback (Middle),RiceSpeedMultiplier,1,1.05
+Data_Units,123,137,Hero Grayback (Middle),RockSpeedMultiplier,1,1.05
+Data_Units,123,137,Hero Grayback (Middle),SnowSpeedMultiplier,1,1.05
+Data_Units,123,137,Hero Grayback (Middle),WaterSpeedMultiplier,0.75,0.7875
+Data_Units,124,138,Hero Grayback (Slave),RiceTrainCost,600,540
+Data_Units,124,138,Hero Grayback (Slave),WaterTrainCost,200,180
+Data_Units,124,138,Hero Grayback (Slave),MaxHealth,550,616
+Data_Units,124,138,Hero Grayback (Slave),HealthRecoveryRate,2,2.24
+Data_Units,124,138,Hero Grayback (Slave),MaxFatigue,100,112
+Data_Units,124,138,Hero Grayback (Slave),FatigueRecovery,2.5,2.8
+Data_Units,124,138,Hero Grayback (Slave),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,124,138,Hero Grayback (Slave),AMCutting,0.5,0.445
+Data_Units,124,138,Hero Grayback (Slave),AMPiercing,0.25,0.2225
+Data_Units,124,138,Hero Grayback (Slave),AMBlunt,0.5,0.445
+Data_Units,124,138,Hero Grayback (Slave),AMFire,1,0.89
+Data_Units,124,138,Hero Grayback (Slave),AMExplosive,1.5,1.335
+Data_Units,124,138,Hero Grayback (Slave),AMMagical,1.5,1.335
+Data_Units,124,138,Hero Grayback (Slave),LOS,16,17.6
+Data_Units,124,138,Hero Grayback (Slave),StaminaWhenRunning,1.75,1.575
+Data_Units,124,138,Hero Grayback (Slave),DirtSpeedMultiplier,1,1.05
+Data_Units,124,138,Hero Grayback (Slave),ForestSpeedMultiplier,0.75,0.7875
+Data_Units,124,138,Hero Grayback (Slave),GrassSpeedMultiplier,1,1.05
+Data_Units,124,138,Hero Grayback (Slave),MudSpeedMultiplier,1,1.05
+Data_Units,124,138,Hero Grayback (Slave),RiceSpeedMultiplier,1,1.05
+Data_Units,124,138,Hero Grayback (Slave),RockSpeedMultiplier,1,1.05
+Data_Units,124,138,Hero Grayback (Slave),SnowSpeedMultiplier,1,1.05
+Data_Units,124,138,Hero Grayback (Slave),WaterSpeedMultiplier,0.75,0.7875
+Data_Units,125,139,Hero Longtooth (Slave),RiceTrainCost,250,225
+Data_Units,125,139,Hero Longtooth (Slave),WaterTrainCost,250,225
+Data_Units,125,139,Hero Longtooth (Slave),MaxHealth,675,757
+Data_Units,125,139,Hero Longtooth (Slave),HealthRecoveryRate,2,2.24
+Data_Units,125,139,Hero Longtooth (Slave),MaxFatigue,100,112
+Data_Units,125,139,Hero Longtooth (Slave),FatigueRecovery,2.5,2.8
+Data_Units,125,139,Hero Longtooth (Slave),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,125,139,Hero Longtooth (Slave),AMCutting,0.5,0.445
+Data_Units,125,139,Hero Longtooth (Slave),AMPiercing,0.5,0.445
+Data_Units,125,139,Hero Longtooth (Slave),AMBlunt,0.5,0.445
+Data_Units,125,139,Hero Longtooth (Slave),AMFire,1,0.89
+Data_Units,125,139,Hero Longtooth (Slave),AMExplosive,1.5,1.335
+Data_Units,125,139,Hero Longtooth (Slave),AMMagical,1.5,1.335
+Data_Units,125,139,Hero Longtooth (Slave),LOS,22,24.2
+Data_Units,125,139,Hero Longtooth (Slave),StaminaWhenRunning,2.5,2.25
+Data_Units,125,139,Hero Longtooth (Slave),DirtSpeedMultiplier,1,1.05
+Data_Units,125,139,Hero Longtooth (Slave),ForestSpeedMultiplier,0.75,0.7875
+Data_Units,125,139,Hero Longtooth (Slave),GrassSpeedMultiplier,1,1.05
+Data_Units,125,139,Hero Longtooth (Slave),MudSpeedMultiplier,1,1.05
+Data_Units,125,139,Hero Longtooth (Slave),RiceSpeedMultiplier,1,1.05
+Data_Units,125,139,Hero Longtooth (Slave),RockSpeedMultiplier,1,1.05
+Data_Units,125,139,Hero Longtooth (Slave),SnowSpeedMultiplier,1,1.05
+Data_Units,125,139,Hero Longtooth (Slave),WaterSpeedMultiplier,0.75,0.7875
+Data_Units,128,142,Hero Wildeye,RiceTrainCost,250,225
+Data_Units,128,142,Hero Wildeye,WaterTrainCost,250,225
+Data_Units,128,142,Hero Wildeye,MaxHealth,675,757
+Data_Units,128,142,Hero Wildeye,HealthRecoveryRate,2,2.24
+Data_Units,128,142,Hero Wildeye,MaxFatigue,100,112
+Data_Units,128,142,Hero Wildeye,FatigueRecovery,2.5,2.8
+Data_Units,128,142,Hero Wildeye,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,128,142,Hero Wildeye,AMCutting,0.5,0.445
+Data_Units,128,142,Hero Wildeye,AMPiercing,0.875,0.77875
+Data_Units,128,142,Hero Wildeye,AMBlunt,1.25,1.1125
+Data_Units,128,142,Hero Wildeye,AMFire,1,0.89
+Data_Units,128,142,Hero Wildeye,AMExplosive,0.25,0.2225
+Data_Units,128,142,Hero Wildeye,AMMagical,1.5,1.335
+Data_Units,128,142,Hero Wildeye,LOS,16,17.6
+Data_Units,128,142,Hero Wildeye,StaminaWhenRunning,1.75,1.575
+Data_Units,128,142,Hero Wildeye,DirtSpeedMultiplier,1,1.05
+Data_Units,128,142,Hero Wildeye,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,128,142,Hero Wildeye,GrassSpeedMultiplier,1,1.05
+Data_Units,128,142,Hero Wildeye,MudSpeedMultiplier,1,1.05
+Data_Units,128,142,Hero Wildeye,RiceSpeedMultiplier,1,1.05
+Data_Units,128,142,Hero Wildeye,RockSpeedMultiplier,1,1.05
+Data_Units,128,142,Hero Wildeye,SnowSpeedMultiplier,1,1.05
+Data_Units,128,142,Hero Wildeye,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,152,133,Spirit Wolf,MaxHealth,275,307
+Data_Units,152,133,Spirit Wolf,HealthRecoveryRate,3,3.36
+Data_Units,152,133,Spirit Wolf,MaxFatigue,100,112
+Data_Units,152,133,Spirit Wolf,FatigueRecovery,3.75,4.2
+Data_Units,152,133,Spirit Wolf,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,152,133,Spirit Wolf,AMCutting,0.5,0.445
+Data_Units,152,133,Spirit Wolf,AMPiercing,0.875,0.77875
+Data_Units,152,133,Spirit Wolf,AMBlunt,0.5,0.445
+Data_Units,152,133,Spirit Wolf,AMFire,1,0.89
+Data_Units,152,133,Spirit Wolf,AMExplosive,1.25,1.1125
+Data_Units,152,133,Spirit Wolf,AMMagical,1.25,1.1125
+Data_Units,152,133,Spirit Wolf,LOS,16,17.6
+Data_Units,152,133,Spirit Wolf,StaminaWhenRunning,1.75,1.575
+Data_Units,152,133,Spirit Wolf,DirtSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,ForestSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,GrassSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,MudSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,RiceSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,RockSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,SnowSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,153,134,White Wolf (From Wildeye),MaxHealth,275,307
+Data_Units,153,134,White Wolf (From Wildeye),HealthRecoveryRate,3,3.36
+Data_Units,153,134,White Wolf (From Wildeye),MaxFatigue,100,112
+Data_Units,153,134,White Wolf (From Wildeye),FatigueRecovery,3.75,4.2
+Data_Units,153,134,White Wolf (From Wildeye),AMCutting,0.5,0.445
+Data_Units,153,134,White Wolf (From Wildeye),AMPiercing,0.5,0.445
+Data_Units,153,134,White Wolf (From Wildeye),AMBlunt,0.5,0.445
+Data_Units,153,134,White Wolf (From Wildeye),AMFire,1,0.89
+Data_Units,153,134,White Wolf (From Wildeye),AMExplosive,1.25,1.1125
+Data_Units,153,134,White Wolf (From Wildeye),AMMagical,1.25,1.1125
+Data_Units,153,134,White Wolf (From Wildeye),LOS,16,17.6
+Data_Units,153,134,White Wolf (From Wildeye),StaminaWhenRunning,1.75,1.575
+Data_Units,153,134,White Wolf (From Wildeye),DirtSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),ForestSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),GrassSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),MudSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),RiceSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),RockSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),SnowSpeedMultiplier,1,1.05
+Data_Units,153,134,White Wolf (From Wildeye),WaterSpeedMultiplier,0.75,0.7875
+Data_Units,155,126,Wolf Digger,RiceTrainCost,30,27
+Data_Units,155,126,Wolf Digger,WaterTrainCost,30,27
+Data_Units,155,126,Wolf Digger,MaxHealth,350,392
+Data_Units,155,126,Wolf Digger,HealthRecoveryRate,1.5,1.68
+Data_Units,155,126,Wolf Digger,MaxFatigue,100,112
+Data_Units,155,126,Wolf Digger,FatigueRecovery,3.75,4.2
+Data_Units,155,126,Wolf Digger,AMCutting,1.5,1.335
+Data_Units,155,126,Wolf Digger,AMPiercing,1,0.89
+Data_Units,155,126,Wolf Digger,AMBlunt,1.5,1.335
+Data_Units,155,126,Wolf Digger,AMFire,1,0.89
+Data_Units,155,126,Wolf Digger,AMExplosive,0.5,0.445
+Data_Units,155,126,Wolf Digger,AMMagical,0.5,0.445
+Data_Units,155,126,Wolf Digger,LOS,20,22
+Data_Units,155,126,Wolf Digger,StaminaWhenRunning,1.75,1.575
+Data_Units,155,126,Wolf Digger,DirtSpeedMultiplier,1,1.05
+Data_Units,155,126,Wolf Digger,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,155,126,Wolf Digger,GrassSpeedMultiplier,1,1.05
+Data_Units,155,126,Wolf Digger,MudSpeedMultiplier,1,1.05
+Data_Units,155,126,Wolf Digger,RiceSpeedMultiplier,1,1.05
+Data_Units,155,126,Wolf Digger,RockSpeedMultiplier,1,1.05
+Data_Units,155,126,Wolf Digger,SnowSpeedMultiplier,1,1.05
+Data_Units,155,126,Wolf Digger,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,156,127,Wolf Dryad,RiceTrainCost,30,27
+Data_Units,156,127,Wolf Dryad,WaterTrainCost,60,54
+Data_Units,156,127,Wolf Dryad,MaxHealth,380,426
+Data_Units,156,127,Wolf Dryad,HealthRecoveryRate,1.75,1.96
+Data_Units,156,127,Wolf Dryad,MaxFatigue,100,112
+Data_Units,156,127,Wolf Dryad,FatigueRecovery,2.5,2.8
+Data_Units,156,127,Wolf Dryad,AMCutting,0.5,0.445
+Data_Units,156,127,Wolf Dryad,AMPiercing,0.88,0.7832
+Data_Units,156,127,Wolf Dryad,AMBlunt,0.66,0.5874
+Data_Units,156,127,Wolf Dryad,AMFire,1,0.89
+Data_Units,156,127,Wolf Dryad,AMExplosive,1.25,1.1125
+Data_Units,156,127,Wolf Dryad,AMMagical,1.25,1.1125
+Data_Units,156,127,Wolf Dryad,LOS,13,14.3
+Data_Units,156,127,Wolf Dryad,StaminaWhenRunning,1.75,1.575
+Data_Units,156,127,Wolf Dryad,DirtSpeedMultiplier,1,1.05
+Data_Units,156,127,Wolf Dryad,ForestSpeedMultiplier,1.25,1.3125
+Data_Units,156,127,Wolf Dryad,GrassSpeedMultiplier,1,1.05
+Data_Units,156,127,Wolf Dryad,MudSpeedMultiplier,1,1.05
+Data_Units,156,127,Wolf Dryad,RiceSpeedMultiplier,1,1.05
+Data_Units,156,127,Wolf Dryad,RockSpeedMultiplier,1,1.05
+Data_Units,156,127,Wolf Dryad,SnowSpeedMultiplier,1,1.05
+Data_Units,156,127,Wolf Dryad,WaterSpeedMultiplier,0.75,0.7875
+Data_Upgrades,11,45,1,Value,0.800000011920929,0.7
+Data_Upgrades,11,45,1,Time,30,27
+Data_Upgrades,16,46,1,Value,1.25,1.375
+Data_Upgrades,16,46,1,Time,30,27
+Data_Upgrades,19,47,1,Time,30,27
+Data_Upgrades,20,48,1,Time,30,27
+Data_Upgrades,23,49,1,Value,1.5,1.75
+Data_Upgrades,23,49,1,Time,30,27
+Data_Upgrades,26,50,1,Value,0.75,0.625
+Data_Upgrades,26,50,1,Time,30,27
+Data_Upgrades,28,51,1,Value,1.5,1.75
+Data_Upgrades,28,51,1,Time,30,27
+Data_Upgrades,32,52,1,Value,0.5,0.25
+Data_Upgrades,32,52,1,Time,30,27
+Data_Upgrades,37,53,1,Value,1.5,1.75
+Data_Upgrades,37,53,1,Time,30,27
+Data_Upgrades,38,54,1,Value,1.5,1.75
+Data_Upgrades,38,54,1,Time,30,27
+Data_Upgrades,43,55,1,Value,1.5,1.75
+Data_Upgrades,43,55,1,Time,30,27
+Data_Upgrades,53,56,1,Time,30,27
+Data_Upgrades,55,57,1,Value,2,2.5
+Data_Upgrades,55,57,1,Time,30,27
+Data_Upgrades,58,58,1,Time,30,27
+Data_Upgrades,60,59,1,Value,1.25,1.375
+Data_Upgrades,60,59,1,Time,30,27
+Data_Weapons,8,6,Ballista Melee,BaseDamage,12,13.44
+Data_Weapons,9,7,Ballista Ranged,BaseDamage,31,34.72
+Data_Weapons,9,7,Ballista Ranged,MaxRange,17,18.7
+Data_Weapons,9,7,Ballista Ranged,MaxMountedRange,17,18.7
+Data_Weapons,9,7,Ballista Ranged,WatchtowerMaxRange,18,19.8
+Data_Weapons,11,9,Berserker's Melee,BaseDamage,22,24.64
+Data_Weapons,21,19,Brawler's Melee,BaseDamage,18.5,20.72
+Data_Weapons,34,32,,BaseDamage,22.5,25.2
+Data_Weapons,44,42,,BaseDamage,12.5,14
+Data_Weapons,44,42,,MaxRange,8,8.8
+Data_Weapons,44,42,,WatchtowerMaxRange,9,9.9
+Data_Weapons,45,43,,BaseDamage,8,8.96
+Data_Weapons,51,49,,BaseDamage,20,22.4
+Data_Weapons,51,49,,PoisonDamage,24,26.64
+Data_Weapons,56,54,,BaseDamage,30,33.6
+Data_Weapons,59,57,,BaseDamage,25,28
+Data_Weapons,59,57,,FirePointDamage,0.0850000008940697,0.09435
+Data_Weapons,59,57,,MaxRange,10,11
+Data_Weapons,59,57,,MaxMountedRange,10,11
+Data_Weapons,59,57,,WatchtowerMaxRange,10,11
+Data_Weapons,73,71,,BaseDamage,15,16.8
+Data_Weapons,74,72,,BaseDamage,35,39.2
+Data_Weapons,74,72,,MaxRange,21,23.1
+Data_Weapons,74,72,,MaxMountedRange,11,12.1
+Data_Weapons,74,72,,WatchtowerMaxRange,22,24.2
+Data_Weapons,75,73,,BaseDamage,35,39.2
+Data_Weapons,75,73,,MaxRange,21,23.1
+Data_Weapons,83,81,,BaseDamage,10,11.2
+Data_Weapons,83,81,,MaxRange,4,4.4
+Data_Weapons,83,81,,MaxMountedRange,4,4.4
+Data_Weapons,83,81,,WatchtowerMaxRange,2,2.2
+Data_Weapons,91,89,,BaseDamage,15,16.8
+Data_Weapons,91,89,,FirePointDamage,0.0199999995529652,0.0222
+Data_Weapons,94,92,,MaxRange,15,16.5
+Data_Weapons,94,92,,MaxMountedRange,15,16.5
+Data_Weapons,94,92,,WatchtowerMaxRange,10,11
+Data_Weapons,95,93,,BaseDamage,9,10.08
+Data_Weapons,95,93,,FirePointDamage,0.0549999997019768,0.06105
+Data_Weapons,95,93,,MaxRange,12,13.2
+Data_Weapons,95,93,,MaxMountedRange,12,13.2
+Data_Weapons,95,93,,WatchtowerMaxRange,13,14.3
+Data_Weapons,107,105,,BaseDamage,6.25,7
+Data_Weapons,109,107,ZE Packmaster Fists,BaseDamage,10,11.2
+Data_Weapons,112,110,ZE Wolf Peasant's Claws,BaseDamage,7.5,8.4
+Data_Weapons,120,118,,BaseDamage,30,33.6
+Data_Weapons,128,126,,BaseDamage,22,24.64
+Data_Weapons,128,126,,MaxRange,12,13.2
+Data_Weapons,128,126,,MaxMountedRange,12,13.2
+Data_Weapons,128,126,,WatchtowerMaxRange,13,14.3
+Data_Weapons,133,131,,BaseDamage,20,22.4
+Data_Weapons,156,154,,BaseDamage,20,22.4
+Data_Weapons,157,155,,BaseDamage,13,14.56
+Data_Weapons,164,163,,BaseDamage,75,84
+Data_Weapons,165,164,,BaseDamage,27.5,30.8
+Data_Weapons,165,164,,MaxRange,21,23.1
+Data_Weapons,165,164,,MaxMountedRange,11,12.1
+Data_Weapons,165,164,,WatchtowerMaxRange,22,24.2
+Data_Weapons,169,168,,BaseDamage,14,15.68
+Data_Weapons,176,175,,BaseDamage,29,32.48
+Data_Weapons,176,175,,MaxRange,21,23.1
+Data_Weapons,193,192,,BaseDamage,18,20.16
+Data_Weapons,194,193,,BaseDamage,18,20.16
+Data_Weapons,195,194,,BaseDamage,20,22.4

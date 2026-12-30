@@ -1,0 +1,572 @@
+Sheet,Row,ID,Name,Column,Old,New
+Data_BattleGear,2,0,30,Time,5,4.5
+Data_BattleGear,3,1,15,Time,5,4.5
+Data_BattleGear,4,2,35,Time,5,4.5
+Data_BattleGear,5,3,35,Time,5,4.5
+Data_BattleGear,6,4,40,Time,5,4.5
+Data_BattleGear,7,5,25,Time,5,4.5
+Data_BattleGear,8,6,25,Time,5,4.5
+Data_BattleGear,9,7,35,Time,5,4.5
+Data_BattleGear,10,8,40,Time,5,4.5
+Data_BattleGear,11,9,40,Time,15,13.5
+Data_BattleGear,12,10,40,Time,5,4.5
+Data_BattleGear,13,11,35,Time,12,10.8
+Data_BattleGear,14,12,25,Time,5,4.5
+Data_BattleGear,15,13,35,Time,5,4.5
+Data_BattleGear,16,14,25,Time,5,4.5
+Data_BattleGear,17,15,25,Time,10,9
+Data_BattleGear,38,17,25,Time,5,4.5
+Data_BattleGear,43,22,25,Time,5,4.5
+Data_BattleGear,44,23,25,Time,5,4.5
+Data_BattleGear,45,24,25,Time,5,4.5
+Data_BattleGear,46,25,60,Time,5,4.5
+Data_BattleGear,47,26,25,Time,5,4.5
+Data_BattleGear,51,30,30,Time,25,22.5
+Data_BattleGear,52,31,30,Time,25,22.5
+Data_BattleGear,53,32,30,Time,25,22.5
+Data_BattleGear,55,34,25,Time,5,4.5
+Data_BattleGear,56,35,25,Time,5,4.5
+Data_BattleGear,57,36,25,Time,5,4.5
+Data_BattleGear,59,38,0,Time,5,4.5
+Data_BattleGear,62,41,90,Time,5,4.5
+Data_BattleGear,73,52,25,Time,5,4.5
+Data_BattleGear,74,53,35,Time,5,4.5
+Data_BattleGear,75,54,25,Time,5,4.5
+Data_BattleGear,76,55,35,Time,5,4.5
+Data_BattleGear,77,56,15,Time,5,4.5
+Data_BattleGear,78,57,25,Time,5,4.5
+Data_BattleGear,79,58,35,Time,5,4.5
+Data_BattleGear,80,59,25,Time,5,4.5
+Data_BattleGear,81,60,35,Time,5,4.5
+Data_BattleGear,82,61,40,Time,5,4.5
+Data_BattleGear,84,63,25,Time,5,4.5
+Data_BattleGear,85,64,25,Time,5,4.5
+Data_BattleGear,86,65,30,Time,10,9
+Data_BattleGear,87,66,35,Time,10,9
+Data_BattleGear,88,67,50,Time,15,13.5
+Data_BattleGear,89,68,35,Time,5,4.5
+Data_BattleGear,92,71,25,Time,5,4.5
+Data_BattleGear,93,72,25,Time,5,4.5
+Data_BattleGear,94,73,25,Time,5,4.5
+Data_BattleGear,95,74,100,Time,5,4.5
+Data_BattleGear,96,75,25,Time,5,4.5
+Data_BattleGear,97,76,25,Time,5,4.5
+Data_BattleGear,98,77,25,Time,5,4.5
+Data_BattleGear,99,78,25,Time,5,4.5
+Data_BattleGear,100,79,30,Time,10,9
+Data_BattleGear,101,80,25,Time,5,4.5
+Data_BattleGear,102,81,25,Time,5,4.5
+Data_BattleGear,103,101,35,Time,5,4.5
+Data_BattleGear,104,102,35,Time,5,4.5
+Data_BattleGear,105,103,0,Time,5,4.5
+Data_BattleGear,106,104,35,Time,5,4.5
+Data_BattleGear,107,105,35,Time,5,4.5
+Data_BattleGear,109,107,0,Time,5,4.5
+Data_BattleGear,110,108,0,Time,5,4.5
+Data_BattleGear,111,109,0,Time,5,4.5
+Data_BattleGear,112,110,0,Time,5,4.5
+Data_BattleGear,113,111,25,Time,5,4.5
+Data_BattleGear,114,112,25,Time,5,4.5
+Data_BattleGear,125,123,35,Time,5,4.5
+Data_BattleGear,126,124,35,Time,5,4.5
+Data_BattleGear,127,125,0,Time,5,4.5
+Data_BattleGear,128,126,35,Time,5,4.5
+Data_BattleGear,129,127,35,Time,5,4.5
+Data_BattleGear,130,128,0,Time,5,4.5
+Data_BattleGear,131,129,25,Time,5,4.5
+Data_BattleGear,132,130,25,Time,5,4.5
+Data_BattleGear,133,131,25,Time,5,4.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime1,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime2,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime3,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime4,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,BuildTime,40,36
+Data_Buildings,3,1,Dragon Bath House,UnitTrainingTime1,25,22.5
+Data_Buildings,3,1,Dragon Bath House,BuildTime,60,54
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime1,25,22.5
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime2,25,22.5
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime3,25,22.5
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime4,25,22.5
+Data_Buildings,4,2,Dragon Dojo,BuildTime,40,36
+Data_Buildings,5,3,Dragon Monument,BuildTime,90,81
+Data_Buildings,6,4,Dragon Fireworks Factory,BuildTime,60,54
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime1,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime2,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime3,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime4,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime6,45,40.5
+Data_Buildings,7,5,Dragon Keep,BuildTime,90,81
+Data_Buildings,8,6,Dragon Peasant Hut,BuildTime,30,27
+Data_Buildings,9,7,Dragon Peasant Hut Burning,BuildTime,30,27
+Data_Buildings,10,8,Dragon Rice Field,BuildTime,60,54
+Data_Buildings,11,9,Dragon Shrine,BuildTime,60,54
+Data_Buildings,12,10,Dragon Stables,BuildTime,90,81
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime1,25,22.5
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime2,25,22.5
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime3,25,22.5
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime4,25,22.5
+Data_Buildings,13,11,Dragon Target Range,BuildTime,40,36
+Data_Buildings,14,12,Dragon Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,14,12,Dragon Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,14,12,Dragon Town Square,BuildTime,60,54
+Data_Buildings,15,13,Dragon Watchtower,BuildTime,90,81
+Data_Buildings,16,14,Dragon Well,BuildTime,60,54
+Data_Buildings,17,41,Lotus Aviary,UnitTrainingTime1,25,22.5
+Data_Buildings,17,41,Lotus Aviary,BuildTime,40,36
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime1,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime2,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime3,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime4,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,BuildTime,40,36
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime1,30,27
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime2,30,27
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime3,30,27
+Data_Buildings,19,43,Lotus Crypt,BuildTime,90,81
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime1,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime2,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime3,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime4,25,22.5
+Data_Buildings,20,44,Lotus Forge,BuildTime,40,36
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime1,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime2,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime3,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime4,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,21,45,Lotus Keep,BuildTime,90,81
+Data_Buildings,22,46,Lotus Peasant Hut,BuildTime,30,27
+Data_Buildings,23,47,Lotus Peasant Hut (Burning),BuildTime,30,27
+Data_Buildings,24,48,Lotus Rice Field,BuildTime,60,54
+Data_Buildings,25,49,Lotus Stables,BuildTime,90,81
+Data_Buildings,26,50,Lotus Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,26,50,Lotus Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,26,50,Lotus Town Square,BuildTime,60,54
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime1,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime2,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime3,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime4,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,BuildTime,40,36
+Data_Buildings,28,52,Lotus Warlock's Tower,BuildTime,90,81
+Data_Buildings,28,52,Lotus Warlock's Tower,DockingTrainingTime,25,22.5
+Data_Buildings,29,53,Lotus Watchtower,BuildTime,90,81
+Data_Buildings,30,54,Lotus Well,BuildTime,60,54
+Data_Buildings,31,15,Reserved 00,BuildTime,20,18
+Data_Buildings,32,16,Reserved 01,BuildTime,20,18
+Data_Buildings,33,17,Reserved 02,BuildTime,20,18
+Data_Buildings,34,18,Reserved 03,BuildTime,20,18
+Data_Buildings,35,19,Reserved 04,BuildTime,20,18
+Data_Buildings,36,20,Reserved 05,BuildTime,20,18
+Data_Buildings,37,21,Reserved 06,BuildTime,20,18
+Data_Buildings,38,22,Reserved 07,BuildTime,20,18
+Data_Buildings,39,23,Reserved 08,BuildTime,20,18
+Data_Buildings,40,24,Reserved 09,BuildTime,20,18
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime1,25,22.5
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime2,25,22.5
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime3,25,22.5
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime4,25,22.5
+Data_Buildings,41,27,Serpent Alchemist,BuildTime,40,36
+Data_Buildings,42,28,Serpent Bath House,UnitTrainingTime1,25,22.5
+Data_Buildings,42,28,Serpent Bath House,BuildTime,60,54
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime1,45,40.5
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime2,30,27
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime3,45,40.5
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime4,45,40.5
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,43,29,Serpent Keep,BuildTime,90,81
+Data_Buildings,44,30,Serpent Metal Shop,BuildTime,60,54
+Data_Buildings,45,31,Serpent Necromancer Throne,BuildTime,90,81
+Data_Buildings,45,31,Serpent Necromancer Throne,DockingTrainingTime,35,31.5
+Data_Buildings,46,32,Serpent Peasant Hut,BuildTime,30,27
+Data_Buildings,47,33,Serpent Rice Field,BuildTime,60,54
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime1,25,22.5
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime2,25,22.5
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime3,25,22.5
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime4,25,22.5
+Data_Buildings,48,34,Sharpshooter Guild,BuildTime,40,36
+Data_Buildings,49,35,Serpent Stables,BuildTime,90,81
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime1,25,22.5
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime2,25,22.5
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime3,25,22.5
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime4,25,22.5
+Data_Buildings,50,36,Serpent Tavern,BuildTime,40,36
+Data_Buildings,51,37,Serpent Thieves' Guild,BuildTime,40,36
+Data_Buildings,52,38,Serpent Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,52,38,Serpent Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,52,38,Serpent Town Square,BuildTime,60,54
+Data_Buildings,53,39,Serpent Watchtower,BuildTime,90,81
+Data_Buildings,54,40,Serpent Well,BuildTime,60,54
+Data_Buildings,55,69,Lotus Ark (Restored),BuildTime,20,18
+Data_Buildings,56,70,Lotus Ark (Sunken),BuildTime,20,18
+Data_Buildings,57,25,Lotus Dam,BuildTime,20,18
+Data_Buildings,58,71,Lotus Orb Altar,BuildTime,20,18
+Data_Buildings,59,72,Lotus Pier,BuildTime,20,18
+Data_Buildings,60,73,Lotus Pier (Damaged),BuildTime,20,18
+Data_Buildings,61,74,Monastery,BuildTime,20,18
+Data_Buildings,62,75,Serpentholm Ruins,BuildTime,20,18
+Data_Buildings,63,76,New Building,BuildTime,20,18
+Data_Buildings,64,77,Soul Flame,BuildTime,20,18
+Data_Buildings,65,78,Swans' Pool,BuildTime,20,18
+Data_Buildings,66,79,Tea House,BuildTime,20,18
+Data_Buildings,67,80,Wolf Gate,BuildTime,20,18
+Data_Buildings,68,81,Wolf Shale Mine 1,BuildTime,20,18
+Data_Buildings,69,82,Wolf Shale Mine 2,BuildTime,20,18
+Data_Buildings,70,83,Wolf Shale Mine 3,BuildTime,20,18
+Data_Buildings,71,26,Wolf Orb Holder,BuildTime,20,18
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime1,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime2,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime3,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime4,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,BuildTime,40,36
+Data_Buildings,73,56,Wolf Cairn,BuildTime,60,54
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime1,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime2,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime3,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime4,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,BuildTime,40,36
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime1,60,54
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime2,30,27
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime3,45,40.5
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime4,45,40.5
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,75,58,Wolf Keep,BuildTime,90,81
+Data_Buildings,76,59,Wolf Peasant Hut,BuildTime,30,27
+Data_Buildings,77,60,Wolf Peasant Hut (Burning),BuildTime,30,27
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime1,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime2,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime3,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime4,25,22.5
+Data_Buildings,78,61,Wolf Quarry,BuildTime,40,36
+Data_Buildings,79,62,Wolf Rice Field,BuildTime,60,54
+Data_Buildings,80,63,Wolf Shalery,BuildTime,90,81
+Data_Buildings,81,64,Wolf Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,81,64,Wolf Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,81,64,Wolf Town Square,BuildTime,60,54
+Data_Buildings,82,65,Wolf Vitality Garden,UnitTrainingTime1,25,22.5
+Data_Buildings,82,65,Wolf Vitality Garden,BuildTime,60,54
+Data_Buildings,83,66,Wolf Watchtower,BuildTime,90,81
+Data_Buildings,84,67,Wolf Well,BuildTime,60,54
+Data_Buildings,85,68,Wolf Wolves' Den,UnitTrainingTime1,25,22.5
+Data_Buildings,85,68,Wolf Wolves' Den,BuildTime,90,81
+Data_Buildings,86,84,Dragon Royal Academy,UnitTrainingTime1,25,22.5
+Data_Buildings,86,84,Dragon Royal Academy,UnitTrainingTime2,25,22.5
+Data_Buildings,86,84,Dragon Royal Academy,BuildTime,20,18
+Data_Buildings,87,86,Lotus Flesh Crucible,UnitTrainingTime1,25,22.5
+Data_Buildings,87,86,Lotus Flesh Crucible,UnitTrainingTime2,25,22.5
+Data_Buildings,87,86,Lotus Flesh Crucible,BuildTime,20,18
+Data_Buildings,88,88,Reserve 00,BuildTime,20,18
+Data_Buildings,89,89,Reserve 01,BuildTime,20,18
+Data_Buildings,90,90,Reserve 02,BuildTime,20,18
+Data_Buildings,91,91,Reserve 03,BuildTime,20,18
+Data_Buildings,92,92,Reserve 04,BuildTime,20,18
+Data_Buildings,93,93,Reserve 05,BuildTime,20,18
+Data_Buildings,94,94,Reserve 06,BuildTime,20,18
+Data_Buildings,95,95,Reserve 07,BuildTime,20,18
+Data_Buildings,96,96,Reserve 08,BuildTime,20,18
+Data_Buildings,97,97,Reserve 09,BuildTime,20,18
+Data_Buildings,98,85,Serpent Assassins Den,UnitTrainingTime1,25,22.5
+Data_Buildings,98,85,Serpent Assassins Den,UnitTrainingTime2,25,22.5
+Data_Buildings,98,85,Serpent Assassins Den,BuildTime,20,18
+Data_Buildings,99,98,Landslide,BuildTime,20,18
+Data_Buildings,100,99,Lever (for puzzles),BuildTime,20,18
+Data_Buildings,101,100,Magic Barrier,BuildTime,20,18
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime1,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime2,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime3,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime4,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime5,45,40.5
+Data_Buildings,102,101,Phase Spire,BuildTime,90,81
+Data_Buildings,103,102,Shale Mine Prison Cell,BuildTime,20,18
+Data_Buildings,104,103,Rice Bin,BuildTime,20,18
+Data_Buildings,105,104,Shale Pile,BuildTime,20,18
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime1,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime2,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime3,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime4,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime5,45,40.5
+Data_Buildings,106,105,Soban's Lab,BuildTime,90,81
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime1,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime2,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime3,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime4,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime5,45,40.5
+Data_Buildings,107,106,Totem Control Device 1,BuildTime,90,81
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime1,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime2,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime3,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime4,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime5,45,40.5
+Data_Buildings,108,107,Totem Control Device 2,BuildTime,90,81
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime1,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime2,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime3,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime4,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime5,45,40.5
+Data_Buildings,109,108,Totem Control Device 3,BuildTime,90,81
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime1,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime2,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime3,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime4,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime5,45,40.5
+Data_Buildings,110,109,Totem Control Device 4,BuildTime,90,81
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime1,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime2,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime3,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime4,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,111,110,Yvaine's Keep,BuildTime,90,81
+Data_Buildings,112,87,Wolf Forest Temple,UnitTrainingTime1,25,22.5
+Data_Buildings,112,87,Wolf Forest Temple,UnitTrainingTime2,25,22.5
+Data_Buildings,112,87,Wolf Forest Temple,BuildTime,20,18
+Data_Clans,2,0,220,Millirice,200,220
+Data_Clans,2,0,220,Milliwater,200,220
+Data_Clans,2,0,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,2,0,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,2,0,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,4,2,220,Millirice,200,220
+Data_Clans,4,2,220,Milliwater,200,220
+Data_Clans,4,2,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,4,2,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,4,2,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,5,3,220,Millirice,200,220
+Data_Clans,5,3,220,Milliwater,200,220
+Data_Clans,5,3,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,5,3,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,5,3,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,7,5,220,Millirice,200,220
+Data_Clans,7,5,220,Milliwater,200,220
+Data_Clans,7,5,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,7,5,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,7,5,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Techniques,2,0,1,Time,30,27
+Data_Techniques,3,1,1,Time,30,27
+Data_Techniques,4,55,1,Time,30,27
+Data_Techniques,5,40,0,Time,30,27
+Data_Techniques,6,2,1,Time,30,27
+Data_Techniques,7,25,0,Time,30,27
+Data_Techniques,8,41,0,Time,30,27
+Data_Techniques,9,42,0,Time,30,27
+Data_Techniques,10,43,0,Time,30,27
+Data_Techniques,11,26,0,Time,30,27
+Data_Techniques,12,56,1,Time,30,27
+Data_Techniques,13,3,1,Time,30,27
+Data_Techniques,14,4,1,Time,30,27
+Data_Techniques,15,5,1,Time,30,27
+Data_Techniques,16,27,0,Time,30,27
+Data_Techniques,17,57,1,Time,30,27
+Data_Techniques,18,58,1,Time,30,27
+Data_Techniques,19,28,0,Time,30,27
+Data_Techniques,20,59,1,Time,30,27
+Data_Techniques,21,60,1,Time,30,27
+Data_Techniques,22,29,0,Time,30,27
+Data_Techniques,23,44,0,Time,30,27
+Data_Techniques,24,61,1,Time,30,27
+Data_Techniques,25,30,0,Time,30,27
+Data_Techniques,26,45,0,Time,30,27
+Data_Techniques,27,62,1,Time,30,27
+Data_Techniques,28,63,1,Time,30,27
+Data_Techniques,29,31,0,Time,30,27
+Data_Techniques,30,46,0,Time,30,27
+Data_Techniques,31,6,1,Time,30,27
+Data_Techniques,32,64,1,Time,30,27
+Data_Techniques,33,47,0,Time,30,27
+Data_Techniques,34,48,0,Time,30,27
+Data_Techniques,35,49,0,Time,30,27
+Data_Techniques,36,32,0,Time,30,27
+Data_Techniques,37,7,1,Time,30,27
+Data_Techniques,38,65,1,Time,30,27
+Data_Techniques,39,66,1,Time,30,27
+Data_Techniques,40,67,1,Time,30,27
+Data_Techniques,41,8,1,Time,30,27
+Data_Techniques,42,33,0,Time,30,27
+Data_Techniques,43,34,0,Time,30,27
+Data_Techniques,44,35,0,Time,30,27
+Data_Techniques,45,9,1,Time,30,27
+Data_Techniques,46,10,1,Time,30,27
+Data_Techniques,47,11,1,Time,30,27
+Data_Techniques,48,12,1,Time,30,27
+Data_Techniques,49,13,1,Time,30,27
+Data_Techniques,50,14,1,Time,30,27
+Data_Techniques,51,15,1,Time,30,27
+Data_Techniques,52,16,1,Time,30,27
+Data_Techniques,53,17,1,Time,30,27
+Data_Techniques,54,18,1,Time,30,27
+Data_Techniques,55,19,1,Time,30,27
+Data_Techniques,56,50,0,Time,30,27
+Data_Techniques,57,20,1,Time,30,27
+Data_Techniques,58,36,0,Time,30,27
+Data_Techniques,59,21,1,Time,30,27
+Data_Techniques,60,51,0,Time,30,27
+Data_Techniques,61,52,0,Time,30,27
+Data_Techniques,62,22,1,Time,30,27
+Data_Techniques,63,37,0,Time,30,27
+Data_Techniques,64,23,1,Time,30,27
+Data_Techniques,65,53,0,Time,30,27
+Data_Techniques,66,38,0,Time,30,27
+Data_Techniques,67,54,0,Time,30,27
+Data_Techniques,68,39,0,Time,30,27
+Data_Techniques,69,68,1,Time,30,27
+Data_Techniques,70,69,1,Time,30,27
+Data_Techniques,71,24,1,Time,30,27
+Data_Techniques,72,79,1,Time,30,27
+Data_Techniques,73,76,0,Time,30,27
+Data_Techniques,74,77,0,Time,30,27
+Data_Techniques,75,70,1,Time,30,27
+Data_Techniques,76,73,0,Time,30,27
+Data_Techniques,77,71,1,Time,30,27
+Data_Techniques,78,78,0,Time,30,27
+Data_Techniques,79,74,0,Time,30,27
+Data_Techniques,80,75,0,Time,30,27
+Data_Techniques,81,80,1,Time,30,27
+Data_Techniques,82,72,1,Time,30,27
+Data_Techniques,83,81,1,Time,30,27
+Data_Units,11,85,Hero Arah,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,12,86,Hero Budo,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,13,87,Hero Gaihla,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,14,88,Hero Garrin,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,15,89,Hero Grayback,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,16,90,Hero Issyl,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,17,91,Hero Kazan,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,18,92,Hero Kenji,MaxHealth,675,1079
+Data_Units,18,92,Hero Kenji,HealthRecoveryRate,1.25,1.625
+Data_Units,18,92,Hero Kenji,MaxFatigue,100,130
+Data_Units,18,92,Hero Kenji,FatigueRecovery,2.5,3.25
+Data_Units,18,92,Hero Kenji,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,19,93,Hero Kenji No Sword,MaxHealth,700,1120
+Data_Units,19,93,Hero Kenji No Sword,HealthRecoveryRate,1.25,1.625
+Data_Units,19,93,Hero Kenji No Sword,MaxFatigue,100,130
+Data_Units,19,93,Hero Kenji No Sword,FatigueRecovery,2.5,3.25
+Data_Units,19,93,Hero Kenji No Sword,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,20,94,Hero Kenji (Serpent),MaxHealth,700,1120
+Data_Units,20,94,Hero Kenji (Serpent),HealthRecoveryRate,1.25,1.625
+Data_Units,20,94,Hero Kenji (Serpent),MaxFatigue,100,130
+Data_Units,20,94,Hero Kenji (Serpent),FatigueRecovery,2.5,3.25
+Data_Units,20,94,Hero Kenji (Serpent),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,21,95,Hero Kenji Young,MaxHealth,700,1120
+Data_Units,21,95,Hero Kenji Young,HealthRecoveryRate,1.25,1.625
+Data_Units,21,95,Hero Kenji Young,MaxFatigue,100,130
+Data_Units,21,95,Hero Kenji Young,FatigueRecovery,2.5,3.25
+Data_Units,21,95,Hero Kenji Young,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,22,96,Hero Kenji 2,MaxHealth,700,1120
+Data_Units,22,96,Hero Kenji 2,HealthRecoveryRate,1.25,1.625
+Data_Units,22,96,Hero Kenji 2,MaxFatigue,100,130
+Data_Units,22,96,Hero Kenji 2,FatigueRecovery,2.5,3.25
+Data_Units,22,96,Hero Kenji 2,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,23,97,Hero Kenji 2 No Sword,MaxHealth,700,1120
+Data_Units,23,97,Hero Kenji 2 No Sword,HealthRecoveryRate,1.25,1.625
+Data_Units,23,97,Hero Kenji 2 No Sword,MaxFatigue,100,130
+Data_Units,23,97,Hero Kenji 2 No Sword,FatigueRecovery,2.5,3.25
+Data_Units,23,97,Hero Kenji 2 No Sword,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,24,98,Hero Kenji 2 (Serpent),MaxHealth,700,1120
+Data_Units,24,98,Hero Kenji 2 (Serpent),HealthRecoveryRate,1.25,1.625
+Data_Units,24,98,Hero Kenji 2 (Serpent),MaxFatigue,100,130
+Data_Units,24,98,Hero Kenji 2 (Serpent),FatigueRecovery,2.5,3.25
+Data_Units,24,98,Hero Kenji 2 (Serpent),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,25,99,Hero Kenji 3,MaxHealth,900,1440
+Data_Units,25,99,Hero Kenji 3,HealthRecoveryRate,1.25,1.625
+Data_Units,25,99,Hero Kenji 3,MaxFatigue,100,130
+Data_Units,25,99,Hero Kenji 3,FatigueRecovery,2.5,3.25
+Data_Units,25,99,Hero Kenji 3,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,26,100,Hero Kenji (One with the Dragon),MaxHealth,1800,2880
+Data_Units,26,100,Hero Kenji (One with the Dragon),HealthRecoveryRate,2,2.6
+Data_Units,26,100,Hero Kenji (One with the Dragon),MaxFatigue,200,260
+Data_Units,26,100,Hero Kenji (One with the Dragon),FatigueRecovery,5,6.5
+Data_Units,26,100,Hero Kenji (One with the Dragon),YinYangDamageIncrementor,0.200000002980232,0.22
+Data_Units,27,101,Hero Kenji 3 Serpent,MaxHealth,900,1440
+Data_Units,27,101,Hero Kenji 3 Serpent,HealthRecoveryRate,1.25,1.625
+Data_Units,27,101,Hero Kenji 3 Serpent,MaxFatigue,100,130
+Data_Units,27,101,Hero Kenji 3 Serpent,FatigueRecovery,2.5,3.25
+Data_Units,27,101,Hero Kenji 3 Serpent,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,28,102,Hero Koril,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,29,103,Hero Longtooth,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,30,104,Serpent Necromancer,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,31,105,Hero Otomo,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,32,106,Hero Otomo No Sword,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,33,107,Hero Shinja,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,34,108,Hero Shinja No Sword,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,35,109,Hero Soban,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,36,110,Hero Tao,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,37,111,Hero The Shale Lord,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,38,112,Hero Utara,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,39,113,Hero Vetkin,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,40,114,Hero Zymeth,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,41,115,Hero Zymeth No Corruption,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,43,31,Lotus Brother One,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,44,32,Lotus Brother Two,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,45,33,Lotus Brother Three,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,122,136,Hero Grayback (Endgame),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,123,137,Hero Grayback (Middle),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,124,138,Hero Grayback (Slave),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,125,139,Hero Longtooth (Slave),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,126,140,Hero Taro,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,127,141,Hero Teppo,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,128,142,Hero Wildeye,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,129,143,Hero Yvaine,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,130,144,Hero Yvaine (Ungodly Power),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,152,133,Spirit Wolf,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Upgrades,2,0,1,Time,30,27
+Data_Upgrades,3,1,1,Time,30,27
+Data_Upgrades,4,15,0,Time,30,27
+Data_Upgrades,5,2,1,Time,30,27
+Data_Upgrades,6,30,0,Time,30,27
+Data_Upgrades,7,31,0,Time,30,27
+Data_Upgrades,8,32,0,Time,30,27
+Data_Upgrades,9,16,0,Time,30,27
+Data_Upgrades,10,17,0,Time,30,27
+Data_Upgrades,11,45,1,Time,30,27
+Data_Upgrades,12,3,1,Time,30,27
+Data_Upgrades,13,4,1,Time,30,27
+Data_Upgrades,14,5,1,Time,30,27
+Data_Upgrades,15,18,0,Time,30,27
+Data_Upgrades,16,46,1,Time,30,27
+Data_Upgrades,17,19,0,Time,30,27
+Data_Upgrades,18,20,0,Time,30,27
+Data_Upgrades,19,47,1,Time,30,27
+Data_Upgrades,20,48,1,Time,30,27
+Data_Upgrades,21,21,0,Time,30,27
+Data_Upgrades,22,6,1,Time,30,27
+Data_Upgrades,23,49,1,Time,30,27
+Data_Upgrades,24,22,0,Time,30,27
+Data_Upgrades,25,33,0,Time,30,27
+Data_Upgrades,26,50,1,Time,30,27
+Data_Upgrades,27,34,0,Time,30,27
+Data_Upgrades,28,51,1,Time,30,27
+Data_Upgrades,29,23,0,Time,30,27
+Data_Upgrades,30,35,0,Time,30,27
+Data_Upgrades,31,7,1,Time,30,27
+Data_Upgrades,32,52,1,Time,30,27
+Data_Upgrades,33,36,0,Time,30,27
+Data_Upgrades,34,37,0,Time,30,27
+Data_Upgrades,35,38,0,Time,30,27
+Data_Upgrades,36,8,1,Time,30,27
+Data_Upgrades,37,53,1,Time,30,27
+Data_Upgrades,38,54,1,Time,30,27
+Data_Upgrades,39,9,1,Time,30,27
+Data_Upgrades,40,24,0,Time,30,27
+Data_Upgrades,41,25,0,Time,30,27
+Data_Upgrades,42,26,0,Time,30,27
+Data_Upgrades,43,55,1,Time,30,27
+Data_Upgrades,44,10,1,Time,30,27
+Data_Upgrades,45,39,0,Time,30,27
+Data_Upgrades,46,11,1,Time,30,27
+Data_Upgrades,47,27,0,Time,30,27
+Data_Upgrades,48,12,1,Time,30,27
+Data_Upgrades,49,40,0,Time,30,27
+Data_Upgrades,50,41,0,Time,30,27
+Data_Upgrades,51,13,1,Time,30,27
+Data_Upgrades,52,42,0,Time,30,27
+Data_Upgrades,53,56,1,Time,30,27
+Data_Upgrades,54,28,0,Time,30,27
+Data_Upgrades,55,57,1,Time,30,27
+Data_Upgrades,56,43,0,Time,30,27
+Data_Upgrades,57,29,0,Time,30,27
+Data_Upgrades,58,58,1,Time,30,27
+Data_Upgrades,59,44,0,Time,30,27
+Data_Upgrades,60,59,1,Time,30,27
+Data_Upgrades,61,14,1,Time,30,27
+Data_Weapons,67,65,,BaseDamage,20,34
+Data_Weapons,68,66,,BaseDamage,22.5,38.25
+Data_Weapons,69,67,,BaseDamage,25,42.5
+Data_Weapons,113,111,ZE Kenji Katana,BaseDamage,20,34
+Data_WorldVariables,2,0,30,ReceivedDamageYinYang,25,27.5
+Data_WorldVariables,2,0,30,InflictedDamageYinYang,14,15.4
+Data_WorldVariables,2,0,30,DamageToYinYangRatio,0.0599999986588955,0.066

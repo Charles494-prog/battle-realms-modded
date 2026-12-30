@@ -1,0 +1,1462 @@
+Sheet,Row,ID,Name,Column,Old,New
+Data_Abilities,7,5,Invisibility,StaminaDrainRate,2,1.78
+Data_Abilities,7,5,Invisibility,MoveTimeScaleMultiplier,1.25,1
+Data_Abilities,8,6,Looting,RiceCost,30,27
+Data_Abilities,8,6,Looting,WaterCost,15,14
+Data_Abilities,20,18,Slave Driver,Range,8,9
+Data_Abilities,20,18,Slave Driver,StaminaCost,33,29
+Data_Abilities,20,18,Slave Driver,CuttingDamage,25,27.75
+Data_Abilities,21,19,,BluntArmorMultiplier,2,2.11
+Data_Abilities,21,19,,PiercingArmorMultiplier,2,2.11
+Data_Abilities,21,19,,CuttingArmorMultiplier,2,2.11
+Data_Abilities,21,19,,ExplosiveArmorMultiplier,2,2.11
+Data_Abilities,21,19,,MagicalArmorMultiplier,2,2.11
+Data_Abilities,26,24,,Range,20,22
+Data_Abilities,27,25,,StaminaCost,20,18
+Data_Abilities,84,37,Dark Pact,Range,6,7
+Data_Abilities,84,37,Dark Pact,StaminaCost,50,44
+Data_Abilities,85,38,Razor Fans,Range,6,7
+Data_Abilities,85,38,Razor Fans,StaminaCost,10,9
+Data_Abilities,85,38,Razor Fans,HealthPercentageToAdd,10,11
+Data_Abilities,113,64,,StaminaCost,25,22
+Data_Abilities,113,64,,PiercingDamage,160,177.6
+Data_Abilities,114,65,,Range,6,7
+Data_Abilities,130,81,Blast Shot,StaminaCost,7,6
+Data_Abilities,132,83,Sniper Scope,StaminaCost,33,29
+Data_Abilities,132,83,Sniper Scope,MoveTimeScaleMultiplier,1.45000004768372,1
+Data_Abilities,132,83,Sniper Scope,LOSMultiplier,1.5,1.555
+Data_Abilities,132,83,Sniper Scope,MissileDamageMultiplier,1.10000002384186,1.111
+Data_Abilities,136,87,,StaminaCost,50,44
+Data_Abilities,136,87,,MaxCreatedUnits,3,999
+Data_Abilities,149,100,Brush Fire,Range,6,7
+Data_Abilities,149,100,Brush Fire,StaminaCost,45,40
+Data_Abilities,149,100,Brush Fire,FireDamage,200,222
+Data_Abilities,162,113,,StaminaCost,50,44
+Data_Abilities,164,115,,StaminaCost,7,6
+Data_Abilities,164,115,,YinAcquisitionRate,8,8.88
+Data_Abilities,170,121,Intimidation,Range,8,9
+Data_Abilities,170,121,Intimidation,StaminaCost,60,53
+Data_Abilities,177,128,,HealthCost,215,191
+Data_Abilities,177,128,,MoveTimeScaleMultiplier,0.75,1
+Data_Abilities,178,129,,StaminaCost,55,49
+Data_Abilities,179,130,Evasion,MissileAvoidanceMultiplier,3,3.22
+Data_Abilities,186,137,,Range,6,7
+Data_Abilities,186,137,,StaminaCost,60,53
+Data_Abilities,186,137,,MagicalDamage,75,83.25
+Data_Abilities,187,138,Bravado,Range,8,9
+Data_Abilities,187,138,Bravado,StaminaCost,60,53
+Data_Abilities,209,209,,MoveTimeScaleMultiplier,1.29999995231628,1
+Data_Abilities,209,209,,MissileAvoidanceMultiplier,3,3.22
+Data_Abilities,210,210,,StaminaCost,60,53
+Data_Abilities,210,210,,BluntDamage,80,88.8
+Data_Abilities,226,225,ZE Dryad AttackAnim Boost,AttackTimeScaleMultiplier,1.10000002384186,1.111
+Data_Abilities,229,228,,Range,6,7
+Data_Abilities,229,228,,StaminaCost,60,53
+Data_Abilities,233,232,Vampiric Gaze ,Range,8,9
+Data_Abilities,233,232,Vampiric Gaze ,StaminaDrainRate,5,4.45
+Data_Abilities,233,232,Vampiric Gaze ,HealthPercentageToAdd,5,6
+Data_BattleGear,2,0,30,Time,5,4.5
+Data_BattleGear,3,1,15,Time,5,4.5
+Data_BattleGear,4,2,35,Time,5,4.5
+Data_BattleGear,5,3,35,Time,5,4.5
+Data_BattleGear,6,4,40,Time,5,4.5
+Data_BattleGear,7,5,25,Time,5,4.5
+Data_BattleGear,8,6,25,Time,5,4.5
+Data_BattleGear,9,7,35,Time,5,4.5
+Data_BattleGear,10,8,40,Time,5,4.5
+Data_BattleGear,11,9,40,Time,15,13.5
+Data_BattleGear,12,10,40,Time,5,4.5
+Data_BattleGear,13,11,35,Time,12,10.8
+Data_BattleGear,14,12,25,Time,5,4.5
+Data_BattleGear,15,13,35,Time,5,4.5
+Data_BattleGear,16,14,25,Time,5,4.5
+Data_BattleGear,17,15,25,Time,10,9
+Data_BattleGear,38,17,25,Time,5,4.5
+Data_BattleGear,43,22,25,Time,5,4.5
+Data_BattleGear,44,23,25,Time,5,4.5
+Data_BattleGear,45,24,25,Time,5,4.5
+Data_BattleGear,46,25,60,Time,5,4.5
+Data_BattleGear,47,26,25,Time,5,4.5
+Data_BattleGear,51,30,30,Time,25,22.5
+Data_BattleGear,52,31,30,Time,25,22.5
+Data_BattleGear,53,32,30,Time,25,22.5
+Data_BattleGear,55,34,25,Time,5,4.5
+Data_BattleGear,56,35,25,Time,5,4.5
+Data_BattleGear,57,36,25,Time,5,4.5
+Data_BattleGear,59,38,0,Time,5,4.5
+Data_BattleGear,62,41,90,Time,5,4.5
+Data_BattleGear,73,52,25,Time,5,4.05
+Data_BattleGear,74,53,35,Time,5,4.05
+Data_BattleGear,75,54,25,Time,5,4.05
+Data_BattleGear,76,55,35,Time,5,4.05
+Data_BattleGear,77,56,15,Time,5,4.05
+Data_BattleGear,78,57,25,Time,5,4.05
+Data_BattleGear,79,58,35,Time,5,4.05
+Data_BattleGear,80,59,25,Time,5,4.05
+Data_BattleGear,81,60,35,Time,5,4.05
+Data_BattleGear,82,61,40,Time,5,4.05
+Data_BattleGear,84,63,25,Time,5,4.05
+Data_BattleGear,85,64,25,Time,5,4.05
+Data_BattleGear,86,65,30,Time,10,8.1
+Data_BattleGear,87,66,35,Time,10,8.1
+Data_BattleGear,88,67,50,Time,15,12.15
+Data_BattleGear,89,68,35,Time,5,4.05
+Data_BattleGear,92,71,25,Time,5,4.5
+Data_BattleGear,93,72,25,Time,5,4.5
+Data_BattleGear,94,73,25,Time,5,4.5
+Data_BattleGear,95,74,100,Time,5,4.5
+Data_BattleGear,96,75,25,Time,5,4.5
+Data_BattleGear,97,76,25,Time,5,4.5
+Data_BattleGear,98,77,25,Time,5,4.5
+Data_BattleGear,99,78,25,Time,5,4.5
+Data_BattleGear,100,79,30,Time,10,9
+Data_BattleGear,101,80,25,Time,5,4.5
+Data_BattleGear,102,81,25,Time,5,4.5
+Data_BattleGear,103,101,35,Time,5,4.5
+Data_BattleGear,104,102,35,Time,5,4.5
+Data_BattleGear,105,103,0,Time,5,4.5
+Data_BattleGear,106,104,35,Time,5,4.5
+Data_BattleGear,107,105,35,Time,5,4.5
+Data_BattleGear,109,107,0,Time,5,4.05
+Data_BattleGear,110,108,0,Time,5,4.5
+Data_BattleGear,111,109,0,Time,5,4.5
+Data_BattleGear,112,110,0,Time,5,4.5
+Data_BattleGear,113,111,25,Time,5,4.5
+Data_BattleGear,114,112,25,Time,5,4.5
+Data_BattleGear,125,123,35,Time,5,4.05
+Data_BattleGear,126,124,35,Time,5,4.05
+Data_BattleGear,127,125,0,Time,5,4.5
+Data_BattleGear,128,126,35,Time,5,4.05
+Data_BattleGear,129,127,35,Time,5,4.05
+Data_BattleGear,130,128,0,Time,5,4.5
+Data_BattleGear,131,129,25,Time,5,4.5
+Data_BattleGear,132,130,25,Time,5,4.5
+Data_BattleGear,133,131,25,Time,5,4.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime1,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime2,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime3,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,UnitTrainingTime4,25,22.5
+Data_Buildings,2,0,Dragon Alchemist,BuildTime,40,36
+Data_Buildings,3,1,Dragon Bath House,UnitTrainingTime1,25,22.5
+Data_Buildings,3,1,Dragon Bath House,BuildTime,60,54
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime1,25,22.5
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime2,25,22.5
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime3,25,22.5
+Data_Buildings,4,2,Dragon Dojo,UnitTrainingTime4,25,22.5
+Data_Buildings,4,2,Dragon Dojo,BuildTime,40,36
+Data_Buildings,5,3,Dragon Monument,BuildTime,90,81
+Data_Buildings,6,4,Dragon Fireworks Factory,BuildTime,60,54
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime1,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime2,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime3,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime4,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,7,5,Dragon Keep,UnitTrainingTime6,45,40.5
+Data_Buildings,7,5,Dragon Keep,BuildTime,90,81
+Data_Buildings,8,6,Dragon Peasant Hut,BuildTime,30,27
+Data_Buildings,9,7,Dragon Peasant Hut Burning,BuildTime,30,27
+Data_Buildings,10,8,Dragon Rice Field,BuildTime,60,54
+Data_Buildings,11,9,Dragon Shrine,BuildTime,60,54
+Data_Buildings,12,10,Dragon Stables,BuildTime,90,81
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime1,25,22.5
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime2,25,22.5
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime3,25,22.5
+Data_Buildings,13,11,Dragon Target Range,UnitTrainingTime4,25,22.5
+Data_Buildings,13,11,Dragon Target Range,BuildTime,40,36
+Data_Buildings,14,12,Dragon Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,14,12,Dragon Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,14,12,Dragon Town Square,BuildTime,60,54
+Data_Buildings,15,13,Dragon Watchtower,BuildTime,90,81
+Data_Buildings,16,14,Dragon Well,BuildTime,60,54
+Data_Buildings,17,41,Lotus Aviary,UnitTrainingTime1,25,22.5
+Data_Buildings,17,41,Lotus Aviary,BuildTime,40,36
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime1,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime2,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime3,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime4,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,BuildTime,40,36
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime1,30,27
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime2,30,27
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime3,30,27
+Data_Buildings,19,43,Lotus Crypt,BuildTime,90,81
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime1,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime2,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime3,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime4,25,22.5
+Data_Buildings,20,44,Lotus Forge,BuildTime,40,36
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime1,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime2,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime3,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime4,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,21,45,Lotus Keep,BuildTime,90,81
+Data_Buildings,22,46,Lotus Peasant Hut,BuildTime,30,27
+Data_Buildings,23,47,Lotus Peasant Hut (Burning),BuildTime,30,27
+Data_Buildings,24,48,Lotus Rice Field,BuildTime,60,54
+Data_Buildings,25,49,Lotus Stables,BuildTime,90,81
+Data_Buildings,26,50,Lotus Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,26,50,Lotus Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,26,50,Lotus Town Square,BuildTime,60,54
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime1,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime2,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime3,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime4,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,BuildTime,40,36
+Data_Buildings,28,52,Lotus Warlock's Tower,BuildTime,90,81
+Data_Buildings,28,52,Lotus Warlock's Tower,DockingTrainingTime,25,22.5
+Data_Buildings,29,53,Lotus Watchtower,BuildTime,90,81
+Data_Buildings,30,54,Lotus Well,BuildTime,60,54
+Data_Buildings,31,15,Reserved 00,LOS,15,16.5
+Data_Buildings,31,15,Reserved 00,RiceCost,100,90
+Data_Buildings,31,15,Reserved 00,WaterCost,100,90
+Data_Buildings,31,15,Reserved 00,BuildTime,20,16.2
+Data_Buildings,32,16,Reserved 01,LOS,15,16.5
+Data_Buildings,32,16,Reserved 01,RiceCost,100,90
+Data_Buildings,32,16,Reserved 01,WaterCost,100,90
+Data_Buildings,32,16,Reserved 01,BuildTime,20,16.2
+Data_Buildings,33,17,Reserved 02,LOS,15,16.5
+Data_Buildings,33,17,Reserved 02,RiceCost,100,90
+Data_Buildings,33,17,Reserved 02,WaterCost,100,90
+Data_Buildings,33,17,Reserved 02,BuildTime,20,16.2
+Data_Buildings,34,18,Reserved 03,LOS,15,16.5
+Data_Buildings,34,18,Reserved 03,RiceCost,100,90
+Data_Buildings,34,18,Reserved 03,WaterCost,100,90
+Data_Buildings,34,18,Reserved 03,BuildTime,20,16.2
+Data_Buildings,35,19,Reserved 04,LOS,15,16.5
+Data_Buildings,35,19,Reserved 04,RiceCost,100,90
+Data_Buildings,35,19,Reserved 04,WaterCost,100,90
+Data_Buildings,35,19,Reserved 04,BuildTime,20,16.2
+Data_Buildings,36,20,Reserved 05,LOS,15,16.5
+Data_Buildings,36,20,Reserved 05,RiceCost,100,90
+Data_Buildings,36,20,Reserved 05,WaterCost,100,90
+Data_Buildings,36,20,Reserved 05,BuildTime,20,16.2
+Data_Buildings,37,21,Reserved 06,LOS,15,16.5
+Data_Buildings,37,21,Reserved 06,RiceCost,100,90
+Data_Buildings,37,21,Reserved 06,WaterCost,100,90
+Data_Buildings,37,21,Reserved 06,BuildTime,20,16.2
+Data_Buildings,38,22,Reserved 07,LOS,15,16.5
+Data_Buildings,38,22,Reserved 07,RiceCost,100,90
+Data_Buildings,38,22,Reserved 07,WaterCost,100,90
+Data_Buildings,38,22,Reserved 07,BuildTime,20,16.2
+Data_Buildings,39,23,Reserved 08,LOS,15,16.5
+Data_Buildings,39,23,Reserved 08,RiceCost,100,90
+Data_Buildings,39,23,Reserved 08,WaterCost,100,90
+Data_Buildings,39,23,Reserved 08,BuildTime,20,16.2
+Data_Buildings,40,24,Reserved 09,LOS,15,16.5
+Data_Buildings,40,24,Reserved 09,RiceCost,100,90
+Data_Buildings,40,24,Reserved 09,WaterCost,100,90
+Data_Buildings,40,24,Reserved 09,BuildTime,20,16.2
+Data_Buildings,41,27,Serpent Alchemist,LOS,25,27.5
+Data_Buildings,41,27,Serpent Alchemist,RiceCost,100,90
+Data_Buildings,41,27,Serpent Alchemist,WaterCost,75,68
+Data_Buildings,41,27,Serpent Alchemist,RiceTrainCost,30,27
+Data_Buildings,41,27,Serpent Alchemist,WaterTrainCost,15,14
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime1,25,20.25
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime2,25,20.25
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime3,25,20.25
+Data_Buildings,41,27,Serpent Alchemist,UnitTrainingTime4,25,20.25
+Data_Buildings,41,27,Serpent Alchemist,BuildTime,40,32.4
+Data_Buildings,42,28,Serpent Bath House,LOS,25,27.5
+Data_Buildings,42,28,Serpent Bath House,RiceCost,75,68
+Data_Buildings,42,28,Serpent Bath House,WaterCost,150,135
+Data_Buildings,42,28,Serpent Bath House,RiceTrainCost,20,18
+Data_Buildings,42,28,Serpent Bath House,WaterTrainCost,25,22
+Data_Buildings,42,28,Serpent Bath House,UnitTrainingTime1,25,20.25
+Data_Buildings,42,28,Serpent Bath House,BuildTime,60,48.6
+Data_Buildings,43,29,Serpent Keep,LOS,25,27.5
+Data_Buildings,43,29,Serpent Keep,RiceCost,550,495
+Data_Buildings,43,29,Serpent Keep,WaterCost,550,495
+Data_Buildings,43,29,Serpent Keep,RiceTrainCost,30,27
+Data_Buildings,43,29,Serpent Keep,WaterTrainCost,15,14
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime1,45,36.45
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime2,30,24.3
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime3,45,36.45
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime4,45,36.45
+Data_Buildings,43,29,Serpent Keep,UnitTrainingTime5,45,36.45
+Data_Buildings,43,29,Serpent Keep,BuildTime,90,72.9
+Data_Buildings,44,30,Serpent Metal Shop,LOS,25,27.5
+Data_Buildings,44,30,Serpent Metal Shop,RiceCost,150,135
+Data_Buildings,44,30,Serpent Metal Shop,WaterCost,100,90
+Data_Buildings,44,30,Serpent Metal Shop,RiceTrainCost,30,27
+Data_Buildings,44,30,Serpent Metal Shop,WaterTrainCost,15,14
+Data_Buildings,44,30,Serpent Metal Shop,BuildTime,60,48.6
+Data_Buildings,45,31,Serpent Necromancer Throne,LOS,25,27.5
+Data_Buildings,45,31,Serpent Necromancer Throne,RiceCost,400,360
+Data_Buildings,45,31,Serpent Necromancer Throne,WaterCost,300,270
+Data_Buildings,45,31,Serpent Necromancer Throne,BuildTime,90,72.9
+Data_Buildings,45,31,Serpent Necromancer Throne,DockingTrainingTime,35,28.35
+Data_Buildings,46,32,Serpent Peasant Hut,LOS,10,11
+Data_Buildings,46,32,Serpent Peasant Hut,RiceCost,50,45
+Data_Buildings,46,32,Serpent Peasant Hut,BuildTime,30,24.3
+Data_Buildings,47,33,Serpent Rice Field,LOS,25,27.5
+Data_Buildings,47,33,Serpent Rice Field,RiceCost,10,9
+Data_Buildings,47,33,Serpent Rice Field,WaterCost,10,9
+Data_Buildings,47,33,Serpent Rice Field,BuildTime,60,48.6
+Data_Buildings,48,34,Sharpshooter Guild,LOS,25,27.5
+Data_Buildings,48,34,Sharpshooter Guild,RiceCost,125,112
+Data_Buildings,48,34,Sharpshooter Guild,WaterCost,50,45
+Data_Buildings,48,34,Sharpshooter Guild,RiceTrainCost,30,27
+Data_Buildings,48,34,Sharpshooter Guild,WaterTrainCost,15,14
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime1,25,20.25
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime2,25,20.25
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime3,25,20.25
+Data_Buildings,48,34,Sharpshooter Guild,UnitTrainingTime4,25,20.25
+Data_Buildings,48,34,Sharpshooter Guild,BuildTime,40,32.4
+Data_Buildings,49,35,Serpent Stables,LOS,25,27.5
+Data_Buildings,49,35,Serpent Stables,RiceCost,150,135
+Data_Buildings,49,35,Serpent Stables,WaterCost,150,135
+Data_Buildings,49,35,Serpent Stables,RiceTrainCost,30,27
+Data_Buildings,49,35,Serpent Stables,WaterTrainCost,15,14
+Data_Buildings,49,35,Serpent Stables,BuildTime,90,72.9
+Data_Buildings,50,36,Serpent Tavern,LOS,25,27.5
+Data_Buildings,50,36,Serpent Tavern,RiceCost,50,45
+Data_Buildings,50,36,Serpent Tavern,WaterCost,100,90
+Data_Buildings,50,36,Serpent Tavern,RiceTrainCost,30,27
+Data_Buildings,50,36,Serpent Tavern,WaterTrainCost,15,14
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime1,25,20.25
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime2,25,20.25
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime3,25,20.25
+Data_Buildings,50,36,Serpent Tavern,UnitTrainingTime4,25,20.25
+Data_Buildings,50,36,Serpent Tavern,BuildTime,40,32.4
+Data_Buildings,51,37,Serpent Thieves' Guild,LOS,25,27.5
+Data_Buildings,51,37,Serpent Thieves' Guild,RiceCost,200,180
+Data_Buildings,51,37,Serpent Thieves' Guild,RiceTrainCost,30,27
+Data_Buildings,51,37,Serpent Thieves' Guild,WaterTrainCost,15,14
+Data_Buildings,51,37,Serpent Thieves' Guild,BuildTime,40,32.4
+Data_Buildings,52,38,Serpent Town Square,LOS,25,27.5
+Data_Buildings,52,38,Serpent Town Square,RiceCost,175,158
+Data_Buildings,52,38,Serpent Town Square,WaterCost,175,158
+Data_Buildings,52,38,Serpent Town Square,UnitTrainingTime1,25,20.25
+Data_Buildings,52,38,Serpent Town Square,UnitTrainingTime2,25,20.25
+Data_Buildings,52,38,Serpent Town Square,BuildTime,60,48.6
+Data_Buildings,52,38,Serpent Town Square,NumOfBuildingsUnlocked,2,999
+Data_Buildings,53,39,Serpent Watchtower,LOS,40,60
+Data_Buildings,53,39,Serpent Watchtower,RiceCost,150,135
+Data_Buildings,53,39,Serpent Watchtower,BuildTime,90,72.9
+Data_Buildings,54,40,Serpent Well,LOS,10,11
+Data_Buildings,54,40,Serpent Well,RiceCost,150,135
+Data_Buildings,54,40,Serpent Well,BuildTime,60,48.6
+Data_Buildings,55,69,Lotus Ark (Restored),BuildTime,20,18
+Data_Buildings,56,70,Lotus Ark (Sunken),BuildTime,20,18
+Data_Buildings,57,25,Lotus Dam,BuildTime,20,18
+Data_Buildings,58,71,Lotus Orb Altar,BuildTime,20,18
+Data_Buildings,59,72,Lotus Pier,BuildTime,20,18
+Data_Buildings,60,73,Lotus Pier (Damaged),BuildTime,20,18
+Data_Buildings,61,74,Monastery,BuildTime,20,18
+Data_Buildings,62,75,Serpentholm Ruins,BuildTime,20,18
+Data_Buildings,63,76,New Building,BuildTime,20,18
+Data_Buildings,64,77,Soul Flame,BuildTime,20,18
+Data_Buildings,65,78,Swans' Pool,BuildTime,20,18
+Data_Buildings,66,79,Tea House,BuildTime,20,18
+Data_Buildings,67,80,Wolf Gate,BuildTime,20,18
+Data_Buildings,68,81,Wolf Shale Mine 1,BuildTime,20,18
+Data_Buildings,69,82,Wolf Shale Mine 2,BuildTime,20,18
+Data_Buildings,70,83,Wolf Shale Mine 3,BuildTime,20,18
+Data_Buildings,71,26,Wolf Orb Holder,BuildTime,20,18
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime1,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime2,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime3,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,UnitTrainingTime4,25,22.5
+Data_Buildings,72,55,Serpent Ballistics Grounds,BuildTime,40,36
+Data_Buildings,73,56,Wolf Cairn,BuildTime,60,54
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime1,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime2,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime3,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,UnitTrainingTime4,25,22.5
+Data_Buildings,74,57,Wolf Combat Pit,BuildTime,40,36
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime1,60,54
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime2,30,27
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime3,45,40.5
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime4,45,40.5
+Data_Buildings,75,58,Wolf Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,75,58,Wolf Keep,BuildTime,90,81
+Data_Buildings,76,59,Wolf Peasant Hut,BuildTime,30,27
+Data_Buildings,77,60,Wolf Peasant Hut (Burning),BuildTime,30,27
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime1,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime2,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime3,25,22.5
+Data_Buildings,78,61,Wolf Quarry,UnitTrainingTime4,25,22.5
+Data_Buildings,78,61,Wolf Quarry,BuildTime,40,36
+Data_Buildings,79,62,Wolf Rice Field,BuildTime,60,54
+Data_Buildings,80,63,Wolf Shalery,BuildTime,90,81
+Data_Buildings,81,64,Wolf Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,81,64,Wolf Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,81,64,Wolf Town Square,BuildTime,60,54
+Data_Buildings,82,65,Wolf Vitality Garden,UnitTrainingTime1,25,22.5
+Data_Buildings,82,65,Wolf Vitality Garden,BuildTime,60,54
+Data_Buildings,83,66,Wolf Watchtower,BuildTime,90,81
+Data_Buildings,84,67,Wolf Well,BuildTime,60,54
+Data_Buildings,85,68,Wolf Wolves' Den,UnitTrainingTime1,25,22.5
+Data_Buildings,85,68,Wolf Wolves' Den,BuildTime,90,81
+Data_Buildings,86,84,Dragon Royal Academy,UnitTrainingTime1,25,22.5
+Data_Buildings,86,84,Dragon Royal Academy,UnitTrainingTime2,25,22.5
+Data_Buildings,86,84,Dragon Royal Academy,BuildTime,20,18
+Data_Buildings,87,86,Lotus Flesh Crucible,UnitTrainingTime1,25,22.5
+Data_Buildings,87,86,Lotus Flesh Crucible,UnitTrainingTime2,25,22.5
+Data_Buildings,87,86,Lotus Flesh Crucible,BuildTime,20,18
+Data_Buildings,88,88,Reserve 00,LOS,15,16.5
+Data_Buildings,88,88,Reserve 00,RiceCost,100,90
+Data_Buildings,88,88,Reserve 00,WaterCost,100,90
+Data_Buildings,88,88,Reserve 00,BuildTime,20,16.2
+Data_Buildings,89,89,Reserve 01,LOS,15,16.5
+Data_Buildings,89,89,Reserve 01,RiceCost,100,90
+Data_Buildings,89,89,Reserve 01,WaterCost,100,90
+Data_Buildings,89,89,Reserve 01,BuildTime,20,16.2
+Data_Buildings,90,90,Reserve 02,LOS,15,16.5
+Data_Buildings,90,90,Reserve 02,RiceCost,100,90
+Data_Buildings,90,90,Reserve 02,WaterCost,100,90
+Data_Buildings,90,90,Reserve 02,BuildTime,20,16.2
+Data_Buildings,91,91,Reserve 03,LOS,15,16.5
+Data_Buildings,91,91,Reserve 03,RiceCost,100,90
+Data_Buildings,91,91,Reserve 03,WaterCost,100,90
+Data_Buildings,91,91,Reserve 03,BuildTime,20,16.2
+Data_Buildings,92,92,Reserve 04,LOS,15,16.5
+Data_Buildings,92,92,Reserve 04,RiceCost,100,90
+Data_Buildings,92,92,Reserve 04,WaterCost,100,90
+Data_Buildings,92,92,Reserve 04,BuildTime,20,16.2
+Data_Buildings,93,93,Reserve 05,LOS,15,16.5
+Data_Buildings,93,93,Reserve 05,RiceCost,100,90
+Data_Buildings,93,93,Reserve 05,WaterCost,100,90
+Data_Buildings,93,93,Reserve 05,BuildTime,20,16.2
+Data_Buildings,94,94,Reserve 06,LOS,15,16.5
+Data_Buildings,94,94,Reserve 06,RiceCost,100,90
+Data_Buildings,94,94,Reserve 06,WaterCost,100,90
+Data_Buildings,94,94,Reserve 06,BuildTime,20,16.2
+Data_Buildings,95,95,Reserve 07,LOS,15,16.5
+Data_Buildings,95,95,Reserve 07,RiceCost,100,90
+Data_Buildings,95,95,Reserve 07,WaterCost,100,90
+Data_Buildings,95,95,Reserve 07,BuildTime,20,16.2
+Data_Buildings,96,96,Reserve 08,LOS,15,16.5
+Data_Buildings,96,96,Reserve 08,RiceCost,100,90
+Data_Buildings,96,96,Reserve 08,WaterCost,100,90
+Data_Buildings,96,96,Reserve 08,BuildTime,20,16.2
+Data_Buildings,97,97,Reserve 09,LOS,15,16.5
+Data_Buildings,97,97,Reserve 09,RiceCost,100,90
+Data_Buildings,97,97,Reserve 09,WaterCost,100,90
+Data_Buildings,97,97,Reserve 09,BuildTime,20,16.2
+Data_Buildings,98,85,Serpent Assassins Den,LOS,25,27.5
+Data_Buildings,98,85,Serpent Assassins Den,RiceCost,150,135
+Data_Buildings,98,85,Serpent Assassins Den,WaterCost,150,135
+Data_Buildings,98,85,Serpent Assassins Den,RiceTrainCost,30,27
+Data_Buildings,98,85,Serpent Assassins Den,WaterTrainCost,30,27
+Data_Buildings,98,85,Serpent Assassins Den,UnitTrainingTime1,25,20.25
+Data_Buildings,98,85,Serpent Assassins Den,UnitTrainingTime2,25,20.25
+Data_Buildings,98,85,Serpent Assassins Den,BuildTime,20,16.2
+Data_Buildings,99,98,Landslide,BuildTime,20,18
+Data_Buildings,100,99,Lever (for puzzles),BuildTime,20,18
+Data_Buildings,101,100,Magic Barrier,BuildTime,20,18
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime1,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime2,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime3,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime4,60,54
+Data_Buildings,102,101,Phase Spire,UnitTrainingTime5,45,40.5
+Data_Buildings,102,101,Phase Spire,BuildTime,90,81
+Data_Buildings,103,102,Shale Mine Prison Cell,BuildTime,20,18
+Data_Buildings,104,103,Rice Bin,BuildTime,20,18
+Data_Buildings,105,104,Shale Pile,BuildTime,20,18
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime1,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime2,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime3,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime4,60,54
+Data_Buildings,106,105,Soban's Lab,UnitTrainingTime5,45,40.5
+Data_Buildings,106,105,Soban's Lab,BuildTime,90,81
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime1,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime2,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime3,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime4,60,54
+Data_Buildings,107,106,Totem Control Device 1,UnitTrainingTime5,45,40.5
+Data_Buildings,107,106,Totem Control Device 1,BuildTime,90,81
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime1,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime2,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime3,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime4,60,54
+Data_Buildings,108,107,Totem Control Device 2,UnitTrainingTime5,45,40.5
+Data_Buildings,108,107,Totem Control Device 2,BuildTime,90,81
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime1,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime2,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime3,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime4,60,54
+Data_Buildings,109,108,Totem Control Device 3,UnitTrainingTime5,45,40.5
+Data_Buildings,109,108,Totem Control Device 3,BuildTime,90,81
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime1,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime2,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime3,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime4,60,54
+Data_Buildings,110,109,Totem Control Device 4,UnitTrainingTime5,45,40.5
+Data_Buildings,110,109,Totem Control Device 4,BuildTime,90,81
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime1,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime2,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime3,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime4,60,54
+Data_Buildings,111,110,Yvaine's Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,111,110,Yvaine's Keep,BuildTime,90,81
+Data_Buildings,112,87,Wolf Forest Temple,UnitTrainingTime1,25,22.5
+Data_Buildings,112,87,Wolf Forest Temple,UnitTrainingTime2,25,22.5
+Data_Buildings,112,87,Wolf Forest Temple,BuildTime,20,18
+Data_Clans,2,0,220,Millirice,200,220
+Data_Clans,2,0,220,Milliwater,200,220
+Data_Clans,2,0,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,2,0,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,2,0,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,4,2,220,Millirice,200,220
+Data_Clans,4,2,220,Milliwater,200,220
+Data_Clans,4,2,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,4,2,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,4,2,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,5,3,242,Millirice,200,242
+Data_Clans,5,3,242,Milliwater,200,242
+Data_Clans,5,3,242,PeasantMaxRiceCapacity,15,18
+Data_Clans,5,3,242,PeasantMaxWaterCapacity,15,18
+Data_Clans,5,3,242,MaxRiceEver,2500,99999
+Data_Clans,5,3,242,MaxRiceDefault,2500,99999
+Data_Clans,5,3,242,MaxWaterEver,1000,99999
+Data_Clans,5,3,242,MaxWaterDefault,1000,99999
+Data_Clans,5,3,242,PeasantCatchHorsePercentage,50,55
+Data_Clans,5,3,242,MinTimeToCreatePeasant,8,1
+Data_Clans,5,3,242,MaxTimeToCreatePeasant,150,132
+Data_Clans,5,3,242,LowUnitCap,20,999
+Data_Clans,5,3,242,NormalUnitCap,30,999
+Data_Clans,5,3,242,HighUnitCap,40,999
+Data_Clans,5,3,242,FastUnitPercent,0.150000005960464,0.007508
+Data_Clans,5,3,242,BaseMaxMonkNinja,4,999
+Data_Clans,5,3,242,PotentialMaxMonkNinja,6,999
+Data_Clans,5,3,242,WatchtowerRange,15,18
+Data_Clans,5,3,242,TownSquareYinYangMultiplier,1.25,1.5125
+Data_Clans,5,3,242,WatchtowerUnitRangeBonus,5,6.15
+Data_Clans,5,3,242,WatchtowerHeight,5,6
+Data_Clans,7,5,220,Millirice,200,220
+Data_Clans,7,5,220,Milliwater,200,220
+Data_Clans,7,5,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,7,5,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,7,5,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Techniques,2,0,1,Time,30,27
+Data_Techniques,3,1,1,Time,30,27
+Data_Techniques,4,55,1,Time,30,27
+Data_Techniques,5,40,0,Time,30,27
+Data_Techniques,6,2,1,Time,30,27
+Data_Techniques,7,25,0,Time,30,24.3
+Data_Techniques,7,25,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,8,41,0,Time,30,27
+Data_Techniques,9,42,0,Time,30,27
+Data_Techniques,10,43,0,Time,30,27
+Data_Techniques,11,26,0,Time,30,24.3
+Data_Techniques,11,26,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,12,56,1,Time,30,27
+Data_Techniques,13,3,1,Time,30,27
+Data_Techniques,14,4,1,Time,30,27
+Data_Techniques,15,5,1,Time,30,27
+Data_Techniques,16,27,0,Time,30,24.3
+Data_Techniques,16,27,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,17,57,1,Time,30,27
+Data_Techniques,18,58,1,Time,30,27
+Data_Techniques,19,28,0,Time,30,24.3
+Data_Techniques,19,28,0,FloatParam1,1.39999997615814,1.6
+Data_Techniques,20,59,1,Time,30,27
+Data_Techniques,21,60,1,Time,30,27
+Data_Techniques,22,29,0,Time,30,24.3
+Data_Techniques,22,29,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,23,44,0,Time,30,27
+Data_Techniques,24,61,1,Time,30,27
+Data_Techniques,25,30,0,Time,30,24.3
+Data_Techniques,25,30,0,FloatParam1,0.699999988079071,0.55
+Data_Techniques,26,45,0,Time,30,27
+Data_Techniques,27,62,1,Time,30,27
+Data_Techniques,28,63,1,Time,30,27
+Data_Techniques,29,31,0,Time,30,24.3
+Data_Techniques,30,46,0,Time,30,27
+Data_Techniques,31,6,1,Time,30,27
+Data_Techniques,32,64,1,Time,30,27
+Data_Techniques,33,47,0,Time,30,27
+Data_Techniques,34,48,0,Time,30,27
+Data_Techniques,35,49,0,Time,30,27
+Data_Techniques,36,32,0,Time,30,24.3
+Data_Techniques,36,32,0,FloatParam1,1.5,1.75
+Data_Techniques,37,7,1,Time,30,27
+Data_Techniques,38,65,1,Time,30,27
+Data_Techniques,39,66,1,Time,30,27
+Data_Techniques,40,67,1,Time,30,27
+Data_Techniques,41,8,1,Time,30,27
+Data_Techniques,42,33,0,Time,30,24.3
+Data_Techniques,43,34,0,Time,30,24.3
+Data_Techniques,43,34,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,44,35,0,Time,30,24.3
+Data_Techniques,44,35,0,FloatParam1,0.5,0.25
+Data_Techniques,45,9,1,Time,30,27
+Data_Techniques,46,10,1,Time,30,27
+Data_Techniques,47,11,1,Time,30,27
+Data_Techniques,48,12,1,Time,30,27
+Data_Techniques,49,13,1,Time,30,27
+Data_Techniques,50,14,1,Time,30,27
+Data_Techniques,51,15,1,Time,30,27
+Data_Techniques,52,16,1,Time,30,27
+Data_Techniques,53,17,1,Time,30,27
+Data_Techniques,54,18,1,Time,30,27
+Data_Techniques,55,19,1,Time,30,27
+Data_Techniques,56,50,0,Time,30,27
+Data_Techniques,57,20,1,Time,30,27
+Data_Techniques,58,36,0,Time,30,24.3
+Data_Techniques,59,21,1,Time,30,27
+Data_Techniques,60,51,0,Time,30,27
+Data_Techniques,61,52,0,Time,30,27
+Data_Techniques,62,22,1,Time,30,27
+Data_Techniques,63,37,0,Time,30,24.3
+Data_Techniques,63,37,0,FloatParam1,0.75,0.625
+Data_Techniques,64,23,1,Time,30,27
+Data_Techniques,65,53,0,Time,30,27
+Data_Techniques,66,38,0,Time,30,24.3
+Data_Techniques,66,38,0,FloatParam1,1.20000004768372,1.3
+Data_Techniques,67,54,0,Time,30,27
+Data_Techniques,68,39,0,Time,30,24.3
+Data_Techniques,68,39,0,FloatParam1,1.14999997615814,1.225
+Data_Techniques,69,68,1,Time,30,27
+Data_Techniques,70,69,1,Time,30,27
+Data_Techniques,71,24,1,Time,30,27
+Data_Techniques,72,79,1,Time,30,27
+Data_Techniques,73,76,0,Time,30,27
+Data_Techniques,74,77,0,Time,30,27
+Data_Techniques,75,70,1,Time,30,27
+Data_Techniques,76,73,0,Time,30,24.3
+Data_Techniques,77,71,1,Time,30,27
+Data_Techniques,78,78,0,Time,30,27
+Data_Techniques,79,74,0,Time,30,24.3
+Data_Techniques,79,74,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,80,75,0,Time,30,24.3
+Data_Techniques,80,75,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,81,80,1,Time,30,27
+Data_Techniques,82,72,1,Time,30,27
+Data_Techniques,83,81,1,Time,30,27
+Data_Units,11,85,Hero Arah,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,12,86,Hero Budo,RiceTrainCost,250,225
+Data_Units,12,86,Hero Budo,WaterTrainCost,250,225
+Data_Units,12,86,Hero Budo,MaxHealth,675,757
+Data_Units,12,86,Hero Budo,MaxHealthRecovery,0.75,0.9
+Data_Units,12,86,Hero Budo,HealthRecoveryRate,1.25,1.4
+Data_Units,12,86,Hero Budo,MaxFatigue,100,112
+Data_Units,12,86,Hero Budo,FatigueRecovery,2.5,2.8
+Data_Units,12,86,Hero Budo,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,12,86,Hero Budo,AMCutting,1.5,1.335
+Data_Units,12,86,Hero Budo,AMPiercing,0.875,0.77875
+Data_Units,12,86,Hero Budo,AMBlunt,0.25,0.2225
+Data_Units,12,86,Hero Budo,AMFire,1,0.89
+Data_Units,12,86,Hero Budo,AMExplosive,1.5,1.335
+Data_Units,12,86,Hero Budo,AMMagical,0.5,0.445
+Data_Units,12,86,Hero Budo,LOS,16,17.6
+Data_Units,12,86,Hero Budo,StaminaWhenRunning,1.5,1.35
+Data_Units,13,87,Hero Gaihla,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,14,88,Hero Garrin,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,15,89,Hero Grayback,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,16,90,Hero Issyl,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,17,91,Hero Kazan,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,18,92,Hero Kenji,RiceTrainCost,400,360
+Data_Units,18,92,Hero Kenji,MaxHealth,675,1210
+Data_Units,18,92,Hero Kenji,MaxHealthRecovery,0.75,0.9
+Data_Units,18,92,Hero Kenji,HealthRecoveryRate,1.25,1.820053
+Data_Units,18,92,Hero Kenji,MaxFatigue,100,146
+Data_Units,18,92,Hero Kenji,FatigueRecovery,2.5,3.64
+Data_Units,18,92,Hero Kenji,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,18,92,Hero Kenji,AMCutting,0.5,0.445
+Data_Units,18,92,Hero Kenji,AMPiercing,0.5,0.445
+Data_Units,18,92,Hero Kenji,AMBlunt,0.75,0.6675
+Data_Units,18,92,Hero Kenji,AMFire,1,0.89
+Data_Units,18,92,Hero Kenji,AMExplosive,0.75,0.6675
+Data_Units,18,92,Hero Kenji,AMMagical,0.75,0.6675
+Data_Units,18,92,Hero Kenji,LOS,16,17.6
+Data_Units,18,92,Hero Kenji,StaminaWhenRunning,1.75,1.575
+Data_Units,19,93,Hero Kenji No Sword,RiceTrainCost,400,360
+Data_Units,19,93,Hero Kenji No Sword,MaxHealth,700,1254
+Data_Units,19,93,Hero Kenji No Sword,MaxHealthRecovery,0.75,0.9
+Data_Units,19,93,Hero Kenji No Sword,HealthRecoveryRate,1.25,1.820053
+Data_Units,19,93,Hero Kenji No Sword,MaxFatigue,100,146
+Data_Units,19,93,Hero Kenji No Sword,FatigueRecovery,2.5,3.64
+Data_Units,19,93,Hero Kenji No Sword,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,19,93,Hero Kenji No Sword,AMCutting,0.5,0.445
+Data_Units,19,93,Hero Kenji No Sword,AMPiercing,0.5,0.445
+Data_Units,19,93,Hero Kenji No Sword,AMBlunt,0.75,0.6675
+Data_Units,19,93,Hero Kenji No Sword,AMFire,1,0.89
+Data_Units,19,93,Hero Kenji No Sword,AMExplosive,0.75,0.6675
+Data_Units,19,93,Hero Kenji No Sword,AMMagical,0.75,0.6675
+Data_Units,19,93,Hero Kenji No Sword,LOS,16,17.6
+Data_Units,19,93,Hero Kenji No Sword,StaminaWhenRunning,1.75,1.575
+Data_Units,20,94,Hero Kenji (Serpent),RiceTrainCost,400,360
+Data_Units,20,94,Hero Kenji (Serpent),MaxHealth,700,1254
+Data_Units,20,94,Hero Kenji (Serpent),MaxHealthRecovery,0.75,0.9
+Data_Units,20,94,Hero Kenji (Serpent),HealthRecoveryRate,1.25,1.820053
+Data_Units,20,94,Hero Kenji (Serpent),MaxFatigue,100,146
+Data_Units,20,94,Hero Kenji (Serpent),FatigueRecovery,2.5,3.64
+Data_Units,20,94,Hero Kenji (Serpent),YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,20,94,Hero Kenji (Serpent),AMCutting,0.5,0.445
+Data_Units,20,94,Hero Kenji (Serpent),AMPiercing,0.5,0.445
+Data_Units,20,94,Hero Kenji (Serpent),AMBlunt,0.75,0.6675
+Data_Units,20,94,Hero Kenji (Serpent),AMFire,1,0.89
+Data_Units,20,94,Hero Kenji (Serpent),AMExplosive,0.75,0.6675
+Data_Units,20,94,Hero Kenji (Serpent),AMMagical,0.75,0.6675
+Data_Units,20,94,Hero Kenji (Serpent),LOS,16,17.6
+Data_Units,20,94,Hero Kenji (Serpent),StaminaWhenRunning,1.75,1.575
+Data_Units,21,95,Hero Kenji Young,RiceTrainCost,400,360
+Data_Units,21,95,Hero Kenji Young,MaxHealth,700,1254
+Data_Units,21,95,Hero Kenji Young,MaxHealthRecovery,0.75,0.9
+Data_Units,21,95,Hero Kenji Young,HealthRecoveryRate,1.25,1.820053
+Data_Units,21,95,Hero Kenji Young,MaxFatigue,100,146
+Data_Units,21,95,Hero Kenji Young,FatigueRecovery,2.5,3.64
+Data_Units,21,95,Hero Kenji Young,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,21,95,Hero Kenji Young,AMCutting,0.5,0.445
+Data_Units,21,95,Hero Kenji Young,AMPiercing,0.5,0.445
+Data_Units,21,95,Hero Kenji Young,AMBlunt,0.75,0.6675
+Data_Units,21,95,Hero Kenji Young,AMFire,1,0.89
+Data_Units,21,95,Hero Kenji Young,AMExplosive,0.75,0.6675
+Data_Units,21,95,Hero Kenji Young,AMMagical,0.75,0.6675
+Data_Units,21,95,Hero Kenji Young,LOS,16,17.6
+Data_Units,21,95,Hero Kenji Young,StaminaWhenRunning,1.75,1.575
+Data_Units,22,96,Hero Kenji 2,RiceTrainCost,500,450
+Data_Units,22,96,Hero Kenji 2,MaxHealth,700,1254
+Data_Units,22,96,Hero Kenji 2,MaxHealthRecovery,0.75,0.9
+Data_Units,22,96,Hero Kenji 2,HealthRecoveryRate,1.25,1.820053
+Data_Units,22,96,Hero Kenji 2,MaxFatigue,100,146
+Data_Units,22,96,Hero Kenji 2,FatigueRecovery,2.5,3.64
+Data_Units,22,96,Hero Kenji 2,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,22,96,Hero Kenji 2,AMCutting,0.5,0.445
+Data_Units,22,96,Hero Kenji 2,AMPiercing,0.5,0.445
+Data_Units,22,96,Hero Kenji 2,AMBlunt,0.75,0.6675
+Data_Units,22,96,Hero Kenji 2,AMFire,1,0.89
+Data_Units,22,96,Hero Kenji 2,AMExplosive,0.75,0.6675
+Data_Units,22,96,Hero Kenji 2,AMMagical,0.75,0.6675
+Data_Units,22,96,Hero Kenji 2,LOS,16,17.6
+Data_Units,22,96,Hero Kenji 2,StaminaWhenRunning,1.75,1.575
+Data_Units,23,97,Hero Kenji 2 No Sword,RiceTrainCost,500,450
+Data_Units,23,97,Hero Kenji 2 No Sword,MaxHealth,700,1254
+Data_Units,23,97,Hero Kenji 2 No Sword,MaxHealthRecovery,0.75,0.9
+Data_Units,23,97,Hero Kenji 2 No Sword,HealthRecoveryRate,1.25,1.820053
+Data_Units,23,97,Hero Kenji 2 No Sword,MaxFatigue,100,146
+Data_Units,23,97,Hero Kenji 2 No Sword,FatigueRecovery,2.5,3.64
+Data_Units,23,97,Hero Kenji 2 No Sword,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,23,97,Hero Kenji 2 No Sword,AMCutting,0.5,0.445
+Data_Units,23,97,Hero Kenji 2 No Sword,AMPiercing,0.5,0.445
+Data_Units,23,97,Hero Kenji 2 No Sword,AMBlunt,0.75,0.6675
+Data_Units,23,97,Hero Kenji 2 No Sword,AMFire,1,0.89
+Data_Units,23,97,Hero Kenji 2 No Sword,AMExplosive,0.75,0.6675
+Data_Units,23,97,Hero Kenji 2 No Sword,AMMagical,0.75,0.6675
+Data_Units,23,97,Hero Kenji 2 No Sword,LOS,16,17.6
+Data_Units,23,97,Hero Kenji 2 No Sword,StaminaWhenRunning,1.75,1.575
+Data_Units,24,98,Hero Kenji 2 (Serpent),RiceTrainCost,500,450
+Data_Units,24,98,Hero Kenji 2 (Serpent),MaxHealth,700,1254
+Data_Units,24,98,Hero Kenji 2 (Serpent),MaxHealthRecovery,0.75,0.9
+Data_Units,24,98,Hero Kenji 2 (Serpent),HealthRecoveryRate,1.25,1.820053
+Data_Units,24,98,Hero Kenji 2 (Serpent),MaxFatigue,100,146
+Data_Units,24,98,Hero Kenji 2 (Serpent),FatigueRecovery,2.5,3.64
+Data_Units,24,98,Hero Kenji 2 (Serpent),YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,24,98,Hero Kenji 2 (Serpent),AMCutting,0.5,0.445
+Data_Units,24,98,Hero Kenji 2 (Serpent),AMPiercing,0.5,0.445
+Data_Units,24,98,Hero Kenji 2 (Serpent),AMBlunt,0.75,0.6675
+Data_Units,24,98,Hero Kenji 2 (Serpent),AMFire,1,0.89
+Data_Units,24,98,Hero Kenji 2 (Serpent),AMExplosive,0.75,0.6675
+Data_Units,24,98,Hero Kenji 2 (Serpent),AMMagical,0.75,0.6675
+Data_Units,24,98,Hero Kenji 2 (Serpent),LOS,16,17.6
+Data_Units,24,98,Hero Kenji 2 (Serpent),StaminaWhenRunning,1.75,1.575
+Data_Units,25,99,Hero Kenji 3,RiceTrainCost,600,540
+Data_Units,25,99,Hero Kenji 3,MaxHealth,900,1613
+Data_Units,25,99,Hero Kenji 3,MaxHealthRecovery,0.75,0.9
+Data_Units,25,99,Hero Kenji 3,HealthRecoveryRate,1.25,1.820053
+Data_Units,25,99,Hero Kenji 3,MaxFatigue,100,146
+Data_Units,25,99,Hero Kenji 3,FatigueRecovery,2.5,3.64
+Data_Units,25,99,Hero Kenji 3,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,25,99,Hero Kenji 3,AMCutting,0.5,0.445
+Data_Units,25,99,Hero Kenji 3,AMPiercing,0.5,0.445
+Data_Units,25,99,Hero Kenji 3,AMBlunt,0.75,0.6675
+Data_Units,25,99,Hero Kenji 3,AMFire,1,0.89
+Data_Units,25,99,Hero Kenji 3,AMExplosive,0.75,0.6675
+Data_Units,25,99,Hero Kenji 3,AMMagical,0.75,0.6675
+Data_Units,25,99,Hero Kenji 3,LOS,16,17.6
+Data_Units,25,99,Hero Kenji 3,StaminaWhenRunning,1.75,1.575
+Data_Units,26,100,Hero Kenji (One with the Dragon),RiceTrainCost,600,540
+Data_Units,26,100,Hero Kenji (One with the Dragon),MaxHealth,1800,3226
+Data_Units,26,100,Hero Kenji (One with the Dragon),HealthRecoveryRate,2,2.912
+Data_Units,26,100,Hero Kenji (One with the Dragon),MaxFatigue,200,291
+Data_Units,26,100,Hero Kenji (One with the Dragon),FatigueRecovery,5,7.28
+Data_Units,26,100,Hero Kenji (One with the Dragon),YinYangDamageIncrementor,0.200000002980232,0.242
+Data_Units,26,100,Hero Kenji (One with the Dragon),AMCutting,0.5,0.445
+Data_Units,26,100,Hero Kenji (One with the Dragon),AMPiercing,0.5,0.445
+Data_Units,26,100,Hero Kenji (One with the Dragon),AMBlunt,0.5,0.445
+Data_Units,26,100,Hero Kenji (One with the Dragon),AMFire,1,0.89
+Data_Units,26,100,Hero Kenji (One with the Dragon),AMExplosive,0.5,0.445
+Data_Units,26,100,Hero Kenji (One with the Dragon),AMMagical,0.5,0.445
+Data_Units,26,100,Hero Kenji (One with the Dragon),LOS,20,22
+Data_Units,26,100,Hero Kenji (One with the Dragon),StaminaWhenRunning,1.75,1.575
+Data_Units,27,101,Hero Kenji 3 Serpent,RiceTrainCost,600,540
+Data_Units,27,101,Hero Kenji 3 Serpent,MaxHealth,900,1613
+Data_Units,27,101,Hero Kenji 3 Serpent,MaxHealthRecovery,0.75,0.9
+Data_Units,27,101,Hero Kenji 3 Serpent,HealthRecoveryRate,1.25,1.820053
+Data_Units,27,101,Hero Kenji 3 Serpent,MaxFatigue,100,146
+Data_Units,27,101,Hero Kenji 3 Serpent,FatigueRecovery,2.5,3.64
+Data_Units,27,101,Hero Kenji 3 Serpent,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,27,101,Hero Kenji 3 Serpent,AMCutting,0.5,0.445
+Data_Units,27,101,Hero Kenji 3 Serpent,AMPiercing,0.5,0.445
+Data_Units,27,101,Hero Kenji 3 Serpent,AMBlunt,0.75,0.6675
+Data_Units,27,101,Hero Kenji 3 Serpent,AMFire,1,0.89
+Data_Units,27,101,Hero Kenji 3 Serpent,AMExplosive,0.75,0.6675
+Data_Units,27,101,Hero Kenji 3 Serpent,AMMagical,0.75,0.6675
+Data_Units,27,101,Hero Kenji 3 Serpent,LOS,16,17.6
+Data_Units,27,101,Hero Kenji 3 Serpent,StaminaWhenRunning,1.75,1.575
+Data_Units,28,102,Hero Koril,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,29,103,Hero Longtooth,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,30,104,Serpent Necromancer,MaxHealth,450,504
+Data_Units,30,104,Serpent Necromancer,MaxHealthRecovery,0.75,0.9
+Data_Units,30,104,Serpent Necromancer,HealthRecoveryRate,1.25,1.4
+Data_Units,30,104,Serpent Necromancer,MaxFatigue,100,112
+Data_Units,30,104,Serpent Necromancer,FatigueRecovery,2.5,2.8
+Data_Units,30,104,Serpent Necromancer,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,30,104,Serpent Necromancer,AMCutting,0.25,0.2225
+Data_Units,30,104,Serpent Necromancer,AMPiercing,0.875,0.77875
+Data_Units,30,104,Serpent Necromancer,AMBlunt,0.25,0.2225
+Data_Units,30,104,Serpent Necromancer,AMFire,1,0.89
+Data_Units,30,104,Serpent Necromancer,AMExplosive,0.25,0.2225
+Data_Units,30,104,Serpent Necromancer,AMMagical,1.5,1.335
+Data_Units,30,104,Serpent Necromancer,LOS,16,17.6
+Data_Units,30,104,Serpent Necromancer,StaminaWhenRunning,1.75,1.575
+Data_Units,30,104,Serpent Necromancer,DirtSpeedMultiplier,1,1.05
+Data_Units,30,104,Serpent Necromancer,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,30,104,Serpent Necromancer,GrassSpeedMultiplier,1,1.05
+Data_Units,30,104,Serpent Necromancer,MudSpeedMultiplier,1,1.05
+Data_Units,30,104,Serpent Necromancer,RiceSpeedMultiplier,1,1.05
+Data_Units,30,104,Serpent Necromancer,RockSpeedMultiplier,1,1.05
+Data_Units,30,104,Serpent Necromancer,SnowSpeedMultiplier,1,1.05
+Data_Units,30,104,Serpent Necromancer,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,31,105,Hero Otomo,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,32,106,Hero Otomo No Sword,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,33,107,Hero Shinja,RiceTrainCost,250,225
+Data_Units,33,107,Hero Shinja,WaterTrainCost,250,225
+Data_Units,33,107,Hero Shinja,MaxHealth,675,757
+Data_Units,33,107,Hero Shinja,MaxHealthRecovery,0.75,0.9
+Data_Units,33,107,Hero Shinja,HealthRecoveryRate,1.25,1.4
+Data_Units,33,107,Hero Shinja,MaxFatigue,100,112
+Data_Units,33,107,Hero Shinja,FatigueRecovery,2.5,2.8
+Data_Units,33,107,Hero Shinja,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,33,107,Hero Shinja,AMCutting,0.5,0.445
+Data_Units,33,107,Hero Shinja,AMPiercing,0.875,0.77875
+Data_Units,33,107,Hero Shinja,AMBlunt,0.5,0.445
+Data_Units,33,107,Hero Shinja,AMFire,1,0.89
+Data_Units,33,107,Hero Shinja,AMExplosive,1.5,1.335
+Data_Units,33,107,Hero Shinja,AMMagical,0.25,0.2225
+Data_Units,33,107,Hero Shinja,LOS,16,17.6
+Data_Units,33,107,Hero Shinja,StaminaWhenRunning,1.75,1.575
+Data_Units,34,108,Hero Shinja No Sword,RiceTrainCost,350,315
+Data_Units,34,108,Hero Shinja No Sword,WaterTrainCost,50,45
+Data_Units,34,108,Hero Shinja No Sword,MaxHealth,675,757
+Data_Units,34,108,Hero Shinja No Sword,MaxHealthRecovery,0.75,0.9
+Data_Units,34,108,Hero Shinja No Sword,HealthRecoveryRate,1.25,1.4
+Data_Units,34,108,Hero Shinja No Sword,MaxFatigue,100,112
+Data_Units,34,108,Hero Shinja No Sword,FatigueRecovery,2.5,2.8
+Data_Units,34,108,Hero Shinja No Sword,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,34,108,Hero Shinja No Sword,AMCutting,0.5,0.445
+Data_Units,34,108,Hero Shinja No Sword,AMPiercing,0.5,0.445
+Data_Units,34,108,Hero Shinja No Sword,AMBlunt,0.5,0.445
+Data_Units,34,108,Hero Shinja No Sword,AMFire,1,0.89
+Data_Units,34,108,Hero Shinja No Sword,AMExplosive,1.5,1.335
+Data_Units,34,108,Hero Shinja No Sword,AMMagical,0.25,0.2225
+Data_Units,34,108,Hero Shinja No Sword,LOS,16,17.6
+Data_Units,34,108,Hero Shinja No Sword,StaminaWhenRunning,1.75,1.575
+Data_Units,35,109,Hero Soban,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,36,110,Hero Tao,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,37,111,Hero The Shale Lord,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,38,112,Hero Utara,RiceTrainCost,400,360
+Data_Units,38,112,Hero Utara,WaterTrainCost,250,225
+Data_Units,38,112,Hero Utara,MaxHealth,675,757
+Data_Units,38,112,Hero Utara,MaxHealthRecovery,0.75,0.9
+Data_Units,38,112,Hero Utara,HealthRecoveryRate,1.25,1.4
+Data_Units,38,112,Hero Utara,MaxFatigue,100,112
+Data_Units,38,112,Hero Utara,FatigueRecovery,2.5,2.8
+Data_Units,38,112,Hero Utara,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,38,112,Hero Utara,AMCutting,1,0.89
+Data_Units,38,112,Hero Utara,AMPiercing,1,0.89
+Data_Units,38,112,Hero Utara,AMBlunt,1,0.89
+Data_Units,38,112,Hero Utara,AMFire,1,0.89
+Data_Units,38,112,Hero Utara,AMExplosive,1,0.89
+Data_Units,38,112,Hero Utara,AMMagical,0.25,0.2225
+Data_Units,38,112,Hero Utara,LOS,16,17.6
+Data_Units,38,112,Hero Utara,StaminaWhenRunning,1.75,1.575
+Data_Units,39,113,Hero Vetkin,RiceTrainCost,150,135
+Data_Units,39,113,Hero Vetkin,WaterTrainCost,400,360
+Data_Units,39,113,Hero Vetkin,MaxHealth,675,757
+Data_Units,39,113,Hero Vetkin,MaxHealthRecovery,0.75,0.9
+Data_Units,39,113,Hero Vetkin,HealthRecoveryRate,1.25,1.4
+Data_Units,39,113,Hero Vetkin,MaxFatigue,100,112
+Data_Units,39,113,Hero Vetkin,FatigueRecovery,5,5.6
+Data_Units,39,113,Hero Vetkin,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,39,113,Hero Vetkin,AMCutting,0.5,0.445
+Data_Units,39,113,Hero Vetkin,AMPiercing,0.875,0.77875
+Data_Units,39,113,Hero Vetkin,AMBlunt,1.5,1.335
+Data_Units,39,113,Hero Vetkin,AMFire,1,0.89
+Data_Units,39,113,Hero Vetkin,AMExplosive,0.25,0.2225
+Data_Units,39,113,Hero Vetkin,AMMagical,1.5,1.335
+Data_Units,39,113,Hero Vetkin,LOS,16,17.6
+Data_Units,39,113,Hero Vetkin,StaminaWhenRunning,1.5,1.35
+Data_Units,40,114,Hero Zymeth,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,41,115,Hero Zymeth No Corruption,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,43,31,Lotus Brother One,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,44,32,Lotus Brother Two,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,45,33,Lotus Brother Three,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,66,19,Serpent Bandit,RiceTrainCost,30,27
+Data_Units,66,19,Serpent Bandit,WaterTrainCost,30,27
+Data_Units,66,19,Serpent Bandit,MaxHealth,270,302
+Data_Units,66,19,Serpent Bandit,MaxHealthRecovery,0.75,0.9
+Data_Units,66,19,Serpent Bandit,HealthRecoveryRate,1.25,1.4
+Data_Units,66,19,Serpent Bandit,MaxFatigue,100,112
+Data_Units,66,19,Serpent Bandit,FatigueRecovery,2.5,2.8
+Data_Units,66,19,Serpent Bandit,YinYangDamageIncrementor,0,0.03
+Data_Units,66,19,Serpent Bandit,AMCutting,1.1,0.979
+Data_Units,66,19,Serpent Bandit,AMPiercing,1.1,0.979
+Data_Units,66,19,Serpent Bandit,AMBlunt,1.3,1.157
+Data_Units,66,19,Serpent Bandit,AMFire,1,0.89
+Data_Units,66,19,Serpent Bandit,AMExplosive,0.75,0.6675
+Data_Units,66,19,Serpent Bandit,AMMagical,1.1,0.979
+Data_Units,66,19,Serpent Bandit,LOS,17,18.7
+Data_Units,66,19,Serpent Bandit,StaminaWhenRunning,1.75,1.575
+Data_Units,66,19,Serpent Bandit,DirtSpeedMultiplier,1.25,1.3125
+Data_Units,66,19,Serpent Bandit,ForestSpeedMultiplier,1,1.05
+Data_Units,66,19,Serpent Bandit,GrassSpeedMultiplier,1.25,1.3125
+Data_Units,66,19,Serpent Bandit,MudSpeedMultiplier,1.25,1.3125
+Data_Units,66,19,Serpent Bandit,RiceSpeedMultiplier,1.25,1.3125
+Data_Units,66,19,Serpent Bandit,RockSpeedMultiplier,1.25,1.3125
+Data_Units,66,19,Serpent Bandit,SnowSpeedMultiplier,1.25,1.3125
+Data_Units,66,19,Serpent Bandit,WaterSpeedMultiplier,1,1.05
+Data_Units,67,20,Serpent Cannoneer,RiceTrainCost,30,27
+Data_Units,67,20,Serpent Cannoneer,WaterTrainCost,30,27
+Data_Units,67,20,Serpent Cannoneer,MaxHealth,280,314
+Data_Units,67,20,Serpent Cannoneer,MaxHealthRecovery,0.75,0.9
+Data_Units,67,20,Serpent Cannoneer,HealthRecoveryRate,1.25,1.4
+Data_Units,67,20,Serpent Cannoneer,MaxFatigue,100,112
+Data_Units,67,20,Serpent Cannoneer,FatigueRecovery,1.87000000476837,2.0944
+Data_Units,67,20,Serpent Cannoneer,YinYangDamageIncrementor,0,0.03
+Data_Units,67,20,Serpent Cannoneer,AMCutting,1.25,1.1125
+Data_Units,67,20,Serpent Cannoneer,AMPiercing,0.875,0.77875
+Data_Units,67,20,Serpent Cannoneer,AMBlunt,1.5,1.335
+Data_Units,67,20,Serpent Cannoneer,AMFire,1,0.89
+Data_Units,67,20,Serpent Cannoneer,AMExplosive,0.25,0.2225
+Data_Units,67,20,Serpent Cannoneer,AMMagical,0.5,0.445
+Data_Units,67,20,Serpent Cannoneer,LOS,16,17.6
+Data_Units,67,20,Serpent Cannoneer,StaminaWhenRunning,2.5,2.25
+Data_Units,67,20,Serpent Cannoneer,DirtSpeedMultiplier,1.15,1.2075
+Data_Units,67,20,Serpent Cannoneer,ForestSpeedMultiplier,0.85,0.8925
+Data_Units,67,20,Serpent Cannoneer,GrassSpeedMultiplier,1.15,1.2075
+Data_Units,67,20,Serpent Cannoneer,MudSpeedMultiplier,1.15,1.2075
+Data_Units,67,20,Serpent Cannoneer,RiceSpeedMultiplier,1.15,1.2075
+Data_Units,67,20,Serpent Cannoneer,RockSpeedMultiplier,1.15,1.2075
+Data_Units,67,20,Serpent Cannoneer,SnowSpeedMultiplier,1.15,1.2075
+Data_Units,67,20,Serpent Cannoneer,WaterSpeedMultiplier,0.85,0.8925
+Data_Units,68,21,Serpent Crossbowman,RiceTrainCost,30,27
+Data_Units,68,21,Serpent Crossbowman,WaterTrainCost,30,27
+Data_Units,68,21,Serpent Crossbowman,MaxHealth,210,235
+Data_Units,68,21,Serpent Crossbowman,HealthRecoveryRate,1.25,1.4
+Data_Units,68,21,Serpent Crossbowman,MaxFatigue,100,112
+Data_Units,68,21,Serpent Crossbowman,FatigueRecovery,5,5.6
+Data_Units,68,21,Serpent Crossbowman,YinYangDamageIncrementor,0,0.03
+Data_Units,68,21,Serpent Crossbowman,AMCutting,1,0.89
+Data_Units,68,21,Serpent Crossbowman,AMPiercing,0.75,0.6675
+Data_Units,68,21,Serpent Crossbowman,AMBlunt,0.5,0.445
+Data_Units,68,21,Serpent Crossbowman,AMFire,1,0.89
+Data_Units,68,21,Serpent Crossbowman,AMExplosive,1,0.89
+Data_Units,68,21,Serpent Crossbowman,AMMagical,0.5,0.445
+Data_Units,68,21,Serpent Crossbowman,LOS,20,22
+Data_Units,68,21,Serpent Crossbowman,StaminaWhenRunning,2.5,2.25
+Data_Units,68,21,Serpent Crossbowman,DirtSpeedMultiplier,0.949999988079071,0.9975
+Data_Units,68,21,Serpent Crossbowman,ForestSpeedMultiplier,0.699999988079071,0.735
+Data_Units,68,21,Serpent Crossbowman,GrassSpeedMultiplier,0.949999988079071,0.9975
+Data_Units,68,21,Serpent Crossbowman,MudSpeedMultiplier,0.949999988079071,0.9975
+Data_Units,68,21,Serpent Crossbowman,RiceSpeedMultiplier,0.949999988079071,0.9975
+Data_Units,68,21,Serpent Crossbowman,RockSpeedMultiplier,0.949999988079071,0.9975
+Data_Units,68,21,Serpent Crossbowman,SnowSpeedMultiplier,0.949999988079071,0.9975
+Data_Units,68,21,Serpent Crossbowman,WaterSpeedMultiplier,0.699999988079071,0.735
+Data_Units,69,22,Serpent Fan Geisha,RiceTrainCost,30,27
+Data_Units,69,22,Serpent Fan Geisha,WaterTrainCost,30,27
+Data_Units,69,22,Serpent Fan Geisha,MaxHealth,180,202
+Data_Units,69,22,Serpent Fan Geisha,MaxHealthRecovery,0.75,0.9
+Data_Units,69,22,Serpent Fan Geisha,HealthRecoveryRate,1.25,1.4
+Data_Units,69,22,Serpent Fan Geisha,MaxFatigue,100,112
+Data_Units,69,22,Serpent Fan Geisha,FatigueRecovery,2.5,2.8
+Data_Units,69,22,Serpent Fan Geisha,YinYangDamageIncrementor,0,0.03
+Data_Units,69,22,Serpent Fan Geisha,AMCutting,1,0.89
+Data_Units,69,22,Serpent Fan Geisha,AMPiercing,0.75,0.6675
+Data_Units,69,22,Serpent Fan Geisha,AMBlunt,1,0.89
+Data_Units,69,22,Serpent Fan Geisha,AMFire,1,0.89
+Data_Units,69,22,Serpent Fan Geisha,AMExplosive,0.75,0.6675
+Data_Units,69,22,Serpent Fan Geisha,AMMagical,0.5,0.445
+Data_Units,69,22,Serpent Fan Geisha,LOS,16,17.6
+Data_Units,69,22,Serpent Fan Geisha,StaminaWhenRunning,2.25,2.025
+Data_Units,69,22,Serpent Fan Geisha,DirtSpeedMultiplier,1.10000002384186,1.155
+Data_Units,69,22,Serpent Fan Geisha,ForestSpeedMultiplier,0.850000023841858,0.8925
+Data_Units,69,22,Serpent Fan Geisha,GrassSpeedMultiplier,1.10000002384186,1.155
+Data_Units,69,22,Serpent Fan Geisha,MudSpeedMultiplier,1.10000002384186,1.155
+Data_Units,69,22,Serpent Fan Geisha,RiceSpeedMultiplier,1.10000002384186,1.155
+Data_Units,69,22,Serpent Fan Geisha,RockSpeedMultiplier,1.10000002384186,1.155
+Data_Units,69,22,Serpent Fan Geisha,SnowSpeedMultiplier,1.10000002384186,1.155
+Data_Units,69,22,Serpent Fan Geisha,WaterSpeedMultiplier,0.850000023841858,0.8925
+Data_Units,70,23,Serpent Musketeer,RiceTrainCost,30,27
+Data_Units,70,23,Serpent Musketeer,WaterTrainCost,30,27
+Data_Units,70,23,Serpent Musketeer,MaxHealth,210,235
+Data_Units,70,23,Serpent Musketeer,MaxHealthRecovery,0.75,0.9
+Data_Units,70,23,Serpent Musketeer,HealthRecoveryRate,1.25,1.4
+Data_Units,70,23,Serpent Musketeer,MaxFatigue,100,112
+Data_Units,70,23,Serpent Musketeer,FatigueRecovery,1.87000000476837,2.0944
+Data_Units,70,23,Serpent Musketeer,YinYangDamageIncrementor,0,0.03
+Data_Units,70,23,Serpent Musketeer,AMCutting,0.5,0.445
+Data_Units,70,23,Serpent Musketeer,AMPiercing,0.75,0.6675
+Data_Units,70,23,Serpent Musketeer,AMBlunt,0.75,0.6675
+Data_Units,70,23,Serpent Musketeer,AMFire,1,0.89
+Data_Units,70,23,Serpent Musketeer,AMExplosive,1,0.89
+Data_Units,70,23,Serpent Musketeer,AMMagical,1,0.89
+Data_Units,70,23,Serpent Musketeer,LOS,16,17.6
+Data_Units,70,23,Serpent Musketeer,StaminaWhenRunning,2.5,2.25
+Data_Units,70,23,Serpent Musketeer,DirtSpeedMultiplier,0.800000011920929,0.84
+Data_Units,70,23,Serpent Musketeer,ForestSpeedMultiplier,0.550000011920929,0.5775
+Data_Units,70,23,Serpent Musketeer,GrassSpeedMultiplier,0.800000011920929,0.84
+Data_Units,70,23,Serpent Musketeer,MudSpeedMultiplier,0.800000011920929,0.84
+Data_Units,70,23,Serpent Musketeer,RiceSpeedMultiplier,0.800000011920929,0.84
+Data_Units,70,23,Serpent Musketeer,RockSpeedMultiplier,0.800000011920929,0.84
+Data_Units,70,23,Serpent Musketeer,SnowSpeedMultiplier,0.800000011920929,0.84
+Data_Units,70,23,Serpent Musketeer,WaterSpeedMultiplier,0.550000011920929,0.5775
+Data_Units,71,24,Serpent Peasant,MaxHealth,150,168
+Data_Units,71,24,Serpent Peasant,MaxHealthRecovery,0.75,0.9
+Data_Units,71,24,Serpent Peasant,HealthRecoveryRate,1.25,1.4
+Data_Units,71,24,Serpent Peasant,MaxFatigue,100,112
+Data_Units,71,24,Serpent Peasant,FatigueRecovery,2.5,2.8
+Data_Units,71,24,Serpent Peasant,YinYangDamageIncrementor,0,0.03
+Data_Units,71,24,Serpent Peasant,AMCutting,1,0.89
+Data_Units,71,24,Serpent Peasant,AMPiercing,1,0.89
+Data_Units,71,24,Serpent Peasant,AMBlunt,1,0.89
+Data_Units,71,24,Serpent Peasant,AMFire,1,0.89
+Data_Units,71,24,Serpent Peasant,AMExplosive,1,0.89
+Data_Units,71,24,Serpent Peasant,AMMagical,1,0.89
+Data_Units,71,24,Serpent Peasant,LOS,16,17.6
+Data_Units,71,24,Serpent Peasant,StaminaWhenRunning,1.75,1.575
+Data_Units,72,25,Serpent Raider,RiceTrainCost,30,27
+Data_Units,72,25,Serpent Raider,WaterTrainCost,30,27
+Data_Units,72,25,Serpent Raider,MaxHealth,240,269
+Data_Units,72,25,Serpent Raider,MaxHealthRecovery,0.75,0.9
+Data_Units,72,25,Serpent Raider,HealthRecoveryRate,1.25,1.4
+Data_Units,72,25,Serpent Raider,MaxFatigue,100,112
+Data_Units,72,25,Serpent Raider,FatigueRecovery,3.75,4.2
+Data_Units,72,25,Serpent Raider,YinYangDamageIncrementor,0,0.03
+Data_Units,72,25,Serpent Raider,AMCutting,1.5,1.335
+Data_Units,72,25,Serpent Raider,AMPiercing,0.875,0.77875
+Data_Units,72,25,Serpent Raider,AMBlunt,0.25,0.2225
+Data_Units,72,25,Serpent Raider,AMFire,1,0.89
+Data_Units,72,25,Serpent Raider,AMExplosive,0.75,0.6675
+Data_Units,72,25,Serpent Raider,AMMagical,0.25,0.2225
+Data_Units,72,25,Serpent Raider,LOS,16,17.6
+Data_Units,72,25,Serpent Raider,StaminaWhenRunning,2.5,2.25
+Data_Units,72,25,Serpent Raider,DirtSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,ForestSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,GrassSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,MudSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,RiceSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,RockSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,SnowSpeedMultiplier,1,1.05
+Data_Units,72,25,Serpent Raider,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,73,26,Serpent Ronin,RiceTrainCost,30,27
+Data_Units,73,26,Serpent Ronin,WaterTrainCost,45,40
+Data_Units,73,26,Serpent Ronin,MaxHealth,400,448
+Data_Units,73,26,Serpent Ronin,MaxHealthRecovery,0.75,0.9
+Data_Units,73,26,Serpent Ronin,HealthRecoveryRate,1.25,1.4
+Data_Units,73,26,Serpent Ronin,MaxFatigue,100,112
+Data_Units,73,26,Serpent Ronin,FatigueRecovery,3.75,4.2
+Data_Units,73,26,Serpent Ronin,YinYangDamageIncrementor,0,0.03
+Data_Units,73,26,Serpent Ronin,AMCutting,0.25,0.2225
+Data_Units,73,26,Serpent Ronin,AMPiercing,1,0.89
+Data_Units,73,26,Serpent Ronin,AMBlunt,1,0.89
+Data_Units,73,26,Serpent Ronin,AMFire,1,0.89
+Data_Units,73,26,Serpent Ronin,AMExplosive,1.5,1.335
+Data_Units,73,26,Serpent Ronin,AMMagical,0.5,0.445
+Data_Units,73,26,Serpent Ronin,LOS,16,17.6
+Data_Units,73,26,Serpent Ronin,StaminaWhenRunning,1.75,1.575
+Data_Units,73,26,Serpent Ronin,DirtSpeedMultiplier,1,1.05
+Data_Units,73,26,Serpent Ronin,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,73,26,Serpent Ronin,GrassSpeedMultiplier,1,1.05
+Data_Units,73,26,Serpent Ronin,MudSpeedMultiplier,1,1.05
+Data_Units,73,26,Serpent Ronin,RiceSpeedMultiplier,1,1.05
+Data_Units,73,26,Serpent Ronin,RockSpeedMultiplier,1,1.05
+Data_Units,73,26,Serpent Ronin,SnowSpeedMultiplier,1,1.05
+Data_Units,73,26,Serpent Ronin,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,74,27,Serpent Spirit Warrior,RiceTrainCost,30,27
+Data_Units,74,27,Serpent Spirit Warrior,WaterTrainCost,30,27
+Data_Units,74,27,Serpent Spirit Warrior,MaxHealth,170,190
+Data_Units,74,27,Serpent Spirit Warrior,HealthRecoveryRate,1,1.12
+Data_Units,74,27,Serpent Spirit Warrior,MaxFatigue,100,112
+Data_Units,74,27,Serpent Spirit Warrior,FatigueRecovery,2.5,2.8
+Data_Units,74,27,Serpent Spirit Warrior,YinYangDamageIncrementor,0,0.03
+Data_Units,74,27,Serpent Spirit Warrior,AMCutting,0.25,0.2225
+Data_Units,74,27,Serpent Spirit Warrior,AMPiercing,0.75,0.6675
+Data_Units,74,27,Serpent Spirit Warrior,AMBlunt,0.25,0.2225
+Data_Units,74,27,Serpent Spirit Warrior,AMFire,1,0.89
+Data_Units,74,27,Serpent Spirit Warrior,AMExplosive,1.25,1.1125
+Data_Units,74,27,Serpent Spirit Warrior,AMMagical,1.25,1.1125
+Data_Units,74,27,Serpent Spirit Warrior,LOS,16,17.6
+Data_Units,74,27,Serpent Spirit Warrior,StaminaWhenRunning,2.5,2.25
+Data_Units,74,27,Serpent Spirit Warrior,DirtSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,ForestSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,GrassSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,MudSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,RiceSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,RockSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,SnowSpeedMultiplier,1,1.05
+Data_Units,74,27,Serpent Spirit Warrior,WaterSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,RiceTrainCost,30,27
+Data_Units,75,28,Spirit Warrior 2,WaterTrainCost,30,27
+Data_Units,75,28,Spirit Warrior 2,MaxHealth,170,190
+Data_Units,75,28,Spirit Warrior 2,HealthRecoveryRate,1,1.12
+Data_Units,75,28,Spirit Warrior 2,MaxFatigue,100,112
+Data_Units,75,28,Spirit Warrior 2,FatigueRecovery,2.5,2.8
+Data_Units,75,28,Spirit Warrior 2,YinYangDamageIncrementor,0,0.03
+Data_Units,75,28,Spirit Warrior 2,AMCutting,0.25,0.2225
+Data_Units,75,28,Spirit Warrior 2,AMPiercing,0.25,0.2225
+Data_Units,75,28,Spirit Warrior 2,AMBlunt,0.25,0.2225
+Data_Units,75,28,Spirit Warrior 2,AMFire,1,0.89
+Data_Units,75,28,Spirit Warrior 2,AMExplosive,1.25,1.1125
+Data_Units,75,28,Spirit Warrior 2,AMMagical,1.25,1.1125
+Data_Units,75,28,Spirit Warrior 2,LOS,16,17.6
+Data_Units,75,28,Spirit Warrior 2,StaminaWhenRunning,2.5,2.25
+Data_Units,75,28,Spirit Warrior 2,DirtSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,ForestSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,GrassSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,MudSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,RiceSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,RockSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,SnowSpeedMultiplier,1,1.05
+Data_Units,75,28,Spirit Warrior 2,WaterSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,RiceTrainCost,30,27
+Data_Units,76,29,Serpent Swordsman,WaterTrainCost,30,27
+Data_Units,76,29,Serpent Swordsman,MaxHealth,240,269
+Data_Units,76,29,Serpent Swordsman,MaxHealthRecovery,0.75,0.9
+Data_Units,76,29,Serpent Swordsman,HealthRecoveryRate,1.25,1.4
+Data_Units,76,29,Serpent Swordsman,MaxFatigue,100,112
+Data_Units,76,29,Serpent Swordsman,FatigueRecovery,2.5,2.8
+Data_Units,76,29,Serpent Swordsman,YinYangDamageIncrementor,0,0.03
+Data_Units,76,29,Serpent Swordsman,AMCutting,0.5,0.445
+Data_Units,76,29,Serpent Swordsman,AMPiercing,0.75,0.6675
+Data_Units,76,29,Serpent Swordsman,AMBlunt,1,0.89
+Data_Units,76,29,Serpent Swordsman,AMFire,1,0.89
+Data_Units,76,29,Serpent Swordsman,AMExplosive,0.5,0.445
+Data_Units,76,29,Serpent Swordsman,AMMagical,1,0.89
+Data_Units,76,29,Serpent Swordsman,LOS,16,17.6
+Data_Units,76,29,Serpent Swordsman,StaminaWhenRunning,1.75,1.575
+Data_Units,76,29,Serpent Swordsman,DirtSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,76,29,Serpent Swordsman,GrassSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,MudSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,RiceSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,RockSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,SnowSpeedMultiplier,1,1.05
+Data_Units,76,29,Serpent Swordsman,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,105,83,Zombie,MaxHealth,170,190
+Data_Units,105,83,Zombie,MaxFatigue,100,112
+Data_Units,105,83,Zombie,FatigueRecovery,2.5,2.8
+Data_Units,105,83,Zombie,AMCutting,0.5,0.445
+Data_Units,105,83,Zombie,AMPiercing,0.875,0.77875
+Data_Units,105,83,Zombie,AMBlunt,0.5,0.445
+Data_Units,105,83,Zombie,AMFire,1,0.89
+Data_Units,105,83,Zombie,AMExplosive,1.25,1.1125
+Data_Units,105,83,Zombie,AMMagical,0.75,0.6675
+Data_Units,105,83,Zombie,LOS,16,17.6
+Data_Units,105,83,Zombie,StaminaWhenRunning,2.5,2.25
+Data_Units,105,83,Zombie,DirtSpeedMultiplier,1,1.05
+Data_Units,105,83,Zombie,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,105,83,Zombie,GrassSpeedMultiplier,1,1.05
+Data_Units,105,83,Zombie,MudSpeedMultiplier,1,1.05
+Data_Units,105,83,Zombie,RiceSpeedMultiplier,1,1.05
+Data_Units,105,83,Zombie,RockSpeedMultiplier,1,1.05
+Data_Units,105,83,Zombie,SnowSpeedMultiplier,1,1.05
+Data_Units,105,83,Zombie,WaterSpeedMultiplier,0.5,0.525
+Data_Units,106,84,Zombie 2,MaxHealth,170,190
+Data_Units,106,84,Zombie 2,MaxFatigue,100,112
+Data_Units,106,84,Zombie 2,FatigueRecovery,2.5,2.8
+Data_Units,106,84,Zombie 2,AMCutting,0.5,0.445
+Data_Units,106,84,Zombie 2,AMPiercing,0.875,0.77875
+Data_Units,106,84,Zombie 2,AMBlunt,0.5,0.445
+Data_Units,106,84,Zombie 2,AMFire,1,0.89
+Data_Units,106,84,Zombie 2,AMExplosive,1.25,1.1125
+Data_Units,106,84,Zombie 2,AMMagical,0.75,0.6675
+Data_Units,106,84,Zombie 2,LOS,16,17.6
+Data_Units,106,84,Zombie 2,StaminaWhenRunning,2.5,2.25
+Data_Units,106,84,Zombie 2,DirtSpeedMultiplier,1,1.05
+Data_Units,106,84,Zombie 2,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,106,84,Zombie 2,GrassSpeedMultiplier,1,1.05
+Data_Units,106,84,Zombie 2,MudSpeedMultiplier,1,1.05
+Data_Units,106,84,Zombie 2,RiceSpeedMultiplier,1,1.05
+Data_Units,106,84,Zombie 2,RockSpeedMultiplier,1,1.05
+Data_Units,106,84,Zombie 2,SnowSpeedMultiplier,1,1.05
+Data_Units,106,84,Zombie 2,WaterSpeedMultiplier,0.5,0.525
+Data_Units,122,136,Hero Grayback (Endgame),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,123,137,Hero Grayback (Middle),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,124,138,Hero Grayback (Slave),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,125,139,Hero Longtooth (Slave),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,126,140,Hero Taro,RiceTrainCost,250,225
+Data_Units,126,140,Hero Taro,WaterTrainCost,250,225
+Data_Units,126,140,Hero Taro,MaxHealth,675,757
+Data_Units,126,140,Hero Taro,MaxHealthRecovery,0.75,0.9
+Data_Units,126,140,Hero Taro,HealthRecoveryRate,1.25,1.4
+Data_Units,126,140,Hero Taro,MaxFatigue,100,112
+Data_Units,126,140,Hero Taro,FatigueRecovery,2.5,2.8
+Data_Units,126,140,Hero Taro,YinYangDamageIncrementor,0.100000001490116,0.121
+Data_Units,126,140,Hero Taro,AMCutting,1.25,1.1125
+Data_Units,126,140,Hero Taro,AMPiercing,0.75,0.6675
+Data_Units,126,140,Hero Taro,AMBlunt,1.25,1.1125
+Data_Units,126,140,Hero Taro,AMFire,1,0.89
+Data_Units,126,140,Hero Taro,AMExplosive,0.5,0.445
+Data_Units,126,140,Hero Taro,AMMagical,0.25,0.2225
+Data_Units,126,140,Hero Taro,LOS,16,17.6
+Data_Units,126,140,Hero Taro,StaminaWhenRunning,1.75,1.575
+Data_Units,127,141,Hero Teppo,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,128,142,Hero Wildeye,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,129,143,Hero Yvaine,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,130,144,Hero Yvaine (Ungodly Power),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,143,120,Serpent Enforcer,RiceTrainCost,30,27
+Data_Units,143,120,Serpent Enforcer,WaterTrainCost,30,27
+Data_Units,143,120,Serpent Enforcer,MaxHealth,360,403
+Data_Units,143,120,Serpent Enforcer,MaxHealthRecovery,0.75,0.9
+Data_Units,143,120,Serpent Enforcer,HealthRecoveryRate,1.25,1.4
+Data_Units,143,120,Serpent Enforcer,MaxFatigue,100,112
+Data_Units,143,120,Serpent Enforcer,FatigueRecovery,1.87000000476837,2.0944
+Data_Units,143,120,Serpent Enforcer,YinYangDamageIncrementor,0,0.03
+Data_Units,143,120,Serpent Enforcer,AMCutting,0.6,0.534
+Data_Units,143,120,Serpent Enforcer,AMPiercing,0.8,0.712
+Data_Units,143,120,Serpent Enforcer,AMBlunt,1.3,1.157
+Data_Units,143,120,Serpent Enforcer,AMFire,1,0.89
+Data_Units,143,120,Serpent Enforcer,AMExplosive,0.5,0.445
+Data_Units,143,120,Serpent Enforcer,AMMagical,1.25,1.1125
+Data_Units,143,120,Serpent Enforcer,LOS,16,17.6
+Data_Units,143,120,Serpent Enforcer,StaminaWhenRunning,1.75,1.575
+Data_Units,143,120,Serpent Enforcer,DirtSpeedMultiplier,1.10000002384186,1.155
+Data_Units,143,120,Serpent Enforcer,ForestSpeedMultiplier,0.850000023841858,0.8925
+Data_Units,143,120,Serpent Enforcer,GrassSpeedMultiplier,1.10000002384186,1.155
+Data_Units,143,120,Serpent Enforcer,MudSpeedMultiplier,1.10000002384186,1.155
+Data_Units,143,120,Serpent Enforcer,RiceSpeedMultiplier,1.10000002384186,1.155
+Data_Units,143,120,Serpent Enforcer,RockSpeedMultiplier,1.10000002384186,1.155
+Data_Units,143,120,Serpent Enforcer,SnowSpeedMultiplier,1.10000002384186,1.155
+Data_Units,143,120,Serpent Enforcer,WaterSpeedMultiplier,0.850000023841858,0.8925
+Data_Units,144,121,Serpent Witch,RiceTrainCost,30,27
+Data_Units,144,121,Serpent Witch,WaterTrainCost,30,27
+Data_Units,144,121,Serpent Witch,MaxHealth,315,352
+Data_Units,144,121,Serpent Witch,MaxHealthRecovery,0.75,0.9
+Data_Units,144,121,Serpent Witch,HealthRecoveryRate,1.25,1.4
+Data_Units,144,121,Serpent Witch,MaxFatigue,100,112
+Data_Units,144,121,Serpent Witch,FatigueRecovery,2.5,2.8
+Data_Units,144,121,Serpent Witch,YinYangDamageIncrementor,0,0.03
+Data_Units,144,121,Serpent Witch,AMCutting,1.5,1.335
+Data_Units,144,121,Serpent Witch,AMPiercing,0.875,0.77875
+Data_Units,144,121,Serpent Witch,AMBlunt,0.75,0.6675
+Data_Units,144,121,Serpent Witch,AMFire,1,0.89
+Data_Units,144,121,Serpent Witch,AMExplosive,1.25,1.1125
+Data_Units,144,121,Serpent Witch,AMMagical,0.25,0.2225
+Data_Units,144,121,Serpent Witch,LOS,16,17.6
+Data_Units,144,121,Serpent Witch,StaminaWhenRunning,2.5,2.25
+Data_Units,144,121,Serpent Witch,DirtSpeedMultiplier,1.15,1.2075
+Data_Units,144,121,Serpent Witch,ForestSpeedMultiplier,0.85,0.8925
+Data_Units,144,121,Serpent Witch,GrassSpeedMultiplier,1.15,1.2075
+Data_Units,144,121,Serpent Witch,MudSpeedMultiplier,1.15,1.2075
+Data_Units,144,121,Serpent Witch,RiceSpeedMultiplier,1.15,1.2075
+Data_Units,144,121,Serpent Witch,RockSpeedMultiplier,1.15,1.2075
+Data_Units,144,121,Serpent Witch,SnowSpeedMultiplier,1.15,1.2075
+Data_Units,144,121,Serpent Witch,WaterSpeedMultiplier,0.85,0.8925
+Data_Units,145,122,Serpent Witch (Demon Form),RiceTrainCost,30,27
+Data_Units,145,122,Serpent Witch (Demon Form),WaterTrainCost,30,27
+Data_Units,145,122,Serpent Witch (Demon Form),MaxHealth,350,392
+Data_Units,145,122,Serpent Witch (Demon Form),HealthRecoveryRate,1.25,1.4
+Data_Units,145,122,Serpent Witch (Demon Form),MaxFatigue,100,112
+Data_Units,145,122,Serpent Witch (Demon Form),FatigueRecovery,3.5,3.92
+Data_Units,145,122,Serpent Witch (Demon Form),YinYangDamageIncrementor,0,0.03
+Data_Units,145,122,Serpent Witch (Demon Form),AMCutting,1,0.89
+Data_Units,145,122,Serpent Witch (Demon Form),AMPiercing,1,0.89
+Data_Units,145,122,Serpent Witch (Demon Form),AMBlunt,1,0.89
+Data_Units,145,122,Serpent Witch (Demon Form),AMFire,1,0.89
+Data_Units,145,122,Serpent Witch (Demon Form),AMExplosive,1,0.89
+Data_Units,145,122,Serpent Witch (Demon Form),AMMagical,1,0.89
+Data_Units,145,122,Serpent Witch (Demon Form),LOS,16,17.6
+Data_Units,145,122,Serpent Witch (Demon Form),StaminaWhenRunning,1.75,1.575
+Data_Units,145,122,Serpent Witch (Demon Form),DirtSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),ForestSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),GrassSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),MudSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),RiceSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),RockSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),SnowSpeedMultiplier,1,1.05
+Data_Units,145,122,Serpent Witch (Demon Form),WaterSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),RiceTrainCost,30,27
+Data_Units,146,123,Serpent Witch (Demon Form 2),WaterTrainCost,30,27
+Data_Units,146,123,Serpent Witch (Demon Form 2),MaxHealth,350,392
+Data_Units,146,123,Serpent Witch (Demon Form 2),HealthRecoveryRate,1.25,1.4
+Data_Units,146,123,Serpent Witch (Demon Form 2),MaxFatigue,100,112
+Data_Units,146,123,Serpent Witch (Demon Form 2),FatigueRecovery,2.5,2.8
+Data_Units,146,123,Serpent Witch (Demon Form 2),YinYangDamageIncrementor,0,0.03
+Data_Units,146,123,Serpent Witch (Demon Form 2),AMCutting,1,0.89
+Data_Units,146,123,Serpent Witch (Demon Form 2),AMPiercing,1,0.89
+Data_Units,146,123,Serpent Witch (Demon Form 2),AMBlunt,1,0.89
+Data_Units,146,123,Serpent Witch (Demon Form 2),AMFire,1,0.89
+Data_Units,146,123,Serpent Witch (Demon Form 2),AMExplosive,1,0.89
+Data_Units,146,123,Serpent Witch (Demon Form 2),AMMagical,1,0.89
+Data_Units,146,123,Serpent Witch (Demon Form 2),LOS,16,17.6
+Data_Units,146,123,Serpent Witch (Demon Form 2),DirtSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),ForestSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),GrassSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),MudSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),RiceSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),RockSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),SnowSpeedMultiplier,1,1.05
+Data_Units,146,123,Serpent Witch (Demon Form 2),WaterSpeedMultiplier,1,1.05
+Data_Units,152,133,Spirit Wolf,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Upgrades,2,0,1,Time,30,27
+Data_Upgrades,3,1,1,Time,30,27
+Data_Upgrades,4,15,0,Value,1.29999995231628,1.45
+Data_Upgrades,4,15,0,Time,30,24.3
+Data_Upgrades,5,2,1,Time,30,27
+Data_Upgrades,6,30,0,Time,30,27
+Data_Upgrades,7,31,0,Time,30,27
+Data_Upgrades,8,32,0,Time,30,27
+Data_Upgrades,9,16,0,Value,1.20000004768372,1.3
+Data_Upgrades,9,16,0,Time,30,24.3
+Data_Upgrades,10,17,0,Value,1.29999995231628,1.45
+Data_Upgrades,10,17,0,Time,30,24.3
+Data_Upgrades,11,45,1,Time,30,27
+Data_Upgrades,12,3,1,Time,30,27
+Data_Upgrades,13,4,1,Time,30,27
+Data_Upgrades,14,5,1,Time,30,27
+Data_Upgrades,15,18,0,Value,1.20000004768372,1.3
+Data_Upgrades,15,18,0,Time,30,24.3
+Data_Upgrades,16,46,1,Time,30,27
+Data_Upgrades,17,19,0,Time,30,24.3
+Data_Upgrades,18,20,0,Time,30,24.3
+Data_Upgrades,19,47,1,Time,30,27
+Data_Upgrades,20,48,1,Time,30,27
+Data_Upgrades,21,21,0,Value,1.20000004768372,1.3
+Data_Upgrades,21,21,0,Time,30,24.3
+Data_Upgrades,22,6,1,Time,30,27
+Data_Upgrades,23,49,1,Time,30,27
+Data_Upgrades,24,22,0,Value,0.5,0.25
+Data_Upgrades,24,22,0,Time,30,24.3
+Data_Upgrades,25,33,0,Time,30,27
+Data_Upgrades,26,50,1,Time,30,27
+Data_Upgrades,27,34,0,Time,30,27
+Data_Upgrades,28,51,1,Time,30,27
+Data_Upgrades,29,23,0,Time,30,24.3
+Data_Upgrades,30,35,0,Time,30,27
+Data_Upgrades,31,7,1,Time,30,27
+Data_Upgrades,32,52,1,Time,30,27
+Data_Upgrades,33,36,0,Time,30,27
+Data_Upgrades,34,37,0,Time,30,27
+Data_Upgrades,35,38,0,Time,30,27
+Data_Upgrades,36,8,1,Time,30,27
+Data_Upgrades,37,53,1,Time,30,27
+Data_Upgrades,38,54,1,Time,30,27
+Data_Upgrades,39,9,1,Time,30,27
+Data_Upgrades,40,24,0,Time,30,24.3
+Data_Upgrades,41,25,0,Value,1.5,1.75
+Data_Upgrades,41,25,0,Time,30,24.3
+Data_Upgrades,42,26,0,Value,1.39999997615814,1.6
+Data_Upgrades,42,26,0,Time,30,24.3
+Data_Upgrades,43,55,1,Time,30,27
+Data_Upgrades,44,10,1,Time,30,27
+Data_Upgrades,45,39,0,Time,30,27
+Data_Upgrades,46,11,1,Time,30,27
+Data_Upgrades,47,27,0,Time,30,24.3
+Data_Upgrades,48,12,1,Time,30,27
+Data_Upgrades,49,40,0,Time,30,27
+Data_Upgrades,50,41,0,Time,30,27
+Data_Upgrades,51,13,1,Time,30,27
+Data_Upgrades,52,42,0,Time,30,27
+Data_Upgrades,53,56,1,Time,30,27
+Data_Upgrades,54,28,0,Value,1.5,1.75
+Data_Upgrades,54,28,0,Time,30,24.3
+Data_Upgrades,55,57,1,Time,30,27
+Data_Upgrades,56,43,0,Time,30,27
+Data_Upgrades,57,29,0,Time,30,24.3
+Data_Upgrades,58,58,1,Time,30,27
+Data_Upgrades,59,44,0,Time,30,27
+Data_Upgrades,60,59,1,Time,30,27
+Data_Upgrades,61,14,1,Time,30,27
+Data_Weapons,10,8,Bandit's Paralysis Darts,BaseDamage,15,16.8
+Data_Weapons,10,8,Bandit's Paralysis Darts,MaxRange,9,9.9
+Data_Weapons,10,8,Bandit's Paralysis Darts,MaxMountedRange,9,9.9
+Data_Weapons,10,8,Bandit's Paralysis Darts,WatchtowerMaxRange,10,11
+Data_Weapons,10,8,Bandit's Paralysis Darts,PoisonDamage,35,38.85
+Data_Weapons,14,12,Musketeer's Blast Shot,BaseDamage,20,22.4
+Data_Weapons,14,12,Musketeer's Blast Shot,FirePointDamage,0.0450000017881393,0.04995
+Data_Weapons,14,12,Musketeer's Blast Shot,MaxRange,13,14.3
+Data_Weapons,14,12,Musketeer's Blast Shot,MaxMountedRange,13,14.3
+Data_Weapons,14,12,Musketeer's Blast Shot,WatchtowerMaxRange,14,15.4
+Data_Weapons,26,24,Budo's Melee,BaseDamage,15,16.8
+Data_Weapons,27,25,Cannoneer's Ranged,BaseDamage,27,30.24
+Data_Weapons,27,25,Cannoneer's Ranged,MaxRange,14,15.4
+Data_Weapons,27,25,Cannoneer's Ranged,MaxMountedRange,14,15.4
+Data_Weapons,27,25,Cannoneer's Ranged,WatchtowerMaxRange,15,16.5
+Data_Weapons,28,26,Cannoneer's Melee,BaseDamage,12,13.44
+Data_Weapons,29,27,Cannoneer's Smoke,BaseDamage,30,33.6
+Data_Weapons,29,27,Cannoneer's Smoke,MaxRange,14,15.4
+Data_Weapons,29,27,Cannoneer's Smoke,MaxMountedRange,14,15.4
+Data_Weapons,29,27,Cannoneer's Smoke,WatchtowerMaxRange,14,15.4
+Data_Weapons,35,33,,BaseDamage,6.25,7
+Data_Weapons,36,34,,BaseDamage,8,8.96
+Data_Weapons,36,34,,MaxRange,12,13.2
+Data_Weapons,36,34,,MaxMountedRange,12,13.2
+Data_Weapons,36,34,,WatchtowerMaxRange,13,14.3
+Data_Weapons,36,34,,PoisonDamage,3,3.33
+Data_Weapons,37,35,,BaseDamage,10,11.2
+Data_Weapons,37,35,,MaxRange,20,22
+Data_Weapons,37,35,,MaxMountedRange,20,22
+Data_Weapons,37,35,,WatchtowerMaxRange,10,11
+Data_Weapons,38,36,,BaseDamage,10,11.2
+Data_Weapons,38,36,,MaxRange,12,13.2
+Data_Weapons,38,36,,MaxMountedRange,12,13.2
+Data_Weapons,38,36,,WatchtowerMaxRange,10,11
+Data_Weapons,40,38,,BaseDamage,17.5,19.6
+Data_Weapons,40,38,,MaxRange,9,9.9
+Data_Weapons,40,38,,MaxMountedRange,9,9.9
+Data_Weapons,40,38,,WatchtowerMaxRange,10,11
+Data_Weapons,53,51,,BaseDamage,10,11.2
+Data_Weapons,67,65,,BaseDamage,20,38.08
+Data_Weapons,67,65,,MaxRange,3,3.3
+Data_Weapons,68,66,,BaseDamage,22.5,42.84
+Data_Weapons,68,66,,MaxRange,13,14.3
+Data_Weapons,68,66,,MaxMountedRange,13,14.3
+Data_Weapons,68,66,,WatchtowerMaxRange,14,15.4
+Data_Weapons,69,67,,BaseDamage,25,47.6
+Data_Weapons,84,82,,BaseDamage,27.5,30.8
+Data_Weapons,84,82,,MaxRange,13,14.3
+Data_Weapons,84,82,,MaxMountedRange,13,14.3
+Data_Weapons,84,82,,WatchtowerMaxRange,14,15.4
+Data_Weapons,85,83,,BaseDamage,6,6.72
+Data_Weapons,86,84,,BaseDamage,18,20.16
+Data_Weapons,99,97,,BaseDamage,28,31.36
+Data_Weapons,113,111,ZE Kenji Katana,BaseDamage,20,38.08
+Data_Weapons,117,115,,BaseDamage,25,28
+Data_Weapons,117,115,,StaminaDamage,15,16.65
+Data_Weapons,118,116,,BaseDamage,24,26.88
+Data_Weapons,121,119,,BaseDamage,25,28
+Data_Weapons,121,119,,PoisonDamage,20,22.2
+Data_Weapons,124,122,,BaseDamage,27.5,30.8
+Data_Weapons,124,122,,MaxRange,20,22
+Data_Weapons,124,122,,MaxMountedRange,20,22
+Data_Weapons,124,122,,WatchtowerMaxRange,20,22
+Data_Weapons,129,127,,BaseDamage,20,22.4
+Data_Weapons,134,132,,BaseDamage,15,16.8
+Data_Weapons,137,135,,BaseDamage,6,6.72
+Data_Weapons,138,136,,BaseDamage,12,13.44
+Data_Weapons,138,136,,FirePointDamage,0.0900000035762787,0.0999
+Data_Weapons,138,136,,MaxRange,12,13.2
+Data_Weapons,138,136,,MaxMountedRange,12,13.2
+Data_Weapons,138,136,,WatchtowerMaxRange,13,14.3
+Data_Weapons,144,142,,BaseDamage,25,28
+Data_Weapons,144,142,,MaxRange,14,15.4
+Data_Weapons,144,142,,MaxMountedRange,14,15.4
+Data_Weapons,144,142,,WatchtowerMaxRange,14,15.4
+Data_Weapons,148,146,,BaseDamage,15,16.8
+Data_Weapons,150,148,,BaseDamage,25,28
+Data_Weapons,150,148,,PoisonDamage,5,5.55
+Data_Weapons,151,149,,BaseDamage,16,17.92
+Data_Weapons,166,165,,BaseDamage,20,22.4
+Data_Weapons,187,186,,BaseDamage,18,20.16
+Data_Weapons,188,187,,BaseDamage,15,16.8
+Data_Weapons,189,188,,BaseDamage,15,16.8
+Data_Weapons,190,189,,BaseDamage,20,22.4
+Data_Weapons,190,189,,MaxRange,15,16.5
+Data_Weapons,190,189,,MaxMountedRange,15,16.5
+Data_Weapons,190,189,,WatchtowerMaxRange,16,17.6
+Data_WorldVariables,2,0,30,ReceivedDamageYinYang,25,27.5
+Data_WorldVariables,2,0,30,InflictedDamageYinYang,14,15.4
+Data_WorldVariables,2,0,30,DamageToYinYangRatio,0.0599999986588955,0.066

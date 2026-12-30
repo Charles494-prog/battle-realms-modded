@@ -1,0 +1,767 @@
+Sheet,Row,ID,Name,Column,Old,New
+Data_Abilities,13,11,,HealthPercentageToAdd,25,28
+Data_Abilities,100,53,,PiercingDamage,25,27.75
+Data_Abilities,100,53,,ExplosiveDamage,75,83.25
+Data_Abilities,105,56,,PiercingDamage,40,44.4
+Data_Abilities,106,57,,MagicalDamage,100,111
+Data_Abilities,117,68,,PiercingDamage,2.5,2.775
+Data_Abilities,124,75,,MagicalDamage,50,55.5
+Data_Abilities,172,123,,MaxCreatedUnits,3,999
+Data_Abilities,191,142,,MagicalDamage,70,77.7
+Data_Abilities,215,215,Tower Corruption,MagicalDamage,10,11.1
+Data_BattleGear,38,17,25,Time,5,4.5
+Data_BattleGear,43,22,25,Time,5,4.5
+Data_BattleGear,44,23,25,Time,5,4.5
+Data_BattleGear,45,24,25,Time,5,4.5
+Data_BattleGear,46,25,60,Time,5,4.5
+Data_BattleGear,47,26,25,Time,5,4.5
+Data_BattleGear,51,30,30,Time,25,22.5
+Data_BattleGear,52,31,30,Time,25,22.5
+Data_BattleGear,53,32,30,Time,25,22.5
+Data_BattleGear,55,34,25,Time,5,4.5
+Data_BattleGear,56,35,25,Time,5,4.5
+Data_BattleGear,57,36,25,Time,5,4.5
+Data_BattleGear,112,110,0,Time,5,4.5
+Data_BattleGear,113,111,25,Time,5,4.5
+Data_BattleGear,114,112,25,Time,5,4.5
+Data_Buildings,17,41,Lotus Aviary,LOS,25,27.5
+Data_Buildings,17,41,Lotus Aviary,RiceCost,150,135
+Data_Buildings,17,41,Lotus Aviary,WaterCost,150,135
+Data_Buildings,17,41,Lotus Aviary,RiceTrainCost,30,27
+Data_Buildings,17,41,Lotus Aviary,WaterTrainCost,15,14
+Data_Buildings,17,41,Lotus Aviary,UnitTrainingTime1,25,22.5
+Data_Buildings,17,41,Lotus Aviary,BuildTime,40,36
+Data_Buildings,18,42,Lotus Blade Garden,LOS,25,27.5
+Data_Buildings,18,42,Lotus Blade Garden,RiceCost,50,45
+Data_Buildings,18,42,Lotus Blade Garden,WaterCost,150,135
+Data_Buildings,18,42,Lotus Blade Garden,RiceTrainCost,30,27
+Data_Buildings,18,42,Lotus Blade Garden,WaterTrainCost,15,14
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime1,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime2,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime3,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,UnitTrainingTime4,25,22.5
+Data_Buildings,18,42,Lotus Blade Garden,BuildTime,40,36
+Data_Buildings,19,43,Lotus Crypt,LOS,25,27.5
+Data_Buildings,19,43,Lotus Crypt,RiceCost,250,225
+Data_Buildings,19,43,Lotus Crypt,WaterCost,50,45
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime1,30,27
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime2,30,27
+Data_Buildings,19,43,Lotus Crypt,UnitTrainingTime3,30,27
+Data_Buildings,19,43,Lotus Crypt,BuildTime,90,81
+Data_Buildings,20,44,Lotus Forge,LOS,25,27.5
+Data_Buildings,20,44,Lotus Forge,RiceCost,100,90
+Data_Buildings,20,44,Lotus Forge,WaterCost,100,90
+Data_Buildings,20,44,Lotus Forge,RiceTrainCost,30,27
+Data_Buildings,20,44,Lotus Forge,WaterTrainCost,15,14
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime1,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime2,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime3,25,22.5
+Data_Buildings,20,44,Lotus Forge,UnitTrainingTime4,25,22.5
+Data_Buildings,20,44,Lotus Forge,BuildTime,40,36
+Data_Buildings,21,45,Lotus Keep,LOS,25,27.5
+Data_Buildings,21,45,Lotus Keep,RiceCost,750,675
+Data_Buildings,21,45,Lotus Keep,WaterCost,350,315
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime1,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime2,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime3,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime4,60,54
+Data_Buildings,21,45,Lotus Keep,UnitTrainingTime5,45,40.5
+Data_Buildings,21,45,Lotus Keep,BuildTime,90,81
+Data_Buildings,22,46,Lotus Peasant Hut,LOS,10,11
+Data_Buildings,22,46,Lotus Peasant Hut,RiceCost,50,45
+Data_Buildings,22,46,Lotus Peasant Hut,BuildTime,30,27
+Data_Buildings,23,47,Lotus Peasant Hut (Burning),LOS,10,11
+Data_Buildings,23,47,Lotus Peasant Hut (Burning),RiceCost,50,45
+Data_Buildings,23,47,Lotus Peasant Hut (Burning),BuildTime,30,27
+Data_Buildings,24,48,Lotus Rice Field,LOS,25,27.5
+Data_Buildings,24,48,Lotus Rice Field,BuildTime,60,54
+Data_Buildings,25,49,Lotus Stables,LOS,25,27.5
+Data_Buildings,25,49,Lotus Stables,RiceCost,150,135
+Data_Buildings,25,49,Lotus Stables,WaterCost,150,135
+Data_Buildings,25,49,Lotus Stables,RiceTrainCost,30,27
+Data_Buildings,25,49,Lotus Stables,WaterTrainCost,15,14
+Data_Buildings,25,49,Lotus Stables,BuildTime,90,81
+Data_Buildings,26,50,Lotus Town Square,LOS,25,27.5
+Data_Buildings,26,50,Lotus Town Square,RiceCost,200,180
+Data_Buildings,26,50,Lotus Town Square,WaterCost,300,270
+Data_Buildings,26,50,Lotus Town Square,UnitTrainingTime1,25,22.5
+Data_Buildings,26,50,Lotus Town Square,UnitTrainingTime2,25,22.5
+Data_Buildings,26,50,Lotus Town Square,BuildTime,60,54
+Data_Buildings,26,50,Lotus Town Square,NumOfBuildingsUnlocked,2,999
+Data_Buildings,27,51,Lotus Training Yard,LOS,25,27.5
+Data_Buildings,27,51,Lotus Training Yard,RiceCost,150,135
+Data_Buildings,27,51,Lotus Training Yard,WaterCost,50,45
+Data_Buildings,27,51,Lotus Training Yard,RiceTrainCost,30,27
+Data_Buildings,27,51,Lotus Training Yard,WaterTrainCost,15,14
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime1,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime2,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime3,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,UnitTrainingTime4,25,22.5
+Data_Buildings,27,51,Lotus Training Yard,BuildTime,40,36
+Data_Buildings,28,52,Lotus Warlock's Tower,LOS,25,27.5
+Data_Buildings,28,52,Lotus Warlock's Tower,RiceCost,500,450
+Data_Buildings,28,52,Lotus Warlock's Tower,WaterCost,250,225
+Data_Buildings,28,52,Lotus Warlock's Tower,BuildTime,90,81
+Data_Buildings,28,52,Lotus Warlock's Tower,DockingTrainingTime,25,22.5
+Data_Buildings,29,53,Lotus Watchtower,LOS,40,48
+Data_Buildings,29,53,Lotus Watchtower,RiceCost,150,135
+Data_Buildings,29,53,Lotus Watchtower,BuildTime,90,81
+Data_Buildings,30,54,Lotus Well,LOS,10,11
+Data_Buildings,30,54,Lotus Well,RiceCost,200,180
+Data_Buildings,30,54,Lotus Well,BuildTime,60,54
+Data_Buildings,87,86,Lotus Flesh Crucible,LOS,25,27.5
+Data_Buildings,87,86,Lotus Flesh Crucible,RiceCost,150,135
+Data_Buildings,87,86,Lotus Flesh Crucible,WaterCost,150,135
+Data_Buildings,87,86,Lotus Flesh Crucible,RiceTrainCost,30,27
+Data_Buildings,87,86,Lotus Flesh Crucible,WaterTrainCost,30,27
+Data_Buildings,87,86,Lotus Flesh Crucible,UnitTrainingTime1,25,22.5
+Data_Buildings,87,86,Lotus Flesh Crucible,UnitTrainingTime2,25,22.5
+Data_Buildings,87,86,Lotus Flesh Crucible,BuildTime,20,18
+Data_Clans,4,2,220,Millirice,200,220
+Data_Clans,4,2,220,Milliwater,200,220
+Data_Clans,4,2,220,PeasantMaxRiceCapacity,15,16
+Data_Clans,4,2,220,PeasantMaxWaterCapacity,15,16
+Data_Clans,4,2,220,MaxRiceEver,2500,99999
+Data_Clans,4,2,220,MaxRiceDefault,2500,99999
+Data_Clans,4,2,220,MaxWaterEver,1000,99999
+Data_Clans,4,2,220,MaxWaterDefault,1000,99999
+Data_Clans,4,2,220,PeasantCatchHorsePercentage,50,55
+Data_Clans,4,2,220,MinTimeToCreatePeasant,8,1
+Data_Clans,4,2,220,MaxTimeToCreatePeasant,150,132
+Data_Clans,4,2,220,LowUnitCap,20,999
+Data_Clans,4,2,220,NormalUnitCap,30,999
+Data_Clans,4,2,220,HighUnitCap,40,999
+Data_Clans,4,2,220,FastUnitPercent,0.150000005960464,0.007508
+Data_Clans,4,2,220,BaseMaxMonkNinja,4,999
+Data_Clans,4,2,220,PotentialMaxMonkNinja,6,999
+Data_Clans,4,2,220,TownSquareYinYangMultiplier,1.25,1.375
+Data_Clans,4,2,220,WatchtowerUnitRangeBonus,5,6.15
+Data_Clans,4,2,220,WatchtowerHeight,5,6
+Data_Techniques,5,40,0,Time,30,27
+Data_Techniques,5,40,0,FloatParam1,1.25,1.375
+Data_Techniques,8,41,0,Time,30,27
+Data_Techniques,8,41,0,FloatParam1,1.39999997615814,1.6
+Data_Techniques,9,42,0,Time,30,27
+Data_Techniques,9,42,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,10,43,0,Time,30,27
+Data_Techniques,10,43,0,FloatParam1,0.5,0.25
+Data_Techniques,23,44,0,Time,30,27
+Data_Techniques,23,44,0,FloatParam1,0.75,0.625
+Data_Techniques,26,45,0,Time,30,27
+Data_Techniques,26,45,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,26,45,0,FloatParam2,1.29999995231628,1.45
+Data_Techniques,30,46,0,Time,30,27
+Data_Techniques,30,46,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,33,47,0,Time,30,27
+Data_Techniques,33,47,0,FloatParam1,1.39999997615814,1.6
+Data_Techniques,34,48,0,Time,30,27
+Data_Techniques,34,48,0,FloatParam1,0.5,0.25
+Data_Techniques,35,49,0,Time,30,27
+Data_Techniques,35,49,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,56,50,0,Time,30,27
+Data_Techniques,56,50,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,60,51,0,Time,30,27
+Data_Techniques,60,51,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,61,52,0,Time,30,27
+Data_Techniques,61,52,0,FloatParam1,0.699999988079071,0.55
+Data_Techniques,65,53,0,Time,30,27
+Data_Techniques,65,53,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,67,54,0,Time,30,27
+Data_Techniques,67,54,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,73,76,0,Time,30,27
+Data_Techniques,73,76,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,74,77,0,Time,30,27
+Data_Techniques,74,77,0,FloatParam1,1.29999995231628,1.45
+Data_Techniques,78,78,0,Time,30,27
+Data_Techniques,78,78,0,FloatParam1,1.29999995231628,1.45
+Data_Units,16,90,Hero Issyl,RiceTrainCost,500,450
+Data_Units,16,90,Hero Issyl,MaxHealth,675,757
+Data_Units,16,90,Hero Issyl,HealthRecoveryRate,2,2.24
+Data_Units,16,90,Hero Issyl,MaxFatigue,100,112
+Data_Units,16,90,Hero Issyl,FatigueRecovery,2.25,2.52
+Data_Units,16,90,Hero Issyl,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,16,90,Hero Issyl,AMCutting,1.5,1.335
+Data_Units,16,90,Hero Issyl,AMPiercing,0.875,0.77875
+Data_Units,16,90,Hero Issyl,AMBlunt,1.5,1.335
+Data_Units,16,90,Hero Issyl,AMFire,1,0.89
+Data_Units,16,90,Hero Issyl,AMExplosive,0.25,0.2225
+Data_Units,16,90,Hero Issyl,AMMagical,0.25,0.2225
+Data_Units,16,90,Hero Issyl,LOS,16,17.6
+Data_Units,16,90,Hero Issyl,StaminaWhenRunning,1.75,1.575
+Data_Units,16,90,Hero Issyl,DirtSpeedMultiplier,1,1.05
+Data_Units,16,90,Hero Issyl,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,16,90,Hero Issyl,GrassSpeedMultiplier,1,1.05
+Data_Units,16,90,Hero Issyl,MudSpeedMultiplier,1,1.05
+Data_Units,16,90,Hero Issyl,RiceSpeedMultiplier,1,1.05
+Data_Units,16,90,Hero Issyl,RockSpeedMultiplier,1,1.05
+Data_Units,16,90,Hero Issyl,SnowSpeedMultiplier,1,1.05
+Data_Units,16,90,Hero Issyl,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,28,102,Hero Koril,RiceTrainCost,250,225
+Data_Units,28,102,Hero Koril,WaterTrainCost,250,225
+Data_Units,28,102,Hero Koril,MaxHealth,675,757
+Data_Units,28,102,Hero Koril,HealthRecoveryRate,1.25,1.4
+Data_Units,28,102,Hero Koril,MaxFatigue,100,112
+Data_Units,28,102,Hero Koril,FatigueRecovery,2.5,2.8
+Data_Units,28,102,Hero Koril,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,28,102,Hero Koril,AMCutting,1,0.89
+Data_Units,28,102,Hero Koril,AMPiercing,1,0.89
+Data_Units,28,102,Hero Koril,AMBlunt,1,0.89
+Data_Units,28,102,Hero Koril,AMFire,1,0.89
+Data_Units,28,102,Hero Koril,AMExplosive,1,0.89
+Data_Units,28,102,Hero Koril,AMMagical,0.25,0.2225
+Data_Units,28,102,Hero Koril,LOS,16,17.6
+Data_Units,28,102,Hero Koril,StaminaWhenRunning,1.75,1.575
+Data_Units,28,102,Hero Koril,DirtSpeedMultiplier,1,1.05
+Data_Units,28,102,Hero Koril,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,28,102,Hero Koril,GrassSpeedMultiplier,1,1.05
+Data_Units,28,102,Hero Koril,MudSpeedMultiplier,1,1.05
+Data_Units,28,102,Hero Koril,RiceSpeedMultiplier,1,1.05
+Data_Units,28,102,Hero Koril,RockSpeedMultiplier,1,1.05
+Data_Units,28,102,Hero Koril,SnowSpeedMultiplier,1,1.05
+Data_Units,28,102,Hero Koril,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,35,109,Hero Soban,RiceTrainCost,150,135
+Data_Units,35,109,Hero Soban,WaterTrainCost,400,360
+Data_Units,35,109,Hero Soban,MaxHealth,675,757
+Data_Units,35,109,Hero Soban,HealthRecoveryRate,1.25,1.4
+Data_Units,35,109,Hero Soban,MaxFatigue,100,112
+Data_Units,35,109,Hero Soban,FatigueRecovery,2.5,2.8
+Data_Units,35,109,Hero Soban,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,35,109,Hero Soban,AMCutting,0.5,0.445
+Data_Units,35,109,Hero Soban,AMPiercing,1,0.89
+Data_Units,35,109,Hero Soban,AMBlunt,1.5,1.335
+Data_Units,35,109,Hero Soban,AMFire,1,0.89
+Data_Units,35,109,Hero Soban,AMExplosive,0.5,0.445
+Data_Units,35,109,Hero Soban,AMMagical,1.5,1.335
+Data_Units,35,109,Hero Soban,LOS,16,17.6
+Data_Units,35,109,Hero Soban,StaminaWhenRunning,1.75,1.575
+Data_Units,35,109,Hero Soban,DirtSpeedMultiplier,1,1.05
+Data_Units,35,109,Hero Soban,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,35,109,Hero Soban,GrassSpeedMultiplier,1,1.05
+Data_Units,35,109,Hero Soban,MudSpeedMultiplier,1,1.05
+Data_Units,35,109,Hero Soban,RiceSpeedMultiplier,1,1.05
+Data_Units,35,109,Hero Soban,RockSpeedMultiplier,1,1.05
+Data_Units,35,109,Hero Soban,SnowSpeedMultiplier,1,1.05
+Data_Units,35,109,Hero Soban,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,40,114,Hero Zymeth,RiceTrainCost,500,450
+Data_Units,40,114,Hero Zymeth,WaterTrainCost,200,180
+Data_Units,40,114,Hero Zymeth,MaxHealth,750,840
+Data_Units,40,114,Hero Zymeth,HealthRecoveryRate,1.25,1.4
+Data_Units,40,114,Hero Zymeth,MaxFatigue,100,112
+Data_Units,40,114,Hero Zymeth,FatigueRecovery,2.5,2.8
+Data_Units,40,114,Hero Zymeth,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,40,114,Hero Zymeth,AMCutting,1.5,1.335
+Data_Units,40,114,Hero Zymeth,AMPiercing,1,0.89
+Data_Units,40,114,Hero Zymeth,AMBlunt,0.5,0.445
+Data_Units,40,114,Hero Zymeth,AMFire,1,0.89
+Data_Units,40,114,Hero Zymeth,AMExplosive,1.5,1.335
+Data_Units,40,114,Hero Zymeth,AMMagical,0.5,0.445
+Data_Units,40,114,Hero Zymeth,LOS,16,17.6
+Data_Units,40,114,Hero Zymeth,StaminaWhenRunning,2.5,2.25
+Data_Units,40,114,Hero Zymeth,DirtSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,ForestSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,GrassSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,MudSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,RiceSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,RockSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,SnowSpeedMultiplier,1,1.05
+Data_Units,40,114,Hero Zymeth,WaterSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,RiceTrainCost,500,450
+Data_Units,41,115,Hero Zymeth No Corruption,WaterTrainCost,200,180
+Data_Units,41,115,Hero Zymeth No Corruption,MaxHealth,1500,1680
+Data_Units,41,115,Hero Zymeth No Corruption,HealthRecoveryRate,3,3.36
+Data_Units,41,115,Hero Zymeth No Corruption,MaxFatigue,100,112
+Data_Units,41,115,Hero Zymeth No Corruption,FatigueRecovery,2.5,2.8
+Data_Units,41,115,Hero Zymeth No Corruption,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,41,115,Hero Zymeth No Corruption,AMCutting,0.25,0.2225
+Data_Units,41,115,Hero Zymeth No Corruption,AMPiercing,1.5,1.335
+Data_Units,41,115,Hero Zymeth No Corruption,AMBlunt,0.5,0.445
+Data_Units,41,115,Hero Zymeth No Corruption,AMFire,1,0.89
+Data_Units,41,115,Hero Zymeth No Corruption,AMExplosive,0.25,0.2225
+Data_Units,41,115,Hero Zymeth No Corruption,AMMagical,0.25,0.2225
+Data_Units,41,115,Hero Zymeth No Corruption,LOS,16,17.6
+Data_Units,41,115,Hero Zymeth No Corruption,StaminaWhenRunning,2.5,2.25
+Data_Units,41,115,Hero Zymeth No Corruption,DirtSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,ForestSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,GrassSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,MudSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,RiceSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,RockSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,SnowSpeedMultiplier,1,1.05
+Data_Units,41,115,Hero Zymeth No Corruption,WaterSpeedMultiplier,1,1.05
+Data_Units,42,30,Lotus Blade Acolyte,RiceTrainCost,30,27
+Data_Units,42,30,Lotus Blade Acolyte,WaterTrainCost,30,27
+Data_Units,42,30,Lotus Blade Acolyte,MaxHealth,240,269
+Data_Units,42,30,Lotus Blade Acolyte,HealthRecoveryRate,1.25,1.4
+Data_Units,42,30,Lotus Blade Acolyte,MaxFatigue,100,112
+Data_Units,42,30,Lotus Blade Acolyte,FatigueRecovery,2.5,2.8
+Data_Units,42,30,Lotus Blade Acolyte,AMCutting,0.5,0.445
+Data_Units,42,30,Lotus Blade Acolyte,AMPiercing,0.75,0.6675
+Data_Units,42,30,Lotus Blade Acolyte,AMBlunt,1,0.89
+Data_Units,42,30,Lotus Blade Acolyte,AMFire,1,0.89
+Data_Units,42,30,Lotus Blade Acolyte,AMExplosive,0.5,0.445
+Data_Units,42,30,Lotus Blade Acolyte,AMMagical,1,0.89
+Data_Units,42,30,Lotus Blade Acolyte,LOS,16,17.6
+Data_Units,42,30,Lotus Blade Acolyte,StaminaWhenRunning,1.75,1.575
+Data_Units,42,30,Lotus Blade Acolyte,DirtSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,42,30,Lotus Blade Acolyte,ForestSpeedMultiplier,0.800000011920929,0.84
+Data_Units,42,30,Lotus Blade Acolyte,GrassSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,42,30,Lotus Blade Acolyte,MudSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,42,30,Lotus Blade Acolyte,RiceSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,42,30,Lotus Blade Acolyte,RockSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,42,30,Lotus Blade Acolyte,SnowSpeedMultiplier,1.04999995231628,1.1025
+Data_Units,42,30,Lotus Blade Acolyte,WaterSpeedMultiplier,0.800000011920929,0.84
+Data_Units,43,31,Lotus Brother One,MaxHealth,375,421
+Data_Units,43,31,Lotus Brother One,HealthRecoveryRate,0.5,0.56
+Data_Units,43,31,Lotus Brother One,MaxFatigue,100,112
+Data_Units,43,31,Lotus Brother One,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,43,31,Lotus Brother One,AMCutting,1,0.89
+Data_Units,43,31,Lotus Brother One,AMPiercing,1,0.89
+Data_Units,43,31,Lotus Brother One,AMBlunt,1,0.89
+Data_Units,43,31,Lotus Brother One,AMFire,1,0.89
+Data_Units,43,31,Lotus Brother One,AMExplosive,1,0.89
+Data_Units,43,31,Lotus Brother One,AMMagical,1,0.89
+Data_Units,43,31,Lotus Brother One,LOS,16,17.6
+Data_Units,43,31,Lotus Brother One,StaminaWhenRunning,2.5,2.25
+Data_Units,43,31,Lotus Brother One,DirtSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,ForestSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,GrassSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,MudSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,RiceSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,RockSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,SnowSpeedMultiplier,1.25,1.3125
+Data_Units,43,31,Lotus Brother One,WaterSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,MaxHealth,375,421
+Data_Units,44,32,Lotus Brother Two,HealthRecoveryRate,0.5,0.56
+Data_Units,44,32,Lotus Brother Two,MaxFatigue,100,112
+Data_Units,44,32,Lotus Brother Two,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,44,32,Lotus Brother Two,AMCutting,1,0.89
+Data_Units,44,32,Lotus Brother Two,AMPiercing,1,0.89
+Data_Units,44,32,Lotus Brother Two,AMBlunt,1,0.89
+Data_Units,44,32,Lotus Brother Two,AMFire,1,0.89
+Data_Units,44,32,Lotus Brother Two,AMExplosive,1,0.89
+Data_Units,44,32,Lotus Brother Two,AMMagical,1,0.89
+Data_Units,44,32,Lotus Brother Two,LOS,16,17.6
+Data_Units,44,32,Lotus Brother Two,StaminaWhenRunning,2.5,2.25
+Data_Units,44,32,Lotus Brother Two,DirtSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,ForestSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,GrassSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,MudSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,RiceSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,RockSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,SnowSpeedMultiplier,1.25,1.3125
+Data_Units,44,32,Lotus Brother Two,WaterSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,MaxHealth,350,392
+Data_Units,45,33,Lotus Brother Three,HealthRecoveryRate,0.5,0.56
+Data_Units,45,33,Lotus Brother Three,MaxFatigue,100,112
+Data_Units,45,33,Lotus Brother Three,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,45,33,Lotus Brother Three,AMCutting,1,0.89
+Data_Units,45,33,Lotus Brother Three,AMPiercing,1,0.89
+Data_Units,45,33,Lotus Brother Three,AMBlunt,1,0.89
+Data_Units,45,33,Lotus Brother Three,AMFire,1,0.89
+Data_Units,45,33,Lotus Brother Three,AMExplosive,1,0.89
+Data_Units,45,33,Lotus Brother Three,AMMagical,1,0.89
+Data_Units,45,33,Lotus Brother Three,LOS,16,17.6
+Data_Units,45,33,Lotus Brother Three,StaminaWhenRunning,2.5,2.25
+Data_Units,45,33,Lotus Brother Three,DirtSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,ForestSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,GrassSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,MudSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,RiceSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,RockSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,SnowSpeedMultiplier,1.25,1.3125
+Data_Units,45,33,Lotus Brother Three,WaterSpeedMultiplier,1.25,1.3125
+Data_Units,46,34,Lotus Channeler,RiceTrainCost,30,27
+Data_Units,46,34,Lotus Channeler,WaterTrainCost,50,45
+Data_Units,46,34,Lotus Channeler,MaxHealth,180,202
+Data_Units,46,34,Lotus Channeler,HealthRecoveryRate,1.25,1.4
+Data_Units,46,34,Lotus Channeler,MaxFatigue,100,112
+Data_Units,46,34,Lotus Channeler,FatigueRecovery,2.5,2.8
+Data_Units,46,34,Lotus Channeler,AMCutting,1,0.89
+Data_Units,46,34,Lotus Channeler,AMPiercing,1,0.89
+Data_Units,46,34,Lotus Channeler,AMBlunt,1,0.89
+Data_Units,46,34,Lotus Channeler,AMFire,1,0.89
+Data_Units,46,34,Lotus Channeler,AMExplosive,1,0.89
+Data_Units,46,34,Lotus Channeler,AMMagical,1,0.89
+Data_Units,46,34,Lotus Channeler,LOS,16,17.6
+Data_Units,46,34,Lotus Channeler,StaminaWhenRunning,2.5,2.25
+Data_Units,46,34,Lotus Channeler,DirtSpeedMultiplier,1,1.05
+Data_Units,46,34,Lotus Channeler,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,46,34,Lotus Channeler,GrassSpeedMultiplier,1,1.05
+Data_Units,46,34,Lotus Channeler,MudSpeedMultiplier,1,1.05
+Data_Units,46,34,Lotus Channeler,RiceSpeedMultiplier,1,1.05
+Data_Units,46,34,Lotus Channeler,RockSpeedMultiplier,1,1.05
+Data_Units,46,34,Lotus Channeler,SnowSpeedMultiplier,1,1.05
+Data_Units,46,34,Lotus Channeler,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,47,35,Lotus Diseased One,RiceTrainCost,30,27
+Data_Units,47,35,Lotus Diseased One,WaterTrainCost,30,27
+Data_Units,47,35,Lotus Diseased One,MaxHealth,350,392
+Data_Units,47,35,Lotus Diseased One,HealthRecoveryRate,1,1.12
+Data_Units,47,35,Lotus Diseased One,MaxFatigue,100,112
+Data_Units,47,35,Lotus Diseased One,FatigueRecovery,2.5,2.8
+Data_Units,47,35,Lotus Diseased One,AMCutting,0.25,0.2225
+Data_Units,47,35,Lotus Diseased One,AMPiercing,0.875,0.77875
+Data_Units,47,35,Lotus Diseased One,AMBlunt,0.5,0.445
+Data_Units,47,35,Lotus Diseased One,AMFire,1,0.89
+Data_Units,47,35,Lotus Diseased One,AMExplosive,1.5,1.335
+Data_Units,47,35,Lotus Diseased One,AMMagical,1.5,1.335
+Data_Units,47,35,Lotus Diseased One,LOS,16,17.6
+Data_Units,47,35,Lotus Diseased One,StaminaWhenRunning,4.5,4.05
+Data_Units,47,35,Lotus Diseased One,DirtSpeedMultiplier,1,1.05
+Data_Units,47,35,Lotus Diseased One,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,47,35,Lotus Diseased One,GrassSpeedMultiplier,1,1.05
+Data_Units,47,35,Lotus Diseased One,MudSpeedMultiplier,1,1.05
+Data_Units,47,35,Lotus Diseased One,RiceSpeedMultiplier,1,1.05
+Data_Units,47,35,Lotus Diseased One,RockSpeedMultiplier,1,1.05
+Data_Units,47,35,Lotus Diseased One,SnowSpeedMultiplier,1,1.05
+Data_Units,47,35,Lotus Diseased One,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,48,36,Lotus Golem,MaxHealth,5,6
+Data_Units,48,36,Lotus Golem,HealthRecoveryRate,0.75,0.84
+Data_Units,48,36,Lotus Golem,MaxFatigue,100,112
+Data_Units,48,36,Lotus Golem,FatigueRecovery,2.5,2.8
+Data_Units,48,36,Lotus Golem,AMCutting,0.25,0.2225
+Data_Units,48,36,Lotus Golem,AMPiercing,0.25,0.2225
+Data_Units,48,36,Lotus Golem,AMBlunt,1.5,1.335
+Data_Units,48,36,Lotus Golem,AMFire,1,0.89
+Data_Units,48,36,Lotus Golem,AMExplosive,1,0.89
+Data_Units,48,36,Lotus Golem,AMMagical,0.5,0.445
+Data_Units,48,36,Lotus Golem,LOS,9,9.9
+Data_Units,48,36,Lotus Golem,StaminaWhenRunning,1.75,1.575
+Data_Units,48,36,Lotus Golem,DirtSpeedMultiplier,1,1.05
+Data_Units,48,36,Lotus Golem,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,48,36,Lotus Golem,GrassSpeedMultiplier,1,1.05
+Data_Units,48,36,Lotus Golem,MudSpeedMultiplier,1,1.05
+Data_Units,48,36,Lotus Golem,RiceSpeedMultiplier,1,1.05
+Data_Units,48,36,Lotus Golem,RockSpeedMultiplier,1,1.05
+Data_Units,48,36,Lotus Golem,SnowSpeedMultiplier,1,1.05
+Data_Units,48,36,Lotus Golem,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,49,37,Lotus Infested One,RiceTrainCost,30,27
+Data_Units,49,37,Lotus Infested One,WaterTrainCost,30,27
+Data_Units,49,37,Lotus Infested One,MaxHealth,320,358
+Data_Units,49,37,Lotus Infested One,HealthRecoveryRate,2,2.24
+Data_Units,49,37,Lotus Infested One,MaxFatigue,100,112
+Data_Units,49,37,Lotus Infested One,FatigueRecovery,2.5,2.8
+Data_Units,49,37,Lotus Infested One,AMCutting,1.3,1.157
+Data_Units,49,37,Lotus Infested One,AMPiercing,1,0.89
+Data_Units,49,37,Lotus Infested One,AMBlunt,0.35,0.3115
+Data_Units,49,37,Lotus Infested One,AMFire,1,0.89
+Data_Units,49,37,Lotus Infested One,AMExplosive,0.85,0.7565
+Data_Units,49,37,Lotus Infested One,AMMagical,0.5,0.445
+Data_Units,49,37,Lotus Infested One,LOS,16,17.6
+Data_Units,49,37,Lotus Infested One,StaminaWhenRunning,4.5,4.05
+Data_Units,49,37,Lotus Infested One,DirtSpeedMultiplier,1,1.05
+Data_Units,49,37,Lotus Infested One,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,49,37,Lotus Infested One,GrassSpeedMultiplier,1,1.05
+Data_Units,49,37,Lotus Infested One,MudSpeedMultiplier,1,1.05
+Data_Units,49,37,Lotus Infested One,RiceSpeedMultiplier,1,1.05
+Data_Units,49,37,Lotus Infested One,RockSpeedMultiplier,1,1.05
+Data_Units,49,37,Lotus Infested One,SnowSpeedMultiplier,1,1.05
+Data_Units,49,37,Lotus Infested One,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,50,38,Lotus Leaf Disciple,RiceTrainCost,30,27
+Data_Units,50,38,Lotus Leaf Disciple,WaterTrainCost,30,27
+Data_Units,50,38,Lotus Leaf Disciple,MaxHealth,210,235
+Data_Units,50,38,Lotus Leaf Disciple,HealthRecoveryRate,1.25,1.4
+Data_Units,50,38,Lotus Leaf Disciple,MaxFatigue,100,112
+Data_Units,50,38,Lotus Leaf Disciple,FatigueRecovery,2.5,2.8
+Data_Units,50,38,Lotus Leaf Disciple,AMCutting,1,0.89
+Data_Units,50,38,Lotus Leaf Disciple,AMPiercing,0.75,0.6675
+Data_Units,50,38,Lotus Leaf Disciple,AMBlunt,1,0.89
+Data_Units,50,38,Lotus Leaf Disciple,AMFire,1,0.89
+Data_Units,50,38,Lotus Leaf Disciple,AMExplosive,0.5,0.445
+Data_Units,50,38,Lotus Leaf Disciple,AMMagical,0.5,0.445
+Data_Units,50,38,Lotus Leaf Disciple,LOS,20,22
+Data_Units,50,38,Lotus Leaf Disciple,StaminaWhenRunning,3,2.7
+Data_Units,50,38,Lotus Leaf Disciple,DirtSpeedMultiplier,1,1.05
+Data_Units,50,38,Lotus Leaf Disciple,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,50,38,Lotus Leaf Disciple,GrassSpeedMultiplier,1,1.05
+Data_Units,50,38,Lotus Leaf Disciple,MudSpeedMultiplier,1,1.05
+Data_Units,50,38,Lotus Leaf Disciple,RiceSpeedMultiplier,1,1.05
+Data_Units,50,38,Lotus Leaf Disciple,RockSpeedMultiplier,1,1.05
+Data_Units,50,38,Lotus Leaf Disciple,SnowSpeedMultiplier,1,1.05
+Data_Units,50,38,Lotus Leaf Disciple,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,51,39,Lotus Master Warlock,RiceTrainCost,30,27
+Data_Units,51,39,Lotus Master Warlock,WaterTrainCost,30,27
+Data_Units,51,39,Lotus Master Warlock,MaxHealth,450,504
+Data_Units,51,39,Lotus Master Warlock,HealthRecoveryRate,1.25,1.4
+Data_Units,51,39,Lotus Master Warlock,MaxFatigue,100,112
+Data_Units,51,39,Lotus Master Warlock,FatigueRecovery,2.5,2.8
+Data_Units,51,39,Lotus Master Warlock,AMCutting,0.25,0.2225
+Data_Units,51,39,Lotus Master Warlock,AMPiercing,0.875,0.77875
+Data_Units,51,39,Lotus Master Warlock,AMBlunt,0.75,0.6675
+Data_Units,51,39,Lotus Master Warlock,AMFire,1,0.89
+Data_Units,51,39,Lotus Master Warlock,AMExplosive,1.5,1.335
+Data_Units,51,39,Lotus Master Warlock,AMMagical,1,0.89
+Data_Units,51,39,Lotus Master Warlock,LOS,16,17.6
+Data_Units,51,39,Lotus Master Warlock,StaminaWhenRunning,2.5,2.25
+Data_Units,51,39,Lotus Master Warlock,DirtSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,ForestSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,GrassSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,MudSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,RiceSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,RockSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,SnowSpeedMultiplier,1,1.05
+Data_Units,51,39,Lotus Master Warlock,WaterSpeedMultiplier,1,1.05
+Data_Units,52,40,Lotus Peasant,MaxHealth,150,168
+Data_Units,52,40,Lotus Peasant,HealthRecoveryRate,1.25,1.4
+Data_Units,52,40,Lotus Peasant,MaxFatigue,100,112
+Data_Units,52,40,Lotus Peasant,FatigueRecovery,2.5,2.8
+Data_Units,52,40,Lotus Peasant,AMCutting,1,0.89
+Data_Units,52,40,Lotus Peasant,AMPiercing,1,0.89
+Data_Units,52,40,Lotus Peasant,AMBlunt,1,0.89
+Data_Units,52,40,Lotus Peasant,AMFire,1,0.89
+Data_Units,52,40,Lotus Peasant,AMExplosive,1,0.89
+Data_Units,52,40,Lotus Peasant,AMMagical,1,0.89
+Data_Units,52,40,Lotus Peasant,LOS,16,17.6
+Data_Units,52,40,Lotus Peasant,StaminaWhenRunning,1.75,1.575
+Data_Units,52,40,Lotus Peasant,DirtSpeedMultiplier,0.899999976158142,0.945
+Data_Units,52,40,Lotus Peasant,ForestSpeedMultiplier,0.649999976158142,0.6825
+Data_Units,52,40,Lotus Peasant,GrassSpeedMultiplier,0.899999976158142,0.945
+Data_Units,52,40,Lotus Peasant,MudSpeedMultiplier,0.899999976158142,0.945
+Data_Units,52,40,Lotus Peasant,RiceSpeedMultiplier,0.899999976158142,0.945
+Data_Units,52,40,Lotus Peasant,RockSpeedMultiplier,0.899999976158142,0.945
+Data_Units,52,40,Lotus Peasant,SnowSpeedMultiplier,0.899999976158142,0.945
+Data_Units,52,40,Lotus Peasant,WaterSpeedMultiplier,0.649999976158142,0.6825
+Data_Units,53,41,Lotus Staff Adept,RiceTrainCost,30,27
+Data_Units,53,41,Lotus Staff Adept,WaterTrainCost,30,27
+Data_Units,53,41,Lotus Staff Adept,MaxHealth,250,280
+Data_Units,53,41,Lotus Staff Adept,HealthRecoveryRate,1.25,1.4
+Data_Units,53,41,Lotus Staff Adept,MaxFatigue,100,112
+Data_Units,53,41,Lotus Staff Adept,FatigueRecovery,2.5,2.8
+Data_Units,53,41,Lotus Staff Adept,AMCutting,0.75,0.6675
+Data_Units,53,41,Lotus Staff Adept,AMPiercing,0.88,0.7832
+Data_Units,53,41,Lotus Staff Adept,AMBlunt,0.5,0.445
+Data_Units,53,41,Lotus Staff Adept,AMFire,1,0.89
+Data_Units,53,41,Lotus Staff Adept,AMExplosive,1,0.89
+Data_Units,53,41,Lotus Staff Adept,AMMagical,1.5,1.335
+Data_Units,53,41,Lotus Staff Adept,LOS,16,17.6
+Data_Units,53,41,Lotus Staff Adept,StaminaWhenRunning,1.75,1.575
+Data_Units,53,41,Lotus Staff Adept,DirtSpeedMultiplier,1,1.05
+Data_Units,53,41,Lotus Staff Adept,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,53,41,Lotus Staff Adept,GrassSpeedMultiplier,1,1.05
+Data_Units,53,41,Lotus Staff Adept,MudSpeedMultiplier,1,1.05
+Data_Units,53,41,Lotus Staff Adept,RiceSpeedMultiplier,1,1.05
+Data_Units,53,41,Lotus Staff Adept,RockSpeedMultiplier,1,1.05
+Data_Units,53,41,Lotus Staff Adept,SnowSpeedMultiplier,1,1.05
+Data_Units,53,41,Lotus Staff Adept,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,54,42,Lotus Unclean One,RiceTrainCost,30,27
+Data_Units,54,42,Lotus Unclean One,WaterTrainCost,30,27
+Data_Units,54,42,Lotus Unclean One,MaxHealth,330,370
+Data_Units,54,42,Lotus Unclean One,HealthRecoveryRate,1,1.12
+Data_Units,54,42,Lotus Unclean One,MaxFatigue,100,112
+Data_Units,54,42,Lotus Unclean One,FatigueRecovery,2.5,2.8
+Data_Units,54,42,Lotus Unclean One,AMCutting,1.5,1.335
+Data_Units,54,42,Lotus Unclean One,AMPiercing,0.875,0.77875
+Data_Units,54,42,Lotus Unclean One,AMBlunt,1.5,1.335
+Data_Units,54,42,Lotus Unclean One,AMFire,1,0.89
+Data_Units,54,42,Lotus Unclean One,AMExplosive,0.25,0.2225
+Data_Units,54,42,Lotus Unclean One,AMMagical,0.5,0.445
+Data_Units,54,42,Lotus Unclean One,LOS,16,17.6
+Data_Units,54,42,Lotus Unclean One,StaminaWhenRunning,6,5.4
+Data_Units,54,42,Lotus Unclean One,DirtSpeedMultiplier,1,1.05
+Data_Units,54,42,Lotus Unclean One,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,54,42,Lotus Unclean One,GrassSpeedMultiplier,1,1.05
+Data_Units,54,42,Lotus Unclean One,MudSpeedMultiplier,1,1.05
+Data_Units,54,42,Lotus Unclean One,RiceSpeedMultiplier,1,1.05
+Data_Units,54,42,Lotus Unclean One,RockSpeedMultiplier,1,1.05
+Data_Units,54,42,Lotus Unclean One,SnowSpeedMultiplier,1,1.05
+Data_Units,54,42,Lotus Unclean One,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,55,43,Lotus Warlock,RiceTrainCost,30,27
+Data_Units,55,43,Lotus Warlock,WaterTrainCost,45,40
+Data_Units,55,43,Lotus Warlock,MaxHealth,400,448
+Data_Units,55,43,Lotus Warlock,HealthRecoveryRate,1.25,1.4
+Data_Units,55,43,Lotus Warlock,MaxFatigue,100,112
+Data_Units,55,43,Lotus Warlock,FatigueRecovery,1.87000000476837,2.0944
+Data_Units,55,43,Lotus Warlock,AMCutting,1.5,1.335
+Data_Units,55,43,Lotus Warlock,AMPiercing,0.875,0.77875
+Data_Units,55,43,Lotus Warlock,AMBlunt,1.5,1.335
+Data_Units,55,43,Lotus Warlock,AMFire,1,0.89
+Data_Units,55,43,Lotus Warlock,AMExplosive,0.5,0.445
+Data_Units,55,43,Lotus Warlock,AMMagical,0.25,0.2225
+Data_Units,55,43,Lotus Warlock,LOS,16,17.6
+Data_Units,55,43,Lotus Warlock,StaminaWhenRunning,2.5,2.25
+Data_Units,55,43,Lotus Warlock,DirtSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,ForestSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,GrassSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,MudSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,RiceSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,RockSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,SnowSpeedMultiplier,1.10000002384186,1.155
+Data_Units,55,43,Lotus Warlock,WaterSpeedMultiplier,1.10000002384186,1.155
+Data_Units,129,143,Hero Yvaine,RiceTrainCost,250,225
+Data_Units,129,143,Hero Yvaine,WaterTrainCost,250,225
+Data_Units,129,143,Hero Yvaine,MaxHealth,450,504
+Data_Units,129,143,Hero Yvaine,HealthRecoveryRate,1.25,1.4
+Data_Units,129,143,Hero Yvaine,MaxFatigue,100,112
+Data_Units,129,143,Hero Yvaine,FatigueRecovery,2.5,2.8
+Data_Units,129,143,Hero Yvaine,YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,129,143,Hero Yvaine,AMCutting,1.5,1.335
+Data_Units,129,143,Hero Yvaine,AMPiercing,0.875,0.77875
+Data_Units,129,143,Hero Yvaine,AMBlunt,0.5,0.445
+Data_Units,129,143,Hero Yvaine,AMFire,1,0.89
+Data_Units,129,143,Hero Yvaine,AMExplosive,1.25,1.1125
+Data_Units,129,143,Hero Yvaine,AMMagical,0.25,0.2225
+Data_Units,129,143,Hero Yvaine,LOS,18,19.8
+Data_Units,129,143,Hero Yvaine,StaminaWhenRunning,2.5,2.25
+Data_Units,129,143,Hero Yvaine,DirtSpeedMultiplier,1,1.05
+Data_Units,129,143,Hero Yvaine,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,129,143,Hero Yvaine,GrassSpeedMultiplier,1,1.05
+Data_Units,129,143,Hero Yvaine,MudSpeedMultiplier,1,1.05
+Data_Units,129,143,Hero Yvaine,RiceSpeedMultiplier,1,1.05
+Data_Units,129,143,Hero Yvaine,RockSpeedMultiplier,1,1.05
+Data_Units,129,143,Hero Yvaine,SnowSpeedMultiplier,1,1.05
+Data_Units,129,143,Hero Yvaine,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,130,144,Hero Yvaine (Ungodly Power),RiceTrainCost,250,225
+Data_Units,130,144,Hero Yvaine (Ungodly Power),WaterTrainCost,250,225
+Data_Units,130,144,Hero Yvaine (Ungodly Power),MaxHealth,600,672
+Data_Units,130,144,Hero Yvaine (Ungodly Power),HealthRecoveryRate,1.25,1.4
+Data_Units,130,144,Hero Yvaine (Ungodly Power),MaxFatigue,100,112
+Data_Units,130,144,Hero Yvaine (Ungodly Power),FatigueRecovery,2.5,2.8
+Data_Units,130,144,Hero Yvaine (Ungodly Power),YinYangDamageIncrementor,0.100000001490116,0.11
+Data_Units,130,144,Hero Yvaine (Ungodly Power),LOS,18,19.8
+Data_Units,130,144,Hero Yvaine (Ungodly Power),StaminaWhenRunning,2.5,2.25
+Data_Units,130,144,Hero Yvaine (Ungodly Power),DirtSpeedMultiplier,1,1.05
+Data_Units,130,144,Hero Yvaine (Ungodly Power),ForestSpeedMultiplier,0.75,0.7875
+Data_Units,130,144,Hero Yvaine (Ungodly Power),GrassSpeedMultiplier,1,1.05
+Data_Units,130,144,Hero Yvaine (Ungodly Power),MudSpeedMultiplier,1,1.05
+Data_Units,130,144,Hero Yvaine (Ungodly Power),RiceSpeedMultiplier,1,1.05
+Data_Units,130,144,Hero Yvaine (Ungodly Power),RockSpeedMultiplier,1,1.05
+Data_Units,130,144,Hero Yvaine (Ungodly Power),SnowSpeedMultiplier,1,1.05
+Data_Units,130,144,Hero Yvaine (Ungodly Power),WaterSpeedMultiplier,0.75,0.7875
+Data_Units,131,124,Lotus Overseer,RiceTrainCost,30,27
+Data_Units,131,124,Lotus Overseer,WaterTrainCost,30,27
+Data_Units,131,124,Lotus Overseer,MaxHealth,350,392
+Data_Units,131,124,Lotus Overseer,HealthRecoveryRate,1.25,1.4
+Data_Units,131,124,Lotus Overseer,MaxFatigue,100,112
+Data_Units,131,124,Lotus Overseer,FatigueRecovery,2.5,2.8
+Data_Units,131,124,Lotus Overseer,AMCutting,0.25,0.2225
+Data_Units,131,124,Lotus Overseer,AMPiercing,0.75,0.6675
+Data_Units,131,124,Lotus Overseer,AMBlunt,1.25,1.1125
+Data_Units,131,124,Lotus Overseer,AMFire,1,0.89
+Data_Units,131,124,Lotus Overseer,AMExplosive,1,0.89
+Data_Units,131,124,Lotus Overseer,AMMagical,1,0.89
+Data_Units,131,124,Lotus Overseer,LOS,16,17.6
+Data_Units,131,124,Lotus Overseer,StaminaWhenRunning,1.75,1.575
+Data_Units,131,124,Lotus Overseer,DirtSpeedMultiplier,1,1.05
+Data_Units,131,124,Lotus Overseer,ForestSpeedMultiplier,0.75,0.7875
+Data_Units,131,124,Lotus Overseer,GrassSpeedMultiplier,1,1.05
+Data_Units,131,124,Lotus Overseer,MudSpeedMultiplier,1,1.05
+Data_Units,131,124,Lotus Overseer,RiceSpeedMultiplier,1,1.05
+Data_Units,131,124,Lotus Overseer,RockSpeedMultiplier,1,1.05
+Data_Units,131,124,Lotus Overseer,SnowSpeedMultiplier,1,1.05
+Data_Units,131,124,Lotus Overseer,WaterSpeedMultiplier,0.75,0.7875
+Data_Units,132,125,Lotus Reaper,RiceTrainCost,30,27
+Data_Units,132,125,Lotus Reaper,WaterTrainCost,30,27
+Data_Units,132,125,Lotus Reaper,MaxHealth,280,314
+Data_Units,132,125,Lotus Reaper,HealthRecoveryRate,1.25,1.4
+Data_Units,132,125,Lotus Reaper,MaxFatigue,100,112
+Data_Units,132,125,Lotus Reaper,FatigueRecovery,1.87000000476837,2.0944
+Data_Units,132,125,Lotus Reaper,AMCutting,0.75,0.6675
+Data_Units,132,125,Lotus Reaper,AMPiercing,0.875,0.77875
+Data_Units,132,125,Lotus Reaper,AMBlunt,0.75,0.6675
+Data_Units,132,125,Lotus Reaper,AMFire,1,0.89
+Data_Units,132,125,Lotus Reaper,AMExplosive,1.5,1.335
+Data_Units,132,125,Lotus Reaper,AMMagical,0.25,0.2225
+Data_Units,132,125,Lotus Reaper,LOS,13,14.3
+Data_Units,132,125,Lotus Reaper,StaminaWhenRunning,1.75,1.575
+Data_Units,132,125,Lotus Reaper,DirtSpeedMultiplier,1,1.05
+Data_Units,132,125,Lotus Reaper,ForestSpeedMultiplier,0.550000011920929,0.5775
+Data_Units,132,125,Lotus Reaper,GrassSpeedMultiplier,0.800000011920929,0.84
+Data_Units,132,125,Lotus Reaper,MudSpeedMultiplier,0.800000011920929,0.84
+Data_Units,132,125,Lotus Reaper,RiceSpeedMultiplier,0.800000011920929,0.84
+Data_Units,132,125,Lotus Reaper,RockSpeedMultiplier,0.800000011920929,0.84
+Data_Units,132,125,Lotus Reaper,SnowSpeedMultiplier,0.800000011920929,0.84
+Data_Units,132,125,Lotus Reaper,WaterSpeedMultiplier,0.550000011920929,0.5775
+Data_Upgrades,6,30,0,Value,1.25,1.375
+Data_Upgrades,6,30,0,Time,30,27
+Data_Upgrades,7,31,0,Time,30,27
+Data_Upgrades,8,32,0,Value,1.20000004768372,1.3
+Data_Upgrades,8,32,0,Time,30,27
+Data_Upgrades,25,33,0,Time,30,27
+Data_Upgrades,27,34,0,Value,2,2.5
+Data_Upgrades,27,34,0,Time,30,27
+Data_Upgrades,30,35,0,Time,30,27
+Data_Upgrades,33,36,0,Value,1.5,1.75
+Data_Upgrades,33,36,0,Time,30,27
+Data_Upgrades,34,37,0,Value,1.20000004768372,1.3
+Data_Upgrades,34,37,0,Time,30,27
+Data_Upgrades,35,38,0,Value,1.5,1.75
+Data_Upgrades,35,38,0,Time,30,27
+Data_Upgrades,45,39,0,Value,1.25,1.375
+Data_Upgrades,45,39,0,Time,30,27
+Data_Upgrades,49,40,0,Value,1.29999995231628,1.45
+Data_Upgrades,49,40,0,Time,30,27
+Data_Upgrades,50,41,0,Time,30,27
+Data_Upgrades,52,42,0,Value,1.25,1.375
+Data_Upgrades,52,42,0,Time,30,27
+Data_Upgrades,56,43,0,Value,1.25,1.375
+Data_Upgrades,56,43,0,Time,30,27
+Data_Upgrades,59,44,0,Time,30,27
+Data_Weapons,13,11,Warlock's Ranged,BaseDamage,17,19.04
+Data_Weapons,13,11,Warlock's Ranged,MaxRange,12,13.2
+Data_Weapons,13,11,Warlock's Ranged,MaxMountedRange,12,13.2
+Data_Weapons,13,11,Warlock's Ranged,WatchtowerMaxRange,13,14.3
+Data_Weapons,22,20,Brother Lythis' Melee,BaseDamage,8,8.96
+Data_Weapons,22,20,Brother Lythis' Melee,StaminaDamage,8.5,9.435
+Data_Weapons,23,21,Brother Tausil's Melee,BaseDamage,5,5.6
+Data_Weapons,23,21,Brother Tausil's Melee,StaminaDamage,8.5,9.435
+Data_Weapons,24,22,Brother Sehk's Attacks,BaseDamage,1.25,1.4
+Data_Weapons,24,22,Brother Sehk's Attacks,StaminaDamage,1.70000004768372,1.887
+Data_Weapons,24,22,Brother Sehk's Attacks,MaxRange,12,13.2
+Data_Weapons,24,22,Brother Sehk's Attacks,MaxMountedRange,12,13.2
+Data_Weapons,24,22,Brother Sehk's Attacks,WatchtowerMaxRange,13,14.3
+Data_Weapons,39,37,,BaseDamage,8,8.96
+Data_Weapons,41,39,,BaseDamage,14,15.68
+Data_Weapons,41,39,,PoisonDamage,4,4.44
+Data_Weapons,42,40,,BaseDamage,23,25.76
+Data_Weapons,42,40,,PoisonDamage,6,6.66
+Data_Weapons,57,55,,BaseDamage,20,22.4
+Data_Weapons,60,58,,BaseDamage,20,22.4
+Data_Weapons,70,68,,BaseDamage,25,28
+Data_Weapons,72,70,,BaseDamage,2.5,2.8
+Data_Weapons,72,70,,MaxRange,12,13.2
+Data_Weapons,72,70,,MaxMountedRange,12,13.2
+Data_Weapons,72,70,,WatchtowerMaxRange,13,14.3
+Data_Weapons,77,75,,BaseDamage,20,22.4
+Data_Weapons,80,78,ZE Zymeth Lightning,BaseDamage,27,30.24
+Data_Weapons,80,78,ZE Zymeth Lightning,MaxRange,12,13.2
+Data_Weapons,80,78,ZE Zymeth Lightning,MaxMountedRange,12,13.2
+Data_Weapons,80,78,ZE Zymeth Lightning,WatchtowerMaxRange,13,14.3
+Data_Weapons,81,79,,BaseDamage,25,28
+Data_Weapons,81,79,,MaxRange,12,13.2
+Data_Weapons,81,79,,MaxMountedRange,12,13.2
+Data_Weapons,81,79,,WatchtowerMaxRange,13,14.3
+Data_Weapons,82,80,,BaseDamage,35,39.2
+Data_Weapons,82,80,,MaxRange,20,22
+Data_Weapons,100,98,,BaseDamage,6.25,7
+Data_Weapons,111,109,ZE Unclean's SlingStaff,BaseDamage,6,6.72
+Data_Weapons,125,123,,BaseDamage,20,22.4
+Data_Weapons,130,128,,MaxRange,14,15.4
+Data_Weapons,130,128,,MaxMountedRange,14,15.4
+Data_Weapons,130,128,,WatchtowerMaxRange,16,17.6
+Data_Weapons,131,129,,BaseDamage,14,15.68
+Data_Weapons,139,137,,BaseDamage,14,15.68
+Data_Weapons,145,143,,BaseDamage,30,33.6
+Data_Weapons,145,143,,MaxRange,8,8.8
+Data_Weapons,145,143,,MaxMountedRange,8,8.8
+Data_Weapons,145,143,,WatchtowerMaxRange,8,8.8
+Data_Weapons,152,150,,BaseDamage,15,16.8
+Data_Weapons,152,150,,MaxRange,14,15.4
+Data_Weapons,152,150,,MaxMountedRange,14,15.4
+Data_Weapons,152,150,,WatchtowerMaxRange,15,16.5
+Data_Weapons,153,151,,BaseDamage,150,168
+Data_Weapons,153,151,,FirePointDamage,1000,1110
+Data_Weapons,153,151,,MaxRange,12,13.2
+Data_Weapons,153,151,,MaxMountedRange,12,13.2
+Data_Weapons,155,153,,BaseDamage,8,8.96
+Data_Weapons,158,156,,BaseDamage,30,33.6
+Data_Weapons,170,169,,BaseDamage,28,31.36
+Data_Weapons,170,169,,MaxRange,17,18.7
+Data_Weapons,170,169,,MaxMountedRange,17,18.7
+Data_Weapons,170,169,,WatchtowerMaxRange,18,19.8
+Data_Weapons,171,170,,BaseDamage,22,24.64
+Data_Weapons,172,171,,BaseDamage,80,89.6
+Data_Weapons,172,171,,MaxRange,17,18.7
+Data_Weapons,172,171,,MaxMountedRange,17,18.7
+Data_Weapons,172,171,,WatchtowerMaxRange,18,19.8
+Data_Weapons,173,172,,BaseDamage,40,44.8
+Data_Weapons,174,173,,BaseDamage,15,16.8
+Data_Weapons,175,174,,BaseDamage,15,16.8
